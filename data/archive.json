@@ -3464,7 +3464,9 @@
         "Compile a comprehensive watch-matrix mapping institutional block trade alignments for Advanced Micro Devices ($AMD) earnings next week ?",
         "Adjust the active $7.00 programmatic filter parameters ahead of the next database ingestion cycle?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-10-29T20:00:00+00:00",
       "header": "Thursday, October 29, 2026's Report",
@@ -3681,9 +3683,7 @@
         "Compile an early watch-matrix mapping the brutal after-hours earnings slides from Amazon (-6%) and Intel (-21%) dropping late Thursday ?",
         "Adjust the active $7.00 programmatic liquidity filter configurations ahead of the incoming database injection cycle?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-10-28T20:00:00+00:00",
       "header": "Wednesday, October 28, 2026's Report",
