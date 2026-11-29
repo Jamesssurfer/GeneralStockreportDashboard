@@ -3247,7 +3247,9 @@
         "Run a specialized tracking scan on Palantir ($PLTR) following its massive 96% revenue explosion filing?",
         "Tailor the active $7.00 programmatic filter parameters to isolate high-volume election hedges ahead of the upcoming midterm votes?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-10-30T20:00:00+00:00",
       "header": "Friday, October 30, 2026's Report",
@@ -3464,9 +3466,7 @@
         "Compile a comprehensive watch-matrix mapping institutional block trade alignments for Advanced Micro Devices ($AMD) earnings next week ?",
         "Adjust the active $7.00 programmatic filter parameters ahead of the next database ingestion cycle?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-10-29T20:00:00+00:00",
       "header": "Thursday, October 29, 2026's Report",
@@ -12196,7 +12196,9 @@
         "Geopolitical Strain: Continued tactical friction between the U.S. and Iran over crucial Persian Gulf supply points kept raw oil prices volatile, worsening fears of a secondary wave of consumer price inflation.",
         "Yield Pressure: Long-term borrowing costs remained high, driving up risk premiums and prompting money managers to re-weight portfolios away from expensive technology assets."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-08-31T20:00:00+00:00",
       "header": "Monday, August 31, 2026's Report",
@@ -12320,9 +12322,7 @@
         "Strait of Hormuz Shockwave: The military exchange between the U.S. and Iran pushed Brent crude futures up significantly, forcing a defensive market rotation out of consumer-sensitive retail equities and classic utility sectors.",
         "The Aggressive Fed Threat: Investors paired back stock exposure as fears mounted that high oil prices would breed a secondary wave of sticky consumer inflation, forcing the central bank to keep interest rates elevated for a longer horizon."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-08-28T20:00:00+00:00",
       "header": "Friday, August 28, 2026's Report",
