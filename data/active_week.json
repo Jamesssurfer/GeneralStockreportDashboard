@@ -1,5 +1,219 @@
 [
   {
+    "timestamp": "2026-12-03T20:00:00+00:00",
+    "header": "Thursday, December 3, 2026's Report",
+    "headline": "The S&P 500 and NASDAQ Composite consolidate near recent highs in a cautious, range-bound session as institutional desks position ahead of Friday's pivotal November nonfarm payrolls report and digest mixed enterprise cloud and specialty retail earnings. Following back-to-back early-December advances, Wall Street paused on Thursday with light profit-taking across mega-cap semiconductors offsetting strong post-earnings breakouts in cloud data software and discount retail. Sovereign fixed-income markets traded steadily after weekly initial jobless claims came in roughly inline with consensus forecasts, holding the benchmark 10-year U.S. Treasury yield anchored near 4.90% ahead of Friday morning's labor market print. Concurrently, international energy markets edged modestly lower as Brent crude oil futures slipped toward $92.95 a barrel, with traders balancing OPEC+ production policy commentary against steady U.S. crude export flows.",
+    "market_direction": "DOWN",
+    "indexes": [
+      {
+        "name": "S&P 500 Index (.INX)",
+        "value": "7,804.15",
+        "change": "-8.25 pts",
+        "pct": "-0.11%"
+      },
+      {
+        "name": "NASDAQ Composite (.IXIC)",
+        "value": "26,648.90",
+        "change": "-46.90 pts",
+        "pct": "-0.18%"
+      },
+      {
+        "name": "Dow Jones Industrial Average (.DJI)",
+        "value": "53,585.40",
+        "change": "+37.20 pts",
+        "pct": "+0.07%"
+      }
+    ],
+    "gainers": [
+      {
+        "ticker": "SNOW",
+        "company": "Snowflake Inc.",
+        "sector": "Technology / Software—Application",
+        "price": "$184.90",
+        "change": "+$16.40",
+        "pct": "+9.73%",
+        "catalyst": "Surged nearly 10% after topping Q3 product revenue expectations and lifting full-year outlook on accelerating enterprise AI data cloud consumption."
+      },
+      {
+        "ticker": "FIVE",
+        "company": "Five Below, Inc.",
+        "sector": "Consumer Cyclical / Specialty Retail",
+        "price": "$112.40",
+        "change": "+$7.85",
+        "pct": "+7.51%",
+        "catalyst": "Rallied forcefully after beating Q3 comparable sales estimates and raising holiday-quarter guidance on strong seasonal traffic."
+      },
+      {
+        "ticker": "CRM",
+        "company": "Salesforce, Inc.",
+        "sector": "Technology / Software—Application",
+        "price": "$336.15",
+        "change": "+$11.35",
+        "pct": "+3.49%",
+        "catalyst": "Extended Wednesday's post-earnings breakout to pace Dow Jones components on continued Wall Street price-target hikes."
+      },
+      {
+        "ticker": "VIXY",
+        "company": "ProShares VIX Short-Term",
+        "sector": "Financials / Volatility Proxy",
+        "price": "$10.10",
+        "change": "+$0.32",
+        "pct": "+3.27%",
+        "catalyst": "Rebounded off multi-week lows as institutional desks added short-term portfolio protection ahead of Friday's November jobs report."
+      },
+      {
+        "ticker": "MDB",
+        "company": "MongoDB, Inc.",
+        "sector": "Technology / Software—Infrastructure",
+        "price": "$342.80",
+        "change": "+$9.90",
+        "pct": "+2.97%",
+        "catalyst": "Climbed in sympathy with Snowflake's upbeat cloud database demand commentary ahead of its own upcoming quarterly print."
+      },
+      {
+        "ticker": "UNH",
+        "company": "UnitedHealth Group Inc.",
+        "sector": "Healthcare / Healthcare Plans",
+        "price": "$658.20",
+        "change": "+$13.70",
+        "pct": "+2.13%",
+        "catalyst": "Supported the Dow Jones Industrial Average's marginal green close as portfolio managers rotated defensive capital into managed care."
+      },
+      {
+        "ticker": "DDOG",
+        "company": "Datadog, Inc.",
+        "sector": "Technology / Software—Application",
+        "price": "$148.60",
+        "change": "+$2.95",
+        "pct": "+2.03%",
+        "catalyst": "Advanced alongside cloud observability and infrastructure software peers on constructive enterprise IT consumption trends."
+      },
+      {
+        "ticker": "WMT",
+        "company": "Walmart Inc.",
+        "sector": "Consumer Defensive / Discount Stores",
+        "price": "$106.45",
+        "change": "+$1.60",
+        "pct": "+1.53%",
+        "catalyst": "Extended its record-setting uptrend on steady defensive retail inflows and post-Cyber Monday omnichannel momentum."
+      },
+      {
+        "ticker": "COST",
+        "company": "Costco Wholesale Corp.",
+        "sector": "Consumer Defensive / Discount Stores",
+        "price": "$986.20",
+        "change": "+$13.40",
+        "pct": "+1.38%",
+        "catalyst": "Maintained upward momentum as value-seeking holiday warehouse traffic remained resilient heading into December."
+      },
+      {
+        "ticker": "SOXS",
+        "company": "Direxion Semiconductor Bear",
+        "sector": "Financials / Inverse Industry",
+        "price": "$8.83",
+        "change": "+$0.11",
+        "pct": "+1.26%",
+        "catalyst": "Bounced slightly off multi-week lows as mega-cap chipmakers saw light pre-jobs-report profit-taking."
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "DG",
+        "company": "Dollar General Corp.",
+        "sector": "Consumer Defensive / Discount Stores",
+        "price": "$71.85",
+        "change": "-$5.05",
+        "pct": "-6.57%",
+        "catalyst": "Dropped sharply after reporting weaker-than-expected Q3 operating margins and trimming full-year earnings guidance due to elevated shrink."
+      },
+      {
+        "ticker": "CRWV",
+        "company": "CoreWeave, Inc.",
+        "sector": "Technology / Software—Infrastructure",
+        "price": "$102.90",
+        "change": "-$3.60",
+        "pct": "-3.38%",
+        "catalyst": "Pulled back on routine profit-taking after rallying strongly during the first two sessions of December."
+      },
+      {
+        "ticker": "SMCI",
+        "company": "Super Micro Computer Inc.",
+        "sector": "Technology / Computer Hardware",
+        "price": "$39.65",
+        "change": "-$1.15",
+        "pct": "-2.82%",
+        "catalyst": "Eased lower on light volume as traders trimmed server hardware exposure ahead of Friday's macro labor data."
+      },
+      {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices",
+        "sector": "Technology / Semiconductors",
+        "price": "$203.10",
+        "change": "-$4.80",
+        "pct": "-2.31%",
+        "catalyst": "Consolidated above the $200 threshold on routine institutional de-risking ahead of November nonfarm payrolls."
+      },
+      {
+        "ticker": "NVDA",
+        "company": "NVIDIA Corporation",
+        "sector": "Technology / Semiconductors",
+        "price": "$208.15",
+        "change": "-$3.70",
+        "pct": "-1.75%",
+        "catalyst": "Experienced mild profit-taking after back-to-back gains as semiconductor desks hedged near-term macro rate sensitivity."
+      },
+      {
+        "ticker": "MU",
+        "company": "Micron Technology, Inc.",
+        "sector": "Technology / Semiconductors",
+        "price": "$116.10",
+        "change": "-$2.00",
+        "pct": "-1.69%",
+        "catalyst": "Pulled back modestly alongside memory storage peers as technology funds rebalanced sector weightings."
+      },
+      {
+        "ticker": "AVGO",
+        "company": "Broadcom Inc.",
+        "sector": "Technology / Semiconductors",
+        "price": "$219.10",
+        "change": "-$3.30",
+        "pct": "-1.48%",
+        "catalyst": "Eased lower ahead of next week's fiscal Q4 earnings release on light pre-jobs-report consolidation."
+      },
+      {
+        "ticker": "OXY",
+        "company": "Occidental Petroleum Corp.",
+        "sector": "Energy / Oil & Gas E&P",
+        "price": "$58.75",
+        "change": "-$0.85",
+        "pct": "-1.43%",
+        "catalyst": "Softened as Brent crude futures dipped toward $92.95/bbl amid steady global supply output expectations."
+      },
+      {
+        "ticker": "XOM",
+        "company": "Exxon Mobil Corporation",
+        "sector": "Energy / Oil & Gas Integrated",
+        "price": "$135.80",
+        "change": "-$1.65",
+        "pct": "-1.20%",
+        "catalyst": "Drifted lower alongside integrated oil majors as energy sector ETFs saw minor outflows."
+      },
+      {
+        "ticker": "KSS",
+        "company": "Kohl's Corporation",
+        "sector": "Consumer Cyclical / Department Stores",
+        "price": "$14.38",
+        "change": "-$0.17",
+        "pct": "-1.17%",
+        "catalyst": "Continued to lag retail peers as institutional flows remained concentrated in specialty and omnichannel winners."
+      }
+    ],
+    "catalysts": [
+      "Enterprise Cloud Data Software Extends Post-Earnings Rally: Software applications remained the standout market leader as Snowflake ($SNOW +9.73%) surged on accelerating AI data cloud consumption, lifting peers MongoDB ($MDB +2.97%) and Datadog ($DDOG +2.03%) while Salesforce ($CRM +3.49%) extended its multi-session breakout.",
+      "Semiconductors & Fixed-Income Desks Pause Ahead of November Jobs Report: With the 10-year Treasury yield holding steady near 4.90% after inline weekly jobless claims, institutional desks trimmed extended positions across CoreWeave ($CRWV -3.38%), AMD ($AMD -2.31%), and NVIDIA ($NVDA -1.75%) while adding light volatility protection ($VIXY +3.27%) ahead of Friday morning's November nonfarm payrolls release."
+    ]
+  },
+  {
     "timestamp": "2026-12-02T20:00:00+00:00",
     "header": "Wednesday, December 2, 2026's Report",
     "headline": "The S&P 500 and NASDAQ Composite edge higher to extend their early-December advance as upbeat enterprise software earnings from Salesforce and CrowdStrike offset cautious private-sector payroll data ahead of Friday's official jobs report. Wall Street logged a second consecutive positive session on Wednesday, with institutional desks rotating selectively into cloud software and artificial intelligence infrastructure leaders following strong third-quarter subscription and annual recurring revenue beats. Sovereign fixed-income markets traded firmer after morning ADP private payrolls came in slightly cooler than consensus forecasts, allowing the benchmark 10-year U.S. Treasury yield to ease 4 basis points to settle near 4.89%. Concurrently, international energy markets traded slightly higher as Brent crude oil futures firmed toward $93.75 a barrel, with traders weighing weekly U.S. crude inventory drawdowns against ongoing OPEC+ production quota discussions.",
@@ -865,42 +1079,6 @@
       "Compile a watch-matrix tracking next week's Cyber Monday retail data and November jobs report consensus expectations?",
       "Run a specialized scan on retail and e-commerce leaders approaching 52-week highs heading into December?",
       "Adjust the active $7.00 programmatic filter parameters before Monday's session open?"
-    ]
-  },
-  {
-    "timestamp": "2026-11-26T20:00:00+00:00",
-    "header": "Thursday, November 26, 2026's Report",
-    "headline": "U.S. equity and fixed-income markets remained officially closed on Thursday, November 26, 2026, in observance of the Thanksgiving Day federal holiday. With the New York Stock Exchange (NYSE) and NASDAQ halted for the full session, domestic cash clearing matrices recorded zero regular-hours volume, leaving all major U.S. benchmarks unchanged from Wednesday's closing baselines. Sovereign debt trading was similarly suspended, keeping the benchmark 10-year U.S. Treasury yield static at 4.95%. In thinned international electronic trading, Brent crude oil futures drifted quietly near $93.20 a barrel as global energy desks awaited OPEC+ production commentary and Friday's U.S. trading resumption.",
-    "market_direction": "MIXED",
-    "indexes": [],
-    "gainers": [
-      {
-        "ticker": "N/A",
-        "company": "U.S. Exchanges Closed",
-        "sector": "Holiday Closure",
-        "price": "—",
-        "change": "$0.00",
-        "pct": "0.00%",
-        "catalyst": "NYSE and NASDAQ closed in observance of Thanksgiving Day; no regular-hours price discovery recorded."
-      }
-    ],
-    "losers": [
-      {
-        "ticker": "N/A",
-        "company": "U.S. Exchanges Closed",
-        "sector": "Holiday Closure",
-        "price": "—",
-        "change": "$0.00",
-        "pct": "0.00%",
-        "catalyst": "NYSE and NASDAQ closed in observance of Thanksgiving Day; no regular-hours price discovery recorded."
-      }
-    ],
-    "catalysts": [
-      "Thanksgiving Market Closure & Black Friday Half-Day Schedule: All major U.S. stock and bond exchanges observed a full market holiday on Thursday, November 26. Regular electronic and floor trading resumes on Friday, November 27, 2026, under an abbreviated Black Friday schedule, with equity markets closing early at 1:00 PM EST and bond markets closing at 2:00 PM EST.",
-      "Black Friday Retail & E-Commerce Traffic Watch: Institutional desks are closely monitoring early Thanksgiving evening and Black Friday online checkout telemetry across omnichannel leaders Walmart ($WMT), Amazon ($AMZN), and Best Buy ($BBY) to gauge consumer resilience following Wednesday's firmer October core PCE inflation reading.",
-      "Compile an early Black Friday retail and e-commerce watchlist ahead of the New York opening bell?",
-      "Review overnight Asian and European market performance while Wall Street was closed for Thanksgiving?",
-      "Adjust the active $7.00 programmatic filter parameters before today's abbreviated session close?"
     ]
   }
 ]
