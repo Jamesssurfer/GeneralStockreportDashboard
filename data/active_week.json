@@ -1,5 +1,200 @@
 [
   {
+    "timestamp": "2026-12-08T20:00:00+00:00",
+    "header": "Tuesday, December 8, 2026's Report",
+    "headline": "U.S. equities rebounded on Tuesday as a surge in cybersecurity, enterprise software, and cable telecommunications stocks lifted all three major indexes, snapping a three-session losing streak for the Dow ahead of Wednesday's FOMC decision. The benchmark 10-year U.S. Treasury yield edged up to settle at 5.026% as the Federal Reserve kicked off its two-day policy meeting. Meanwhile, Brent crude oil futures gained 0.96% to settle at $90.75 per barrel after Treasury Secretary Scott Bessent stated that U.S. naval operations will soon halt Iranian oil exports. (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026), (https://x.com/marketsday/status/2130472313447686372), (https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913), (https://www.stl.news/stock-market-today-update-december-8-2026-530-pm-et/).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "SENS",
+        "company": "Senseonics Holdings, Inc.",
+        "sector": "Healthcare / Medical Devices",
+        "price": "$12.08",
+        "change": "+$2.58",
+        "pct": "+27.16%",
+        "catalyst": "Surged on more than triple its average trading volume following recent third-quarter financial filings."
+      },
+      {
+        "ticker": "CHTR",
+        "company": "Charter Communications, Inc.",
+        "sector": "Communication Services / Cable & Telecom",
+        "price": "$178.39",
+        "change": "+$18.37",
+        "pct": "+11.48%",
+        "catalyst": "Rallied after management highlighted smooth Cox Communications integration at a UBS conference and AT&T projected lighter Q4 broadband additions."
+      },
+      {
+        "ticker": "APP",
+        "company": "AppLovin Corporation",
+        "sector": "Technology / AdTech Software",
+        "price": "$433.38",
+        "change": "+$44.34",
+        "pct": "+11.40%",
+        "catalyst": "Climbed sharply after Stifel initiated coverage with a Buy rating, Top Pick designation, and $550 price target."
+      },
+      {
+        "ticker": "SAIL",
+        "company": "SailPoint, Inc.",
+        "sector": "Technology / Cybersecurity Software",
+        "price": "$26.19",
+        "change": "+$2.62",
+        "pct": "+11.12%",
+        "catalyst": "Advanced after reporting Q3 annual recurring revenue of $1.30 billion, beating Wall Street consensus estimates."
+      },
+      {
+        "ticker": "FTNT",
+        "company": "Fortinet, Inc.",
+        "sector": "Technology / Cybersecurity",
+        "price": "$184.56",
+        "change": "+$16.17",
+        "pct": "+9.60%",
+        "catalyst": "Led large-cap cybersecurity higher amid heightened enterprise focus on AI-related security and encryption risks."
+      },
+      {
+        "ticker": "CMCSA",
+        "company": "Comcast Corporation",
+        "sector": "Communication Services / Cable & Media",
+        "price": "$27.31",
+        "change": "+$2.15",
+        "pct": "+8.55%",
+        "catalyst": "Gained following a Wolfe Research upgrade to Outperform with a $34 price target and broader cable broadband optimism."
+      },
+      {
+        "ticker": "DDOG",
+        "company": "Datadog, Inc.",
+        "sector": "Technology / Cloud Monitoring Software",
+        "price": "$188.88",
+        "change": "+$14.24",
+        "pct": "+8.15%",
+        "catalyst": "Rebounded strongly alongside cloud infrastructure software peers following a multi-session tech pullback."
+      },
+      {
+        "ticker": "HPE",
+        "company": "Hewlett Packard Enterprise Co.",
+        "sector": "Technology / Enterprise Hardware",
+        "price": "$47.18",
+        "change": "+$3.21",
+        "pct": "+7.30%",
+        "catalyst": "Climbed during regular trading hours as investors rotated into legacy enterprise infrastructure names."
+      },
+      {
+        "ticker": "OKTA",
+        "company": "Okta, Inc.",
+        "sector": "Technology / Identity Cybersecurity",
+        "price": "$223.47",
+        "change": "+$14.73",
+        "pct": "+7.06%",
+        "catalyst": "Rallied alongside identity-security peers as investors piled into software names insulated from AI hardware capex scrutiny."
+      },
+      {
+        "ticker": "IBM",
+        "company": "International Business Machines Corp.",
+        "sector": "Technology / IT Services & Software",
+        "price": "$286.19",
+        "change": "+$18.15",
+        "pct": "+6.77%",
+        "catalyst": "Paced Dow Jones gainers after RBC raised its price target to $300 ahead of IBM's Quantum Day event."
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "COGT",
+        "company": "Cogent Biosciences, Inc.",
+        "sector": "Healthcare / Biotechnology",
+        "price": "$26.20",
+        "change": "-$12.27",
+        "pct": "-31.89%",
+        "catalyst": "Plunged after the FDA required additional safety controls on its experimental blood disorder drug bezuclastinib over liver injury risks."
+      },
+      {
+        "ticker": "AAP",
+        "company": "Advance Auto Parts, Inc.",
+        "sector": "Consumer Discretionary / Auto Parts Retail",
+        "price": "$40.75",
+        "change": "-$3.05",
+        "pct": "-6.96%",
+        "catalyst": "Dropped in sympathy with AutoZone's post-earnings selloff amid concerns over commercial auto-parts margin pressure."
+      },
+      {
+        "ticker": "AZO",
+        "company": "AutoZone, Inc.",
+        "sector": "Consumer Discretionary / Auto Parts Retail",
+        "price": "$3,018.95",
+        "change": "-$217.44",
+        "pct": "-6.72%",
+        "catalyst": "Fell despite a same-store-sales beat as analysts questioned growth and margins in its commercial do-it-for-me segment."
+      },
+      {
+        "ticker": "TOL",
+        "company": "Toll Brothers, Inc.",
+        "sector": "Consumer Discretionary / Homebuilding",
+        "price": "$136.71",
+        "change": "-$8.10",
+        "pct": "-5.59%",
+        "catalyst": "Declined after issuing fiscal 2027 home delivery guidance of 8,500 to 9,500 units, missing the 10,535 consensus."
+      },
+      {
+        "ticker": "AGCO",
+        "company": "AGCO Corporation",
+        "sector": "Industrials / Agricultural Machinery",
+        "price": "$97.66",
+        "change": "-$4.44",
+        "pct": "-4.35%",
+        "catalyst": "Slid after disclosing unauthorized access to its manufacturing and business systems that will disrupt order fulfillment and Q4 results."
+      },
+      {
+        "ticker": "PHM",
+        "company": "PulteGroup, Inc.",
+        "sector": "Consumer Discretionary / Homebuilding",
+        "price": "$123.12",
+        "change": "-$5.12",
+        "pct": "-3.99%",
+        "catalyst": "Retreated alongside homebuilding peers following Toll Brothers' soft delivery outlook and 10-year Treasury yields holding above 5%."
+      },
+      {
+        "ticker": "SMCI",
+        "company": "Super Micro Computer, Inc.",
+        "sector": "Technology / AI Servers",
+        "price": "$22.34",
+        "change": "-$0.74",
+        "pct": "-3.21%",
+        "catalyst": "Extended losses as AI server and hardware suppliers remained under pressure ahead of Nvidia's SEC filing deadline."
+      },
+      {
+        "ticker": "LEN",
+        "company": "Lennar Corporation",
+        "sector": "Consumer Discretionary / Homebuilding",
+        "price": "$76.32",
+        "change": "-$2.23",
+        "pct": "-2.84%",
+        "catalyst": "Traded lower in tandem with residential construction stocks on weaker sector delivery forecasts and elevated mortgage rate benchmarks."
+      },
+      {
+        "ticker": "AMD",
+        "company": "Advanced Micro Devices, Inc.",
+        "sector": "Technology / Semiconductors",
+        "price": "$418.96",
+        "change": "-$9.73",
+        "pct": "-2.27%",
+        "catalyst": "Slipped as regulatory scrutiny over U.S. export controls to China weighed on AI chipmakers."
+      },
+      {
+        "ticker": "TMUS",
+        "company": "T-Mobile US, Inc.",
+        "sector": "Communication Services / Wireless Telecom",
+        "price": "$165.34",
+        "change": "-$3.53",
+        "pct": "-2.09%",
+        "catalyst": "Pulled back alongside wireless carriers after AT&T flagged softer fourth-quarter broadband subscriber additions."
+      }
+    ],
+    "catalysts": [
+      "Software & Cybersecurity Divergence vs. AI Hardware: Investors rotated aggressively out of AI semiconductor hardware—where Nvidia (NVDA, -0.8% ahead of its Wednesday Form 10-Q filing deadline) and AMD (AMD, -2.27%) remained under regulatory and governance scrutiny—and into enterprise software and cybersecurity. The First Trust NASDAQ Cybersecurity ETF (CIBR) surged 4.6% as Microsoft President Brad Smith urged Congress to pass bipartisan AI safety legislation in early 2027 and Anthropic updated usage rules blocking cryptographic exploits. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026), (https://realmoney.thestreet.com/market-commentary/software-and-cyber-stocks-lead-a-narrow-advance-ahead-of-the-fomc), (https://www.google.com/intl/en_us/googlefinance/disclaimer).",
+      "FOMC Policy Meeting & Geopolitical Supply Risks: The Federal Reserve began its final two-day policy meeting of 2026, with fed funds futures pricing in a ~95% probability of a 25-basis-point rate hike to a 4.00%–4.25% target range on Wednesday under Chair Kevin Warsh. Meanwhile, energy prices firmed as U.S. Treasury officials signaled tighter enforcement against Iranian crude shipments, keeping inflation expectations elevated ahead of Thursday's November CPI release. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12082026-12353945), (https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913), (https://ca.finance.yahoo.com/news/asian-stocks-advance-nvidia-other-072334310.html), (https://www.barrons.com/articles/stocks-today-fed-rate-decision-review-preview-5e2d0f22)."
+    ]
+  },
+  {
     "timestamp": "2026-12-07T20:00:00+00:00",
     "header": "Monday, December 7, 2026's Report",
     "headline": "U.S. equities closed sharply lower on Monday as a steep selloff in mega-cap technology and AI infrastructure stocks dragged all three major indexes to their lowest levels since November 25. The benchmark 10-year U.S. Treasury yield dipped 1.8 basis points to settle at 5.003% ahead of Wednesday's FOMC rate decision, while Brent crude oil futures dropped 1.90% to settle at $89.89 per barrel. Market sentiment was weighed down by Tesla's terminated merger discussions with SpaceX, Nvidia's delayed quarterly SEC filing, and a nearly 95% market-implied probability of a 25-basis-point Federal Reserve rate hike. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://ceoeconomy.com/article/markets-wrap-2026-12-07), (https://www.investing.com/analysis/golds-relief-rally-masks-the-fragility-of-its-longerterm-outlook-200693152).",
