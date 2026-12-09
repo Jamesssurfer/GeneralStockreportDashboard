@@ -1,6 +1,223 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-01T20:00:00+00:00",
+      "header": "Tuesday, December 1, 2026's Report",
+      "headline": "The S&P 500 and NASDAQ Composite kick off December trading on a positive note as renewed institutional accumulation across mega-cap semiconductors and enterprise cloud software outweighs cautious manufacturing survey data. Following Monday's month-end portfolio rebalancing, Wall Street opened the final month of the year with renewed risk appetite as technology desks rotated back into artificial intelligence hardware and software leaders ahead of key quarterly prints from Salesforce and CrowdStrike. Sovereign fixed-income markets traded steadily following the morning ISM Manufacturing PMI release, allowing the benchmark 10-year U.S. Treasury yield to ease 3 basis points to settle near 4.93%. Concurrently, international energy markets edged modestly lower as Brent crude oil futures slipped toward $93.15 a barrel, with traders weighing steady global supply output against ongoing OPEC+ production quota discussions.",
+      "market_direction": "UP",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "7,789.50",
+          "change": "+35.30 pts",
+          "pct": "+0.46%"
+        },
+        {
+          "name": "NASDAQ Composite (.IXIC)",
+          "value": "26,584.20",
+          "change": "+188.40 pts",
+          "pct": "+0.71%"
+        },
+        {
+          "name": "Dow Jones Industrial Average (.DJI)",
+          "value": "53,482.10",
+          "change": "+113.70 pts",
+          "pct": "+0.21%"
+        }
+      ],
+      "gainers": [
+        {
+          "ticker": "CRWV",
+          "company": "CoreWeave, Inc.",
+          "sector": "Technology / Software—Infrastructure",
+          "price": "$102.45",
+          "change": "+$4.55",
+          "pct": "+4.65%",
+          "catalyst": "Reclaimed the psychological $100 threshold on heavy institutional block volume as neocloud compute demand remained resilient entering December."
+        },
+        {
+          "ticker": "CRWD",
+          "company": "CrowdStrike Holdings",
+          "sector": "Technology / Software—Infrastructure",
+          "price": "$362.80",
+          "change": "+$13.90",
+          "pct": "+3.98%",
+          "catalyst": "Rallied ahead of after-hours quarterly earnings on constructive Wall Street checks around enterprise cybersecurity platform consolidation."
+        },
+        {
+          "ticker": "AMD",
+          "company": "Advanced Micro Devices",
+          "sector": "Technology / Semiconductors",
+          "price": "$202.90",
+          "change": "+$7.10",
+          "pct": "+3.63%",
+          "catalyst": "Reclaimed the $200 level as institutional buyers rotated back into AI accelerator names following Monday's month-end profit-taking."
+        },
+        {
+          "ticker": "SMCI",
+          "company": "Super Micro Computer Inc.",
+          "sector": "Technology / Computer Hardware",
+          "price": "$40.80",
+          "change": "+$1.35",
+          "pct": "+3.42%",
+          "catalyst": "Advanced past near-term resistance on renewed server hardware accumulation heading into year-end data center deployments."
+        },
+        {
+          "ticker": "CRM",
+          "company": "Salesforce, Inc.",
+          "sector": "Technology / Software—Application",
+          "price": "$304.60",
+          "change": "+$9.50",
+          "pct": "+3.22%",
+          "catalyst": "Cleared the $300 mark ahead of quarterly results on accelerating enterprise AI agent adoption expectations."
+        },
+        {
+          "ticker": "NVDA",
+          "company": "NVIDIA Corporation",
+          "sector": "Technology / Semiconductors",
+          "price": "$206.40",
+          "change": "+$5.55",
+          "pct": "+2.76%",
+          "catalyst": "Paced mega-cap technology gainers as easing 10-year Treasury yields supported high-multiple compute hardware valuations."
+        },
+        {
+          "ticker": "MU",
+          "company": "Micron Technology, Inc.",
+          "sector": "Technology / Semiconductors",
+          "price": "$118.10",
+          "change": "+$2.90",
+          "pct": "+2.52%",
+          "catalyst": "Rebounded cleanly alongside memory storage peers on steady institutional accumulation for high-bandwidth memory suppliers."
+        },
+        {
+          "ticker": "AVGO",
+          "company": "Broadcom Inc.",
+          "sector": "Technology / Semiconductors",
+          "price": "$217.50",
+          "change": "+$5.10",
+          "pct": "+2.40%",
+          "catalyst": "Climbed steadily on continued custom AI networking silicon inflows ahead of its upcoming fiscal Q4 earnings release."
+        },
+        {
+          "ticker": "SHOP",
+          "company": "Shopify Inc.",
+          "sector": "Technology / Software—Application",
+          "price": "$126.40",
+          "change": "+$2.80",
+          "pct": "+2.27%",
+          "catalyst": "Extended its post-Black Friday and Cyber Monday breakout as analysts raised holiday-quarter gross merchandise volume estimates."
+        },
+        {
+          "ticker": "WMT",
+          "company": "Walmart Inc.",
+          "sector": "Consumer Defensive / Discount Stores",
+          "price": "$103.15",
+          "change": "+$1.70",
+          "pct": "+1.68%",
+          "catalyst": "Built on Monday's breakout above $100 to set fresh record highs on strong omnichannel holiday retail momentum."
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "VIXY",
+          "company": "ProShares VIX Short-Term",
+          "sector": "Financials / Volatility Proxy",
+          "price": "$10.30",
+          "change": "-$0.65",
+          "pct": "-5.94%",
+          "catalyst": "Dropped sharply as December's positive opening session and calm index action compressed implied equity volatility premiums."
+        },
+        {
+          "ticker": "SOXS",
+          "company": "Direxion Semiconductor Bear",
+          "sector": "Financials / Inverse Industry",
+          "price": "$9.15",
+          "change": "-$0.53",
+          "pct": "-5.48%",
+          "catalyst": "Slipped beneath near-term moving averages as NVIDIA and AMD reclaimed upside momentum across the NASDAQ Composite."
+        },
+        {
+          "ticker": "SQQQ",
+          "company": "ProShares UltraPro Short QQQ",
+          "sector": "Financials / Inverse Index",
+          "price": "$7.52",
+          "change": "-$0.28",
+          "pct": "-3.59%",
+          "catalyst": "Ground lower as the NASDAQ Composite gained 0.71% on broad technology and enterprise software leadership."
+        },
+        {
+          "ticker": "KSS",
+          "company": "Kohl's Corporation",
+          "sector": "Consumer Cyclical / Department Stores",
+          "price": "$14.90",
+          "change": "-$0.40",
+          "pct": "-2.61%",
+          "catalyst": "Extended its multi-session slide as holiday retail flows continued favoring omnichannel and off-price leaders over department stores."
+        },
+        {
+          "ticker": "OXY",
+          "company": "Occidental Petroleum Corp.",
+          "sector": "Energy / Oil & Gas E&P",
+          "price": "$60.15",
+          "change": "-$1.10",
+          "pct": "-1.80%",
+          "catalyst": "Pulled back as Brent crude futures dipped toward $93.15/bbl amid steady global production expectations."
+        },
+        {
+          "ticker": "XOM",
+          "company": "Exxon Mobil Corporation",
+          "sector": "Energy / Oil & Gas Integrated",
+          "price": "$135.40",
+          "change": "-$2.05",
+          "pct": "-1.49%",
+          "catalyst": "Drifted lower alongside integrated oil majors as energy sector ETFs saw minor outflows during the growth-led advance."
+        },
+        {
+          "ticker": "CVX",
+          "company": "Chevron Corporation",
+          "sector": "Energy / Oil & Gas Integrated",
+          "price": "$157.80",
+          "change": "-$1.85",
+          "pct": "-1.16%",
+          "catalyst": "Traded lower in tandem with softer international crude benchmarks and broader rotation into technology equities."
+        },
+        {
+          "ticker": "UNH",
+          "company": "UnitedHealth Group Inc.",
+          "sector": "Healthcare / Healthcare Plans",
+          "price": "$652.10",
+          "change": "-$6.80",
+          "pct": "-1.03%",
+          "catalyst": "Experienced mild profit-taking after pacing Dow Jones gainers during Monday's month-end defensive rotation."
+        },
+        {
+          "ticker": "NEE",
+          "company": "NextEra Energy, Inc.",
+          "sector": "Utilities / Utilities—Regulated Electric",
+          "price": "$76.90",
+          "change": "-$0.75",
+          "pct": "-0.97%",
+          "catalyst": "Eased lower as portfolio managers reallocated defensive utility weightings back into cyclical and software growth names."
+        },
+        {
+          "ticker": "T",
+          "company": "AT&T Inc.",
+          "sector": "Communication Services / Telecom Services",
+          "price": "$19.98",
+          "change": "-$0.17",
+          "pct": "-0.84%",
+          "catalyst": "Slipped just below the $20 threshold on muted volume as legacy telecom carriers lagged the broader market rally."
+        }
+      ],
+      "catalysts": [
+        "Semiconductors & Cloud Infrastructure Reclaim Leadership on Day One of December: Following Monday's month-end rebalancing dip, institutional desks aggressively re-engaged AI compute and hardware leaders, lifting CoreWeave ($CRWV +4.65%), Advanced Micro Devices ($AMD +3.63%), and NVIDIA ($NVDA +2.76%) as the 10-year Treasury yield eased back toward 4.93%.",
+        "Enterprise Software Positioned Ahead of Q3 Earnings Wave: Software applications and cybersecurity platforms captured strong pre-earnings inflows led by CrowdStrike ($CRWD +3.98%) and Salesforce ($CRM +3.22%), setting a constructive bar ahead of after-hours financial prints and Friday's pivotal November nonfarm payrolls report.",
+        "Compile a post-market breakdown analyzing CrowdStrike ($CRWD) and Salesforce ($CRM) earnings reactions heading into Wednesday's session?",
+        "Run a specialized scan on semiconductor and software stocks breaking out to multi-month highs early in December?",
+        "Adjust the active $7.00 programmatic filter parameters before today's session close?"
+      ]
+    },
+    {
       "timestamp": "2026-11-30T20:00:00+00:00",
       "header": "Monday, November 30, 2026's Report",
       "headline": "The S&P 500 and NASDAQ Composite wrap up November trading on a mixed, cautious note as month-end institutional portfolio rebalancing and profit-taking across mega-cap semiconductors counterbalance strong Cyber Monday e-commerce momentum. Following Friday's abbreviated Black Friday advance, Wall Street experienced heightened cross-asset rotation during Monday's session as fund managers locked in November gains ahead of December's economic calendar and Friday's nonfarm payrolls print. Sovereign fixed-income markets traded slightly defensively on month-end duration adjustments, nudging the benchmark 10-year U.S. Treasury yield up 3 basis points to settle near 4.96%. Concurrently, international energy markets firmed modestly as Brent crude oil futures edged higher toward $93.85 a barrel, with traders weighing steady winter distillate demand against upcoming OPEC+ production quota deliberations.",
@@ -683,7 +900,9 @@
         "Sticky October Core PCE & FOMC Minutes Lift Yields: Pre-holiday macro data showed October core Personal Consumption Expenditures (PCE) inflation rising slightly above consensus forecasts, while FOMC minutes underscored policymakers' reluctance to rush additional rate cuts amid resilient consumer spending. The releases pushed the 10-year Treasury yield up to 4.95% and prompted light profit-taking across rate-sensitive semiconductors ($AMD -2.34%, $NVDA -1.55%).",
         "Enterprise PC Hardware Weakness Contrasts With Industrial & Software Beats: Corporate earnings produced sharp sector divergence heading into Thanksgiving. Dell Technologies ($DELL -8.99%) and HP Inc. ($HPQ -7.45%) tumbled on sluggish commercial PC refresh cycles, whereas Deere & Company ($DE +5.77%) and Autodesk ($ADSK +4.26%) rallied strongly on upbeat margin and subscription guidance."
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-24T20:00:00+00:00",
       "header": "Tuesday, November 24, 2026's Report",
@@ -900,9 +1119,7 @@
         "Run a specialized scan tracking retail and software stocks breaking out to 52-week highs ahead of Black Friday?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-23T20:00:00+00:00",
       "header": "Monday, November 23, 2026's Report",
@@ -12249,7 +12466,9 @@
         "The Grab Holdings / Atome Deal Rumours: A major corporate catalyst shook international technology circles following reports that everything-app giant Grab Holdings ($GRAB) is in active discussions to fully acquire Singapore-based fintech provider Atome Financial [Stock Market Today, Sept. 10: Grab Holdings Slips on Atome Fintech Acquisition Reports]. The expansion move triggered short-term equity pressure over near-term profitability timelines, despite Grab's recent strong Q2 metrics [Stock Market Today, Sept. 10: Grab Holdings Slips on Atome Fintech Acquisition Reports].",
         "Alphabet's Massive European Infrastructure Deployment: In the cloud computing tier, Alphabet Inc. ($GOOG) disclosed a premier $15.1 billion infrastructure investment in Finland [Company News for Sep 10, 2026 - Yahoo Finance]. The massive data project features an integrated nuclear energy supply framework [Company News for Sep 10, 2026 - Yahoo Finance], cementing Big Tech's strategic shift toward carbon-free nuclear grids to supply processing workloads."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-09T20:00:00+00:00",
       "header": "Wednesday, September 9, 2026's Report",
@@ -12463,9 +12682,7 @@
         "Meta's Chatbot Muse Deployment: The premier corporate catalyst focused on Meta Platforms ($META), which successfully countered the index downturn after launching its standalone AI chatbot agent, Muse. Wall Street firms immediately issued highly bullish research updates, stating that the consumer-facing AI messaging lifecycle is fundamentally underpriced inside current baseline equity estimates.",
         "The Disappointment of the Bond Buyback Extension: Geopolitically and macroeconomically, the market turned defensive following statements from Treasury Secretary Scott Bessent detailing the expansion parameters of the sovereign debt buyback operation. The programmatic setup fell short of the larger interventions expected by institutions, sparking a sharp bond liquidation that pushed the 10-year Treasury yield up past 4.83%."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-08T20:00:00+00:00",
       "header": "Tuesday, September 8, 2026's Report",

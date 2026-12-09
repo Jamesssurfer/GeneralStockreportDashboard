@@ -1,5 +1,200 @@
 [
   {
+    "timestamp": "2026-12-07T20:00:00+00:00",
+    "header": "Monday, December 7, 2026's Report",
+    "headline": "U.S. equities closed sharply lower on Monday as a steep selloff in mega-cap technology and AI infrastructure stocks dragged all three major indexes to their lowest levels since November 25. The benchmark 10-year U.S. Treasury yield dipped 1.8 basis points to settle at 5.003% ahead of Wednesday's FOMC rate decision, while Brent crude oil futures dropped 1.90% to settle at $89.89 per barrel. Market sentiment was weighed down by Tesla's terminated merger discussions with SpaceX, Nvidia's delayed quarterly SEC filing, and a nearly 95% market-implied probability of a 25-basis-point Federal Reserve rate hike. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://ceoeconomy.com/article/markets-wrap-2026-12-07), (https://www.investing.com/analysis/golds-relief-rally-masks-the-fragility-of-its-longerterm-outlook-200693152).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "AGXI",
+        "company": "Ace Green Holdings, Inc.",
+        "sector": "Industrials / Battery Recycling",
+        "price": "$130.00",
+        "change": "+$108.80",
+        "pct": "+513.21%",
+        "catalyst": "Experienced extreme post-SPAC volatility and short-squeeze momentum following its recent Nasdaq listing."
+      },
+      {
+        "ticker": "JLHL",
+        "company": "Julong Holding Limited",
+        "sector": "Industrials / Engineering Services",
+        "price": "$9.42",
+        "change": "+$5.19",
+        "pct": "+122.85%",
+        "catalyst": "Surged on heavy speculative volume exceeding 25 times its 90-day average."
+      },
+      {
+        "ticker": "FVN",
+        "company": "Future Vision II Acquisition Corp.",
+        "sector": "Financials / SPAC",
+        "price": "$23.70",
+        "change": "+$6.41",
+        "pct": "+37.10%",
+        "catalyst": "Rallied sharply during regular trading hours amid heightened speculative SPAC inflows."
+      },
+      {
+        "ticker": "MOD",
+        "company": "Modexus Solutions, Inc.",
+        "sector": "Industrials / Data Center Cooling",
+        "price": "$189.06",
+        "change": "+$46.47",
+        "pct": "+32.59%",
+        "catalyst": "Jumped after reports surfaced that Samsung Electronics was nearing a $15 billion acquisition of the company."
+      },
+      {
+        "ticker": "VEEA",
+        "company": "Veea Inc.",
+        "sector": "Technology / Edge Computing",
+        "price": "$7.19",
+        "change": "+$1.58",
+        "pct": "+28.16%",
+        "catalyst": "Climbed after signing a $1.08 billion share-exchange agreement to acquire NovaGen Longevity."
+      },
+      {
+        "ticker": "COIN",
+        "company": "Coinbase Global, Inc.",
+        "sector": "Financials / Crypto Exchange",
+        "price": "$98.27",
+        "change": "+$6.95",
+        "pct": "+7.61%",
+        "catalyst": "Rebounded strongly as Bitcoin stabilized near $48,000 following a steep weekend selloff."
+      },
+      {
+        "ticker": "CHTR",
+        "company": "Charter Communications, Inc.",
+        "sector": "Communication Services / Telecom",
+        "price": "$158.62",
+        "change": "+$8.33",
+        "pct": "+5.54%",
+        "catalyst": "Led defensive rotation into communication services as investors rotated out of high-multiple semiconductor names."
+      },
+      {
+        "ticker": "APP",
+        "company": "AppLovin Corporation",
+        "sector": "Technology / AdTech Software",
+        "price": "$408.20",
+        "change": "+$20.69",
+        "pct": "+5.34%",
+        "catalyst": "Advanced ahead of its scheduled presentation at the Nasdaq 55th Investor Conference."
+      },
+      {
+        "ticker": "DXCM",
+        "company": "DexCom, Inc.",
+        "sector": "Healthcare / Medical Devices",
+        "price": "$76.13",
+        "change": "+$3.61",
+        "pct": "+4.98%",
+        "catalyst": "Benefited from defensive healthcare inflows amid broad equity market risk-off positioning."
+      },
+      {
+        "ticker": "META",
+        "company": "Meta Platforms, Inc.",
+        "sector": "Communication Services / Interactive Media",
+        "price": "$650.60",
+        "change": "+$24.90",
+        "pct": "+3.98%",
+        "catalyst": "Gained after launching its personal AI agent \"Muse\" across the European Union alongside a reiterated Morgan Stanley Overweight rating."
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "AGXI",
+        "company": "Ace Green Holdings, Inc.",
+        "sector": "Industrials / Battery Recycling",
+        "price": "$130.00",
+        "change": "+$108.80",
+        "pct": "+513.21%",
+        "catalyst": "Experienced extreme post-SPAC volatility and short-squeeze momentum following its recent Nasdaq listing."
+      },
+      {
+        "ticker": "JLHL",
+        "company": "Julong Holding Limited",
+        "sector": "Industrials / Engineering Services",
+        "price": "$9.42",
+        "change": "+$5.19",
+        "pct": "+122.85%",
+        "catalyst": "Surged on heavy speculative volume exceeding 25 times its 90-day average."
+      },
+      {
+        "ticker": "FVN",
+        "company": "Future Vision II Acquisition Corp.",
+        "sector": "Financials / SPAC",
+        "price": "$23.70",
+        "change": "+$6.41",
+        "pct": "+37.10%",
+        "catalyst": "Rallied sharply during regular trading hours amid heightened speculative SPAC inflows."
+      },
+      {
+        "ticker": "MOD",
+        "company": "Modexus Solutions, Inc.",
+        "sector": "Industrials / Data Center Cooling",
+        "price": "$189.06",
+        "change": "+$46.47",
+        "pct": "+32.59%",
+        "catalyst": "Jumped after reports surfaced that Samsung Electronics was nearing a $15 billion acquisition of the company."
+      },
+      {
+        "ticker": "VEEA",
+        "company": "Veea Inc.",
+        "sector": "Technology / Edge Computing",
+        "price": "$7.19",
+        "change": "+$1.58",
+        "pct": "+28.16%",
+        "catalyst": "Climbed after signing a $1.08 billion share-exchange agreement to acquire NovaGen Longevity."
+      },
+      {
+        "ticker": "COIN",
+        "company": "Coinbase Global, Inc.",
+        "sector": "Financials / Crypto Exchange",
+        "price": "$98.27",
+        "change": "+$6.95",
+        "pct": "+7.61%",
+        "catalyst": "Rebounded strongly as Bitcoin stabilized near $48,000 following a steep weekend selloff."
+      },
+      {
+        "ticker": "CHTR",
+        "company": "Charter Communications, Inc.",
+        "sector": "Communication Services / Telecom",
+        "price": "$158.62",
+        "change": "+$8.33",
+        "pct": "+5.54%",
+        "catalyst": "Led defensive rotation into communication services as investors rotated out of high-multiple semiconductor names."
+      },
+      {
+        "ticker": "APP",
+        "company": "AppLovin Corporation",
+        "sector": "Technology / AdTech Software",
+        "price": "$408.20",
+        "change": "+$20.69",
+        "pct": "+5.34%",
+        "catalyst": "Advanced ahead of its scheduled presentation at the Nasdaq 55th Investor Conference."
+      },
+      {
+        "ticker": "DXCM",
+        "company": "DexCom, Inc.",
+        "sector": "Healthcare / Medical Devices",
+        "price": "$76.13",
+        "change": "+$3.61",
+        "pct": "+4.98%",
+        "catalyst": "Benefited from defensive healthcare inflows amid broad equity market risk-off positioning."
+      },
+      {
+        "ticker": "META",
+        "company": "Meta Platforms, Inc.",
+        "sector": "Communication Services / Interactive Media",
+        "price": "$650.60",
+        "change": "+$24.90",
+        "pct": "+3.98%",
+        "catalyst": "Gained after launching its personal AI agent \"Muse\" across the European Union alongside a reiterated Morgan Stanley Overweight rating."
+      }
+    ],
+    "catalysts": [
+      "AI Infrastructure & Mega-Cap Tech Unwind: Nvidia (NVDA, -5.72% to $130.87) weighed heavily on major indexes after disclosing material weaknesses in internal financial reporting controls alongside a delayed Form 10-Q filing. Sentiment across AI infrastructure cooled further after Bloomberg Intelligence lowered its 2027–2030 neocloud capital expenditure forecast, pressuring data center power and storage plays like Vertiv (VRT), Bloom Energy (BE), and CoreWeave (CRWV). (https://www.moomoo.com/community/feed/options-scan-nvidia-leads-with-6-million-contracts-meta-volume-117749446606854), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.chartmill.com/news/VRT/Chartmill-59590-SP-500-Top-Movers-Gainers-and-Losers-for-Dec-7-2026), (https://finance.yahoo.com/markets/stocks/articles/nvidia-tesla-drag-nasdaq-down-211036172.html), (https://www.tradingkey.com/markets/stocks).",
+      "Tesla–SpaceX Merger Collapse & Fed Rate Hike Positioning: Tesla (TSLA) suffered its steepest single-day drop in months after officially calling off merger talks with SpaceX over deal terms. Meanwhile, equity and bond markets positioned defensively ahead of the December 9 FOMC decision, with Fed funds futures pricing in a ~95% probability of a 25-basis-point rate hike. (https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://www.facebook.com/schwabnetwork/posts/december-7-2026-tsla-and-spcx-officially-terminated-merger-discussions-after-the/1775206754606679/)."
+    ]
+  },
+  {
     "timestamp": "2026-12-04T20:00:00+00:00",
     "header": "Friday, December 4, 2026's Report",
     "headline": "A steep sell-off across semiconductors and artificial intelligence infrastructure leaders drags the NASDAQ Composite down 2.37% and snaps the S&P 500's hold above recent support, following reports of a delayed NVIDIA 10-Q filing, OpenAI revenue shortfalls, and an unexpected November payrolls contraction. Fixed-income desks recorded a steady safe-haven bid after November Nonfarm Payrolls showed U.S. employers shed 6,000 jobs (versus expectations for +86,000), pulling the benchmark 10-year U.S. Treasury yield down 7 basis points to settle near 5.02%. Concurrently, global energy benchmarks retreated as rising U.S. crude inventories and 2027 oversupply concerns outweighed Persian Gulf maritime threats, dragging front-month international Brent crude futures down 1.41% to settle at $91.63 a barrel (with the spot contract at $91.44). (https://tradingeconomics.com/commodity/brent-crude-oil), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://www.theglobeandmail.com/investing/markets/stocks/AVGO/pressreleases/9148780/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/).",
@@ -641,223 +836,6 @@
       "Cooler ADP Payrolls Ease Treasury Yields Ahead of Friday's Jobs Report: Softer-than-expected private-sector hiring data pulled the 10-year U.S. Treasury yield down to 4.89%, providing valuation support for high-multiple growth equities ($NVDA +2.64%, $CRWV +3.95%) ahead of Thursday's weekly jobless claims and Friday's official November nonfarm payrolls release.",
       "Compile a watch-matrix tracking after-hours earnings reactions (Snowflake, Five Below) and today's weekly jobless claims release?",
       "Run a specialized scan on enterprise software and cybersecurity stocks breaking out to multi-month highs?",
-      "Adjust the active $7.00 programmatic filter parameters before today's session close?"
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T20:00:00+00:00",
-    "header": "Tuesday, December 1, 2026's Report",
-    "headline": "The S&P 500 and NASDAQ Composite kick off December trading on a positive note as renewed institutional accumulation across mega-cap semiconductors and enterprise cloud software outweighs cautious manufacturing survey data. Following Monday's month-end portfolio rebalancing, Wall Street opened the final month of the year with renewed risk appetite as technology desks rotated back into artificial intelligence hardware and software leaders ahead of key quarterly prints from Salesforce and CrowdStrike. Sovereign fixed-income markets traded steadily following the morning ISM Manufacturing PMI release, allowing the benchmark 10-year U.S. Treasury yield to ease 3 basis points to settle near 4.93%. Concurrently, international energy markets edged modestly lower as Brent crude oil futures slipped toward $93.15 a barrel, with traders weighing steady global supply output against ongoing OPEC+ production quota discussions.",
-    "market_direction": "UP",
-    "indexes": [
-      {
-        "name": "S&P 500 Index (.INX)",
-        "value": "7,789.50",
-        "change": "+35.30 pts",
-        "pct": "+0.46%"
-      },
-      {
-        "name": "NASDAQ Composite (.IXIC)",
-        "value": "26,584.20",
-        "change": "+188.40 pts",
-        "pct": "+0.71%"
-      },
-      {
-        "name": "Dow Jones Industrial Average (.DJI)",
-        "value": "53,482.10",
-        "change": "+113.70 pts",
-        "pct": "+0.21%"
-      }
-    ],
-    "gainers": [
-      {
-        "ticker": "CRWV",
-        "company": "CoreWeave, Inc.",
-        "sector": "Technology / Software—Infrastructure",
-        "price": "$102.45",
-        "change": "+$4.55",
-        "pct": "+4.65%",
-        "catalyst": "Reclaimed the psychological $100 threshold on heavy institutional block volume as neocloud compute demand remained resilient entering December."
-      },
-      {
-        "ticker": "CRWD",
-        "company": "CrowdStrike Holdings",
-        "sector": "Technology / Software—Infrastructure",
-        "price": "$362.80",
-        "change": "+$13.90",
-        "pct": "+3.98%",
-        "catalyst": "Rallied ahead of after-hours quarterly earnings on constructive Wall Street checks around enterprise cybersecurity platform consolidation."
-      },
-      {
-        "ticker": "AMD",
-        "company": "Advanced Micro Devices",
-        "sector": "Technology / Semiconductors",
-        "price": "$202.90",
-        "change": "+$7.10",
-        "pct": "+3.63%",
-        "catalyst": "Reclaimed the $200 level as institutional buyers rotated back into AI accelerator names following Monday's month-end profit-taking."
-      },
-      {
-        "ticker": "SMCI",
-        "company": "Super Micro Computer Inc.",
-        "sector": "Technology / Computer Hardware",
-        "price": "$40.80",
-        "change": "+$1.35",
-        "pct": "+3.42%",
-        "catalyst": "Advanced past near-term resistance on renewed server hardware accumulation heading into year-end data center deployments."
-      },
-      {
-        "ticker": "CRM",
-        "company": "Salesforce, Inc.",
-        "sector": "Technology / Software—Application",
-        "price": "$304.60",
-        "change": "+$9.50",
-        "pct": "+3.22%",
-        "catalyst": "Cleared the $300 mark ahead of quarterly results on accelerating enterprise AI agent adoption expectations."
-      },
-      {
-        "ticker": "NVDA",
-        "company": "NVIDIA Corporation",
-        "sector": "Technology / Semiconductors",
-        "price": "$206.40",
-        "change": "+$5.55",
-        "pct": "+2.76%",
-        "catalyst": "Paced mega-cap technology gainers as easing 10-year Treasury yields supported high-multiple compute hardware valuations."
-      },
-      {
-        "ticker": "MU",
-        "company": "Micron Technology, Inc.",
-        "sector": "Technology / Semiconductors",
-        "price": "$118.10",
-        "change": "+$2.90",
-        "pct": "+2.52%",
-        "catalyst": "Rebounded cleanly alongside memory storage peers on steady institutional accumulation for high-bandwidth memory suppliers."
-      },
-      {
-        "ticker": "AVGO",
-        "company": "Broadcom Inc.",
-        "sector": "Technology / Semiconductors",
-        "price": "$217.50",
-        "change": "+$5.10",
-        "pct": "+2.40%",
-        "catalyst": "Climbed steadily on continued custom AI networking silicon inflows ahead of its upcoming fiscal Q4 earnings release."
-      },
-      {
-        "ticker": "SHOP",
-        "company": "Shopify Inc.",
-        "sector": "Technology / Software—Application",
-        "price": "$126.40",
-        "change": "+$2.80",
-        "pct": "+2.27%",
-        "catalyst": "Extended its post-Black Friday and Cyber Monday breakout as analysts raised holiday-quarter gross merchandise volume estimates."
-      },
-      {
-        "ticker": "WMT",
-        "company": "Walmart Inc.",
-        "sector": "Consumer Defensive / Discount Stores",
-        "price": "$103.15",
-        "change": "+$1.70",
-        "pct": "+1.68%",
-        "catalyst": "Built on Monday's breakout above $100 to set fresh record highs on strong omnichannel holiday retail momentum."
-      }
-    ],
-    "losers": [
-      {
-        "ticker": "VIXY",
-        "company": "ProShares VIX Short-Term",
-        "sector": "Financials / Volatility Proxy",
-        "price": "$10.30",
-        "change": "-$0.65",
-        "pct": "-5.94%",
-        "catalyst": "Dropped sharply as December's positive opening session and calm index action compressed implied equity volatility premiums."
-      },
-      {
-        "ticker": "SOXS",
-        "company": "Direxion Semiconductor Bear",
-        "sector": "Financials / Inverse Industry",
-        "price": "$9.15",
-        "change": "-$0.53",
-        "pct": "-5.48%",
-        "catalyst": "Slipped beneath near-term moving averages as NVIDIA and AMD reclaimed upside momentum across the NASDAQ Composite."
-      },
-      {
-        "ticker": "SQQQ",
-        "company": "ProShares UltraPro Short QQQ",
-        "sector": "Financials / Inverse Index",
-        "price": "$7.52",
-        "change": "-$0.28",
-        "pct": "-3.59%",
-        "catalyst": "Ground lower as the NASDAQ Composite gained 0.71% on broad technology and enterprise software leadership."
-      },
-      {
-        "ticker": "KSS",
-        "company": "Kohl's Corporation",
-        "sector": "Consumer Cyclical / Department Stores",
-        "price": "$14.90",
-        "change": "-$0.40",
-        "pct": "-2.61%",
-        "catalyst": "Extended its multi-session slide as holiday retail flows continued favoring omnichannel and off-price leaders over department stores."
-      },
-      {
-        "ticker": "OXY",
-        "company": "Occidental Petroleum Corp.",
-        "sector": "Energy / Oil & Gas E&P",
-        "price": "$60.15",
-        "change": "-$1.10",
-        "pct": "-1.80%",
-        "catalyst": "Pulled back as Brent crude futures dipped toward $93.15/bbl amid steady global production expectations."
-      },
-      {
-        "ticker": "XOM",
-        "company": "Exxon Mobil Corporation",
-        "sector": "Energy / Oil & Gas Integrated",
-        "price": "$135.40",
-        "change": "-$2.05",
-        "pct": "-1.49%",
-        "catalyst": "Drifted lower alongside integrated oil majors as energy sector ETFs saw minor outflows during the growth-led advance."
-      },
-      {
-        "ticker": "CVX",
-        "company": "Chevron Corporation",
-        "sector": "Energy / Oil & Gas Integrated",
-        "price": "$157.80",
-        "change": "-$1.85",
-        "pct": "-1.16%",
-        "catalyst": "Traded lower in tandem with softer international crude benchmarks and broader rotation into technology equities."
-      },
-      {
-        "ticker": "UNH",
-        "company": "UnitedHealth Group Inc.",
-        "sector": "Healthcare / Healthcare Plans",
-        "price": "$652.10",
-        "change": "-$6.80",
-        "pct": "-1.03%",
-        "catalyst": "Experienced mild profit-taking after pacing Dow Jones gainers during Monday's month-end defensive rotation."
-      },
-      {
-        "ticker": "NEE",
-        "company": "NextEra Energy, Inc.",
-        "sector": "Utilities / Utilities—Regulated Electric",
-        "price": "$76.90",
-        "change": "-$0.75",
-        "pct": "-0.97%",
-        "catalyst": "Eased lower as portfolio managers reallocated defensive utility weightings back into cyclical and software growth names."
-      },
-      {
-        "ticker": "T",
-        "company": "AT&T Inc.",
-        "sector": "Communication Services / Telecom Services",
-        "price": "$19.98",
-        "change": "-$0.17",
-        "pct": "-0.84%",
-        "catalyst": "Slipped just below the $20 threshold on muted volume as legacy telecom carriers lagged the broader market rally."
-      }
-    ],
-    "catalysts": [
-      "Semiconductors & Cloud Infrastructure Reclaim Leadership on Day One of December: Following Monday's month-end rebalancing dip, institutional desks aggressively re-engaged AI compute and hardware leaders, lifting CoreWeave ($CRWV +4.65%), Advanced Micro Devices ($AMD +3.63%), and NVIDIA ($NVDA +2.76%) as the 10-year Treasury yield eased back toward 4.93%.",
-      "Enterprise Software Positioned Ahead of Q3 Earnings Wave: Software applications and cybersecurity platforms captured strong pre-earnings inflows led by CrowdStrike ($CRWD +3.98%) and Salesforce ($CRM +3.22%), setting a constructive bar ahead of after-hours financial prints and Friday's pivotal November nonfarm payrolls report.",
-      "Compile a post-market breakdown analyzing CrowdStrike ($CRWD) and Salesforce ($CRM) earnings reactions heading into Wednesday's session?",
-      "Run a specialized scan on semiconductor and software stocks breaking out to multi-month highs early in December?",
       "Adjust the active $7.00 programmatic filter parameters before today's session close?"
     ]
   }
