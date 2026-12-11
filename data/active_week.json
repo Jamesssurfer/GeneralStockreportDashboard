@@ -1,5 +1,200 @@
 [
   {
+    "timestamp": "2026-12-10T20:00:00+00:00",
+    "header": "Thursday, December 10, 2026's Report",
+    "headline": "U.S. equities suffered a broad, steep selloff on Thursday as renewed AI data center financing concerns collided with persistent inflation data and hawkish Federal Reserve rate projections, sending the Dow tumbling nearly 1,587 points. The benchmark 10-year U.S. Treasury yield settled near 4.92% after paring an early CPI-driven spike toward 4.99%, while Brent crude oil futures rose 0.52% to settle at $90.18 per barrel. Market sentiment deteriorated across all 11 S&P 500 sectors after November annual CPI came in at 3.7%—reinforcing expectations for additional rate hikes in 2027—and Nvidia-backed Nscale paused construction on a major West Virginia AI data center campus due to financing hurdles. (https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12102026-12363209), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco), (https://www.latimes.com/business/story/2026-12-10/s-p-500-sinks-2-9-dow-drops-1-500-in-wipeout-on-wall-street-as-inflation-stays-high), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/).",
+    "market_direction": "DOWN",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "FEIM",
+        "company": "Frequency Electronics, Inc.",
+        "sector": "Technology / Precision Timing",
+        "price": "$78.63",
+        "change": "+$17.89",
+        "pct": "+29.45%",
+        "catalyst": "Surged after reporting fiscal Q2 EPS of $0.46 (vs. $0.20 consensus) on 35% revenue growth and a record 56% gross margin."
+      },
+      {
+        "ticker": "MATW",
+        "company": "Matthews International Corp.",
+        "sector": "Industrials / Industrial Tech",
+        "price": "$20.68",
+        "change": "+$3.81",
+        "pct": "+22.58%",
+        "catalyst": "Rallied after entering an IP licensing and settlement agreement with Tesla to dismiss dry battery electrode litigation."
+      },
+      {
+        "ticker": "CPRT",
+        "company": "Copart, Inc.",
+        "sector": "Industrials / Online Vehicle Auctions",
+        "price": "$31.95",
+        "change": "+$1.36",
+        "pct": "+4.46%",
+        "catalyst": "Paced S&P 500 gainers as investors rotated into defensive, cash-generative business services amid the broader tech rout."
+      },
+      {
+        "ticker": "AZO",
+        "company": "AutoZone, Inc.",
+        "sector": "Consumer Discretionary / Auto Parts",
+        "price": "$3,150.14",
+        "change": "+$69.59",
+        "pct": "+2.26%",
+        "catalyst": "Rebounded from Tuesday's post-earnings drop as defensive retail demand attracted safe-haven equity flows."
+      },
+      {
+        "ticker": "AVGO",
+        "company": "Broadcom Inc.",
+        "sector": "Technology / Semiconductors",
+        "price": "$322.66",
+        "change": "+$6.30",
+        "pct": "+1.99%",
+        "catalyst": "Stood as the sole major AI chip gainer after Q4 AI revenue jumped 245% to $22.3 billion and management raised FY27 AI sales guidance to $125 billion."
+      },
+      {
+        "ticker": "VRSK",
+        "company": "Verisk Analytics, Inc.",
+        "sector": "Industrials / Data Analytics",
+        "price": "$212.68",
+        "change": "+$4.13",
+        "pct": "+1.98%",
+        "catalyst": "Advanced on defensive institutional rotation into recurring insurance data and analytics providers."
+      },
+      {
+        "ticker": "HUM",
+        "company": "Humana Inc.",
+        "sector": "Healthcare / Managed Care",
+        "price": "$432.13",
+        "change": "+$8.14",
+        "pct": "+1.92%",
+        "catalyst": "Gained as managed healthcare names served as defensive shelters during the broad market selloff."
+      },
+      {
+        "ticker": "GKOS",
+        "company": "Glaukos Corporation",
+        "sector": "Healthcare / Medical Devices",
+        "price": "$148.20",
+        "change": "+$2.62",
+        "pct": "+1.80%",
+        "catalyst": "Climbed alongside select medical technology peers showing positive relative strength against the broader market decline."
+      },
+      {
+        "ticker": "AGNC",
+        "company": "AGNC Investment Corp.",
+        "sector": "Financials / Mortgage REIT",
+        "price": "$9.54",
+        "change": "+$0.26",
+        "pct": "+2.80%",
+        "catalyst": "Moved higher as 10-year Treasury yields eased back toward 4.92% during afternoon trading."
+      },
+      {
+        "ticker": "NLY",
+        "company": "Annaly Capital Management",
+        "sector": "Financials / Mortgage REIT",
+        "price": "$20.15",
+        "change": "+$0.36",
+        "pct": "+1.82%",
+        "catalyst": "Advanced in tandem with agency mortgage REIT peers as bond prices firmed on safe-haven demand."
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "BIRK",
+        "company": "Birkenstock Holding plc",
+        "sector": "Consumer Discretionary / Footwear",
+        "price": "$25.01",
+        "change": "-$7.49",
+        "pct": "-23.05%",
+        "catalyst": "Plunged after issuing soft FY27 constant-currency revenue growth guidance of 5%–6% and flagging elevated U.S. Boston clog inventory."
+      },
+      {
+        "ticker": "CIEN",
+        "company": "Ciena Corporation",
+        "sector": "Technology / Optical Networking",
+        "price": "$231.94",
+        "change": "-$32.31",
+        "pct": "-12.23%",
+        "catalyst": "Tumbled as fiscal Q4 adjusted EPS of $1.89 missed consensus estimates due to inventory charges weighing on gross margins."
+      },
+      {
+        "ticker": "NBIS",
+        "company": "Nebius Group N.V.",
+        "sector": "Technology / Neocloud AI Infra",
+        "price": "$38.40",
+        "change": "-$4.27",
+        "pct": "-10.01%",
+        "catalyst": "Slid sharply after rival neocloud Nscale halted West Virginia data center construction over financing difficulties."
+      },
+      {
+        "ticker": "URI",
+        "company": "United Rentals, Inc.",
+        "sector": "Industrials / Equipment Rental",
+        "price": "$1,048.54",
+        "change": "-$119.90",
+        "pct": "-10.26%",
+        "catalyst": "Dropped in sympathy with Caterpillar as paused AI data center projects raised concerns over commercial construction equipment demand."
+      },
+      {
+        "ticker": "AMAT",
+        "company": "Applied Materials, Inc.",
+        "sector": "Technology / Semiconductor Equipment",
+        "price": "$296.65",
+        "change": "-$29.33",
+        "pct": "-9.00%",
+        "catalyst": "Sold off heavily alongside wafer fabrication equipment peers amid broader AI capex scrutiny."
+      },
+      {
+        "ticker": "PFG",
+        "company": "Principal Financial Group",
+        "sector": "Financials / Asset Management",
+        "price": "$97.98",
+        "change": "-$9.50",
+        "pct": "-8.84%",
+        "catalyst": "Declined sharply amid broad financial sector weakness and reported system outage litigation headlines."
+      },
+      {
+        "ticker": "VRT",
+        "company": "Vertiv Holdings Co.",
+        "sector": "Industrials / Data Center Cooling",
+        "price": "$170.13",
+        "change": "-$14.89",
+        "pct": "-8.05%",
+        "catalyst": "Retreated as Nscale's data center pause triggered fresh selling across power and thermal infrastructure suppliers."
+      },
+      {
+        "ticker": "CAT",
+        "company": "Caterpillar Inc.",
+        "sector": "Industrials / Heavy Machinery",
+        "price": "$528.78",
+        "change": "-$46.09",
+        "pct": "-8.02%",
+        "catalyst": "Paced Dow Jones decliners after partner Nscale paused construction on its West Virginia AI data center campus."
+      },
+      {
+        "ticker": "INTC",
+        "company": "Intel Corporation",
+        "sector": "Technology / Semiconductors",
+        "price": "$53.30",
+        "change": "-$4.25",
+        "pct": "-7.38%",
+        "catalyst": "Tumbled alongside legacy and AI chipmakers as semiconductor stocks suffered their worst broad selloff in weeks."
+      },
+      {
+        "ticker": "NVDA",
+        "company": "Nvidia Corporation",
+        "sector": "Technology / AI Semiconductors",
+        "price": "$125.57",
+        "change": "-$7.25",
+        "pct": "-5.46%",
+        "catalyst": "Closed near a 2026 low after its delayed Form 10-Q flagged possible U.S. export-control fines and CEO Jensen Huang testified before the House Intelligence Committee."
+      }
+    ],
+    "catalysts": [
+      "AI Data Center Financing Jitters vs. Broadcom's Blowout: AI infrastructure stocks tumbled after Nvidia-backed neocloud Nscale paused construction on a major West Virginia data center project for Anthropic due to funding delays, dragging down equipment and neocloud peers including Caterpillar (CAT, -8.02%), Vertiv (VRT, -8.05%), CoreWeave (CRWV, -6%), and Nebius (NBIS, -10.01%). Broadcom (AVGO, +1.99%) stood out as a rare bright spot after posting 245% year-over-year AI chip revenue growth and raising its fiscal 2027 AI revenue target to $125 billion. (https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-10-230238630.html), (https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html), (https://www.barrons.com/articles/stock-movers-61955ff2).",
+      "In-Line November CPI Reinforces Hawkish Fed Rate Path: November headline CPI dipped 0.1% month-over-month while holding at 3.7% year-over-year (and core CPI at 2.9% YoY), matching consensus estimates. Coming just one day after the Federal Reserve hiked rates by 25 basis points and projected two more increases in 2027, traders concluded inflation remains too sticky above the Fed's 2% target to prevent further tightening in January. (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.nasdaq.com/articles/stock-market-midday-dec-10-markets-slide-inflation-data-and-caterpillar-falls-6), (https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality)."
+    ]
+  },
+  {
     "timestamp": "2026-12-09T20:00:00+00:00",
     "header": "Wednesday, December 9, 2026's Report",
     "headline": "U.S. equities finished a volatile, rollercoaster session virtually unchanged on Wednesday as late-day rebounds in semiconductors and digital-asset stocks offset a post-FOMC selloff triggered by hawkish 2027 interest rate projections. The benchmark 10-year U.S. Treasury yield fell 9 basis points to settle at 4.92% after Fed Chair Kevin Warsh noted tightening financial conditions and U.S. dollar strength, while Brent crude oil futures dropped 1.16% to settle at $89.70 per barrel following a bearish U.S. crude inventory build. Market direction was dominated by the Federal Reserve's unanimous 25-basis-point rate hike to a 4.00%–4.25% range and updated dot-plot projections signaling at least two additional rate increases in 2027. (https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html), (https://ycharts.com/indicators/10_year_treasury_rate), (https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-a-rollercoaster-ride-following-the-fed-s-decision-wall-street-back-to-square-one-09-12-2026), (https://uk.finance.yahoo.com/news/stocks-diverge-dollar-edges-fed-113057418.html).",
@@ -796,220 +991,6 @@
     "catalysts": [
       "OpenAI Revenue Shortfall & NVIDIA Filing Fears Trigger AI Shakeout: Semiconductor and cloud infrastructure stocks suffered their steepest single-day drop in weeks after The Wall Street Journal reported that OpenAI's annualized revenue stalled near $50 billion (roughly 20% below internal targets), compounded by concerns that NVIDIA ($NVDA -7.81%) could delay its quarterly Form 10-Q filing. The news sparked heavy institutional selling across OpenAI-linked hardware and cloud partners, including Oracle ($ORCL -9.44%), AMD ($AMD -8.01%), and Broadcom ($AVGO). (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://www.nasdaq.com/articles/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-50-billion), (https://www.theglobeandmail.com/investing/markets/stocks/AVGO/pressreleases/9148780/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/), (https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html).",
       "Weak November Jobs Print Pulls Treasury Yields Lower Ahead of FOMC: November Nonfarm Payrolls unexpectedly contracted by 6,000 jobs against consensus forecasts for an 86,000 gain, while prior-month figures were revised lower. The soft labor reading pulled the 10-year U.S. Treasury yield down 7 bps to 5.02% and trimmed December Fed rate-hike odds slightly from 94% to ~88% ahead of next week's pivotal December 8–9 FOMC policy meeting. (https://sg.finance.yahoo.com/news/federal-problem-brewing-bond-market-184700770.html), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html)."
-    ]
-  },
-  {
-    "timestamp": "2026-12-03T20:00:00+00:00",
-    "header": "Thursday, December 3, 2026's Report",
-    "headline": "The S&P 500 and NASDAQ Composite consolidate near recent highs in a cautious, range-bound session as institutional desks position ahead of Friday's pivotal November nonfarm payrolls report and digest mixed enterprise cloud and specialty retail earnings. Following back-to-back early-December advances, Wall Street paused on Thursday with light profit-taking across mega-cap semiconductors offsetting strong post-earnings breakouts in cloud data software and discount retail. Sovereign fixed-income markets traded steadily after weekly initial jobless claims came in roughly inline with consensus forecasts, holding the benchmark 10-year U.S. Treasury yield anchored near 4.90% ahead of Friday morning's labor market print. Concurrently, international energy markets edged modestly lower as Brent crude oil futures slipped toward $92.95 a barrel, with traders balancing OPEC+ production policy commentary against steady U.S. crude export flows.",
-    "market_direction": "DOWN",
-    "indexes": [
-      {
-        "name": "S&P 500 Index (.INX)",
-        "value": "7,804.15",
-        "change": "-8.25 pts",
-        "pct": "-0.11%"
-      },
-      {
-        "name": "NASDAQ Composite (.IXIC)",
-        "value": "26,648.90",
-        "change": "-46.90 pts",
-        "pct": "-0.18%"
-      },
-      {
-        "name": "Dow Jones Industrial Average (.DJI)",
-        "value": "53,585.40",
-        "change": "+37.20 pts",
-        "pct": "+0.07%"
-      }
-    ],
-    "gainers": [
-      {
-        "ticker": "SNOW",
-        "company": "Snowflake Inc.",
-        "sector": "Technology / Software—Application",
-        "price": "$184.90",
-        "change": "+$16.40",
-        "pct": "+9.73%",
-        "catalyst": "Surged nearly 10% after topping Q3 product revenue expectations and lifting full-year outlook on accelerating enterprise AI data cloud consumption."
-      },
-      {
-        "ticker": "FIVE",
-        "company": "Five Below, Inc.",
-        "sector": "Consumer Cyclical / Specialty Retail",
-        "price": "$112.40",
-        "change": "+$7.85",
-        "pct": "+7.51%",
-        "catalyst": "Rallied forcefully after beating Q3 comparable sales estimates and raising holiday-quarter guidance on strong seasonal traffic."
-      },
-      {
-        "ticker": "CRM",
-        "company": "Salesforce, Inc.",
-        "sector": "Technology / Software—Application",
-        "price": "$336.15",
-        "change": "+$11.35",
-        "pct": "+3.49%",
-        "catalyst": "Extended Wednesday's post-earnings breakout to pace Dow Jones components on continued Wall Street price-target hikes."
-      },
-      {
-        "ticker": "VIXY",
-        "company": "ProShares VIX Short-Term",
-        "sector": "Financials / Volatility Proxy",
-        "price": "$10.10",
-        "change": "+$0.32",
-        "pct": "+3.27%",
-        "catalyst": "Rebounded off multi-week lows as institutional desks added short-term portfolio protection ahead of Friday's November jobs report."
-      },
-      {
-        "ticker": "MDB",
-        "company": "MongoDB, Inc.",
-        "sector": "Technology / Software—Infrastructure",
-        "price": "$342.80",
-        "change": "+$9.90",
-        "pct": "+2.97%",
-        "catalyst": "Climbed in sympathy with Snowflake's upbeat cloud database demand commentary ahead of its own upcoming quarterly print."
-      },
-      {
-        "ticker": "UNH",
-        "company": "UnitedHealth Group Inc.",
-        "sector": "Healthcare / Healthcare Plans",
-        "price": "$658.20",
-        "change": "+$13.70",
-        "pct": "+2.13%",
-        "catalyst": "Supported the Dow Jones Industrial Average's marginal green close as portfolio managers rotated defensive capital into managed care."
-      },
-      {
-        "ticker": "DDOG",
-        "company": "Datadog, Inc.",
-        "sector": "Technology / Software—Application",
-        "price": "$148.60",
-        "change": "+$2.95",
-        "pct": "+2.03%",
-        "catalyst": "Advanced alongside cloud observability and infrastructure software peers on constructive enterprise IT consumption trends."
-      },
-      {
-        "ticker": "WMT",
-        "company": "Walmart Inc.",
-        "sector": "Consumer Defensive / Discount Stores",
-        "price": "$106.45",
-        "change": "+$1.60",
-        "pct": "+1.53%",
-        "catalyst": "Extended its record-setting uptrend on steady defensive retail inflows and post-Cyber Monday omnichannel momentum."
-      },
-      {
-        "ticker": "COST",
-        "company": "Costco Wholesale Corp.",
-        "sector": "Consumer Defensive / Discount Stores",
-        "price": "$986.20",
-        "change": "+$13.40",
-        "pct": "+1.38%",
-        "catalyst": "Maintained upward momentum as value-seeking holiday warehouse traffic remained resilient heading into December."
-      },
-      {
-        "ticker": "SOXS",
-        "company": "Direxion Semiconductor Bear",
-        "sector": "Financials / Inverse Industry",
-        "price": "$8.83",
-        "change": "+$0.11",
-        "pct": "+1.26%",
-        "catalyst": "Bounced slightly off multi-week lows as mega-cap chipmakers saw light pre-jobs-report profit-taking."
-      }
-    ],
-    "losers": [
-      {
-        "ticker": "DG",
-        "company": "Dollar General Corp.",
-        "sector": "Consumer Defensive / Discount Stores",
-        "price": "$71.85",
-        "change": "-$5.05",
-        "pct": "-6.57%",
-        "catalyst": "Dropped sharply after reporting weaker-than-expected Q3 operating margins and trimming full-year earnings guidance due to elevated shrink."
-      },
-      {
-        "ticker": "CRWV",
-        "company": "CoreWeave, Inc.",
-        "sector": "Technology / Software—Infrastructure",
-        "price": "$102.90",
-        "change": "-$3.60",
-        "pct": "-3.38%",
-        "catalyst": "Pulled back on routine profit-taking after rallying strongly during the first two sessions of December."
-      },
-      {
-        "ticker": "SMCI",
-        "company": "Super Micro Computer Inc.",
-        "sector": "Technology / Computer Hardware",
-        "price": "$39.65",
-        "change": "-$1.15",
-        "pct": "-2.82%",
-        "catalyst": "Eased lower on light volume as traders trimmed server hardware exposure ahead of Friday's macro labor data."
-      },
-      {
-        "ticker": "AMD",
-        "company": "Advanced Micro Devices",
-        "sector": "Technology / Semiconductors",
-        "price": "$203.10",
-        "change": "-$4.80",
-        "pct": "-2.31%",
-        "catalyst": "Consolidated above the $200 threshold on routine institutional de-risking ahead of November nonfarm payrolls."
-      },
-      {
-        "ticker": "NVDA",
-        "company": "NVIDIA Corporation",
-        "sector": "Technology / Semiconductors",
-        "price": "$208.15",
-        "change": "-$3.70",
-        "pct": "-1.75%",
-        "catalyst": "Experienced mild profit-taking after back-to-back gains as semiconductor desks hedged near-term macro rate sensitivity."
-      },
-      {
-        "ticker": "MU",
-        "company": "Micron Technology, Inc.",
-        "sector": "Technology / Semiconductors",
-        "price": "$116.10",
-        "change": "-$2.00",
-        "pct": "-1.69%",
-        "catalyst": "Pulled back modestly alongside memory storage peers as technology funds rebalanced sector weightings."
-      },
-      {
-        "ticker": "AVGO",
-        "company": "Broadcom Inc.",
-        "sector": "Technology / Semiconductors",
-        "price": "$219.10",
-        "change": "-$3.30",
-        "pct": "-1.48%",
-        "catalyst": "Eased lower ahead of next week's fiscal Q4 earnings release on light pre-jobs-report consolidation."
-      },
-      {
-        "ticker": "OXY",
-        "company": "Occidental Petroleum Corp.",
-        "sector": "Energy / Oil & Gas E&P",
-        "price": "$58.75",
-        "change": "-$0.85",
-        "pct": "-1.43%",
-        "catalyst": "Softened as Brent crude futures dipped toward $92.95/bbl amid steady global supply output expectations."
-      },
-      {
-        "ticker": "XOM",
-        "company": "Exxon Mobil Corporation",
-        "sector": "Energy / Oil & Gas Integrated",
-        "price": "$135.80",
-        "change": "-$1.65",
-        "pct": "-1.20%",
-        "catalyst": "Drifted lower alongside integrated oil majors as energy sector ETFs saw minor outflows."
-      },
-      {
-        "ticker": "KSS",
-        "company": "Kohl's Corporation",
-        "sector": "Consumer Cyclical / Department Stores",
-        "price": "$14.38",
-        "change": "-$0.17",
-        "pct": "-1.17%",
-        "catalyst": "Continued to lag retail peers as institutional flows remained concentrated in specialty and omnichannel winners."
-      }
-    ],
-    "catalysts": [
-      "Enterprise Cloud Data Software Extends Post-Earnings Rally: Software applications remained the standout market leader as Snowflake ($SNOW +9.73%) surged on accelerating AI data cloud consumption, lifting peers MongoDB ($MDB +2.97%) and Datadog ($DDOG +2.03%) while Salesforce ($CRM +3.49%) extended its multi-session breakout.",
-      "Semiconductors & Fixed-Income Desks Pause Ahead of November Jobs Report: With the 10-year Treasury yield holding steady near 4.90% after inline weekly jobless claims, institutional desks trimmed extended positions across CoreWeave ($CRWV -3.38%), AMD ($AMD -2.31%), and NVIDIA ($NVDA -1.75%) while adding light volatility protection ($VIXY +3.27%) ahead of Friday morning's November nonfarm payrolls release."
     ]
   }
 ]
