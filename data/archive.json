@@ -1,6 +1,220 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-04T20:00:00+00:00",
+      "header": "Friday, December 4, 2026's Report",
+      "headline": "A steep sell-off across semiconductors and artificial intelligence infrastructure leaders drags the NASDAQ Composite down 2.37% and snaps the S&P 500's hold above recent support, following reports of a delayed NVIDIA 10-Q filing, OpenAI revenue shortfalls, and an unexpected November payrolls contraction. Fixed-income desks recorded a steady safe-haven bid after November Nonfarm Payrolls showed U.S. employers shed 6,000 jobs (versus expectations for +86,000), pulling the benchmark 10-year U.S. Treasury yield down 7 basis points to settle near 5.02%. Concurrently, global energy benchmarks retreated as rising U.S. crude inventories and 2027 oversupply concerns outweighed Persian Gulf maritime threats, dragging front-month international Brent crude futures down 1.41% to settle at $91.63 a barrel (with the spot contract at $91.44). (https://tradingeconomics.com/commodity/brent-crude-oil), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://www.theglobeandmail.com/investing/markets/stocks/AVGO/pressreleases/9148780/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/).",
+      "market_direction": "DOWN",
+      "indexes": [
+        {
+          "name": "S&P 500 Index (.INX)",
+          "value": "7,297.07",
+          "change": "-108.91 pts",
+          "pct": "-1.47%"
+        },
+        {
+          "name": "NASDAQ Composite (.IXIC)",
+          "value": "24,186.78",
+          "change": "-586.24 pts",
+          "pct": "-2.37%"
+        },
+        {
+          "name": "Dow Jones Industrial Average (.DJI)",
+          "value": "50,760.79",
+          "change": "-396.08 pts",
+          "pct": "-0.77%"
+        }
+      ],
+      "gainers": [
+        {
+          "ticker": "Fortinet, Inc.",
+          "company": "Technology / Software—Infrastructure",
+          "sector": "$178.25",
+          "price": "+$13.67",
+          "change": "+8.31%",
+          "pct": "Extended its 9-day winning streak to lead S&P 500 gainers on surging enterprise cybersecurity demand and analyst price-target hikes.",
+          "catalyst": "Fortinet, Inc."
+        },
+        {
+          "ticker": "Akamai Technologies",
+          "company": "Technology / Software—Infrastructure",
+          "sector": "$108.82",
+          "price": "+$7.38",
+          "change": "+7.28%",
+          "pct": "Rallied alongside cybersecurity and cloud edge peers as institutional capital rotated into network security leaders.",
+          "catalyst": "Akamai Technologies."
+        },
+        {
+          "ticker": "Ulta Beauty, Inc.",
+          "company": "Consumer Cyclical / Specialty Retail",
+          "sector": "$673.89",
+          "price": "+$37.44",
+          "change": "+5.88%",
+          "pct": "Surged after delivering a Q3 earnings and comparable sales beat (+5.8%) and raising full-year EPS guidance.",
+          "catalyst": "Ulta Beauty, Inc."
+        },
+        {
+          "ticker": "Ford Motor Company",
+          "company": "Consumer Cyclical / Auto Manufacturers",
+          "sector": "$11.98",
+          "price": "+$0.66",
+          "change": "+5.83%",
+          "pct": "Advanced on heavy volume (76.7M shares) as value-oriented buyers rotated into domestic legacy automakers.",
+          "catalyst": "Ford Motor Company."
+        },
+        {
+          "ticker": "The Cooper Companies",
+          "company": "Healthcare / Medical Instruments",
+          "sector": "$61.06",
+          "price": "+$3.28",
+          "change": "+5.68%",
+          "pct": "Rebounded cleanly on strong volume as defensive medical device stocks outperformed broader market weakness.",
+          "catalyst": "The Cooper Companies."
+        },
+        {
+          "ticker": "SBA Communications",
+          "company": "Real Estate / REIT—Specialty",
+          "sector": "$181.70",
+          "price": "+$7.96",
+          "change": "+4.58%",
+          "pct": "Climbed as a 7-bps drop in the 10-year Treasury yield following weak payroll data lifted rate-sensitive telecom tower REITs.",
+          "catalyst": "SBA Communications."
+        },
+        {
+          "ticker": "Nucor Corporation",
+          "company": "Basic Materials / Steel",
+          "sector": "$274.16",
+          "price": "+$11.26",
+          "change": "+4.28%",
+          "pct": "Gained steadily on constructive domestic steel pricing and infrastructure demand positioning.",
+          "catalyst": "Nucor Corporation."
+        },
+        {
+          "ticker": "Hormel Foods Corp.",
+          "company": "Consumer Defensive / Packaged Foods",
+          "sector": "Verified +4.0%",
+          "price": "—",
+          "change": "+4.00%",
+          "pct": "Caught a defensive staples bid following its recent dividend increase and ahead of fiscal Q4 results.",
+          "catalyst": "Hormel Foods Corp."
+        },
+        {
+          "ticker": "NYSE: KR Live - Investing.com\")**",
+          "company": "The Kroger Co.",
+          "sector": "Consumer Defensive / Grocery Stores",
+          "price": "$70.30",
+          "change": "+$2.55",
+          "pct": "+3.76%",
+          "catalyst": "NYSE: KR Live - Investing.com\")**."
+        },
+        {
+          "ticker": "Crown Castle Inc.",
+          "company": "Real Estate / REIT—Specialty",
+          "sector": "$85.90",
+          "price": "+$3.10",
+          "change": "+3.74%",
+          "pct": "Advanced alongside wireless infrastructure peers as falling Treasury yields supported dividend-yielding REITs.",
+          "catalyst": "Crown Castle Inc."
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "Fortinet, Inc.",
+          "company": "Technology / Software—Infrastructure",
+          "sector": "$178.25",
+          "price": "+$13.67",
+          "change": "+8.31%",
+          "pct": "Extended its 9-day winning streak to lead S&P 500 gainers on surging enterprise cybersecurity demand and analyst price-target hikes.",
+          "catalyst": "Fortinet, Inc."
+        },
+        {
+          "ticker": "Akamai Technologies",
+          "company": "Technology / Software—Infrastructure",
+          "sector": "$108.82",
+          "price": "+$7.38",
+          "change": "+7.28%",
+          "pct": "Rallied alongside cybersecurity and cloud edge peers as institutional capital rotated into network security leaders.",
+          "catalyst": "Akamai Technologies."
+        },
+        {
+          "ticker": "Ulta Beauty, Inc.",
+          "company": "Consumer Cyclical / Specialty Retail",
+          "sector": "$673.89",
+          "price": "+$37.44",
+          "change": "+5.88%",
+          "pct": "Surged after delivering a Q3 earnings and comparable sales beat (+5.8%) and raising full-year EPS guidance.",
+          "catalyst": "Ulta Beauty, Inc."
+        },
+        {
+          "ticker": "Ford Motor Company",
+          "company": "Consumer Cyclical / Auto Manufacturers",
+          "sector": "$11.98",
+          "price": "+$0.66",
+          "change": "+5.83%",
+          "pct": "Advanced on heavy volume (76.7M shares) as value-oriented buyers rotated into domestic legacy automakers.",
+          "catalyst": "Ford Motor Company."
+        },
+        {
+          "ticker": "The Cooper Companies",
+          "company": "Healthcare / Medical Instruments",
+          "sector": "$61.06",
+          "price": "+$3.28",
+          "change": "+5.68%",
+          "pct": "Rebounded cleanly on strong volume as defensive medical device stocks outperformed broader market weakness.",
+          "catalyst": "The Cooper Companies."
+        },
+        {
+          "ticker": "SBA Communications",
+          "company": "Real Estate / REIT—Specialty",
+          "sector": "$181.70",
+          "price": "+$7.96",
+          "change": "+4.58%",
+          "pct": "Climbed as a 7-bps drop in the 10-year Treasury yield following weak payroll data lifted rate-sensitive telecom tower REITs.",
+          "catalyst": "SBA Communications."
+        },
+        {
+          "ticker": "Nucor Corporation",
+          "company": "Basic Materials / Steel",
+          "sector": "$274.16",
+          "price": "+$11.26",
+          "change": "+4.28%",
+          "pct": "Gained steadily on constructive domestic steel pricing and infrastructure demand positioning.",
+          "catalyst": "Nucor Corporation."
+        },
+        {
+          "ticker": "Hormel Foods Corp.",
+          "company": "Consumer Defensive / Packaged Foods",
+          "sector": "Verified +4.0%",
+          "price": "—",
+          "change": "+4.00%",
+          "pct": "Caught a defensive staples bid following its recent dividend increase and ahead of fiscal Q4 results.",
+          "catalyst": "Hormel Foods Corp."
+        },
+        {
+          "ticker": "NYSE: KR Live - Investing.com\")**",
+          "company": "The Kroger Co.",
+          "sector": "Consumer Defensive / Grocery Stores",
+          "price": "$70.30",
+          "change": "+$2.55",
+          "pct": "+3.76%",
+          "catalyst": "NYSE: KR Live - Investing.com\")**."
+        },
+        {
+          "ticker": "Crown Castle Inc.",
+          "company": "Real Estate / REIT—Specialty",
+          "sector": "$85.90",
+          "price": "+$3.10",
+          "change": "+3.74%",
+          "pct": "Advanced alongside wireless infrastructure peers as falling Treasury yields supported dividend-yielding REITs.",
+          "catalyst": "Crown Castle Inc."
+        }
+      ],
+      "catalysts": [
+        "OpenAI Revenue Shortfall & NVIDIA Filing Fears Trigger AI Shakeout: Semiconductor and cloud infrastructure stocks suffered their steepest single-day drop in weeks after The Wall Street Journal reported that OpenAI's annualized revenue stalled near $50 billion (roughly 20% below internal targets), compounded by concerns that NVIDIA ($NVDA -7.81%) could delay its quarterly Form 10-Q filing. The news sparked heavy institutional selling across OpenAI-linked hardware and cloud partners, including Oracle ($ORCL -9.44%), AMD ($AMD -8.01%), and Broadcom ($AVGO). (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://www.nasdaq.com/articles/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-50-billion), (https://www.theglobeandmail.com/investing/markets/stocks/AVGO/pressreleases/9148780/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/), (https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html).",
+        "Weak November Jobs Print Pulls Treasury Yields Lower Ahead of FOMC: November Nonfarm Payrolls unexpectedly contracted by 6,000 jobs against consensus forecasts for an 86,000 gain, while prior-month figures were revised lower. The soft labor reading pulled the 10-year U.S. Treasury yield down 7 bps to 5.02% and trimmed December Fed rate-hike odds slightly from 94% to ~88% ahead of next week's pivotal December 8–9 FOMC policy meeting. (https://sg.finance.yahoo.com/news/federal-problem-brewing-bond-market-184700770.html), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html)."
+      ]
+    },
+    {
       "timestamp": "2026-12-03T20:00:00+00:00",
       "header": "Thursday, December 3, 2026's Report",
       "headline": "The S&P 500 and NASDAQ Composite consolidate near recent highs in a cautious, range-bound session as institutional desks position ahead of Friday's pivotal November nonfarm payrolls report and digest mixed enterprise cloud and specialty retail earnings. Following back-to-back early-December advances, Wall Street paused on Thursday with light profit-taking across mega-cap semiconductors offsetting strong post-earnings breakouts in cloud data software and discount retail. Sovereign fixed-income markets traded steadily after weekly initial jobless claims came in roughly inline with consensus forecasts, holding the benchmark 10-year U.S. Treasury yield anchored near 4.90% ahead of Friday morning's labor market print. Concurrently, international energy markets edged modestly lower as Brent crude oil futures slipped toward $92.95 a barrel, with traders balancing OPEC+ production policy commentary against steady U.S. crude export flows.",
@@ -864,7 +1078,9 @@
         "Run a specialized scan on retail and e-commerce leaders holding above key breakout levels entering December?",
         "Adjust the active $7.00 programmatic filter parameters ahead of today's session close?"
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-27T20:00:00+00:00",
       "header": "Friday, November 27, 2026's Report",
@@ -1081,9 +1297,7 @@
         "Run a specialized scan on retail and e-commerce leaders approaching 52-week highs heading into December?",
         "Adjust the active $7.00 programmatic filter parameters before Monday's session open?"
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -3286,7 +3500,9 @@
         "Compile a watch-matrix mapping upcoming retail and enterprise software earnings scheduled for next week?",
         "Adjust the active $7.00 programmatic filter parameters before the next scheduled closing broadcast?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-11T20:00:00+00:00",
       "header": "Wednesday, November 11, 2026's Report",
@@ -3503,9 +3719,7 @@
         "Compile a watch-matrix mapping institutional anchor positioning ahead of Anthropic's $90.4 billion IPO debut?",
         "Adjust the active $7.00 programmatic filter parameters ahead of today's session close?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-10T20:00:00+00:00",
       "header": "Tuesday, November 10, 2026's Report",
