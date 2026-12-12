@@ -1,5 +1,200 @@
 [
   {
+    "timestamp": "2026-12-11T20:00:00+00:00",
+    "header": "Friday, December 11, 2026's Report",
+    "headline": "U.S. equities finished mixed on Friday as a sharp rebound in semiconductors and airline stocks lifted the S&P 500 and NASDAQ Composite, while sliding oil prices dragged energy stocks and pushed the Dow Jones Industrial Average lower to cap a losing week across all three major benchmarks. The benchmark 10-year U.S. Treasury yield slipped to settle near 4.90% as falling energy prices eased near-term inflation fears, while Brent crude oil futures tumbled 6.00% to settle at $84.77 per barrel—their lowest close since August—following a U.S. House vote to curb unauthorized U.S. military involvement in Iran and a leadership change in Israel. Despite Friday's tech bounce, all three indexes notched weekly declines exceeding 2.5% after Thursday's AI data center financing rout and the Federal Reserve's hawkish 2027 rate outlook. (https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.nasdaq.com/articles/stock-market-today-dec-11-broadcom-jumps-nearly-9-nasdaq-bounces-dow-slips), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026), (https://www.nationthailand.com/news/world/40074539).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "UAL",
+        "company": "United Airlines Holdings, Inc.",
+        "sector": "Industrials / Airlines",
+        "price": "$113.19",
+        "change": "+$11.04",
+        "pct": "+10.81%",
+        "catalyst": "Led S&P 500 gainers as a 6% drop in crude oil prices improved fuel cost and margin expectations."
+      },
+      {
+        "ticker": "SHOP",
+        "company": "Shopify Inc.",
+        "sector": "Technology / E-Commerce Software",
+        "price": "$161.28",
+        "change": "+$15.07",
+        "pct": "+10.31%",
+        "catalyst": "Rallied on massive trading volume exceeding 87 million shares amid strong holiday merchant sales momentum."
+      },
+      {
+        "ticker": "AVGO",
+        "company": "Broadcom Inc.",
+        "sector": "Technology / Semiconductors",
+        "price": "$350.80",
+        "change": "+$28.14",
+        "pct": "+8.72%",
+        "catalyst": "Extended post-earnings gains as analysts highlighted its raised $125 billion fiscal 2027 AI chip sales outlook."
+      },
+      {
+        "ticker": "FLEX",
+        "company": "Flex Ltd.",
+        "sector": "Technology / Electronics Mfg.",
+        "price": "$71.36",
+        "change": "+$4.74",
+        "pct": "+7.11%",
+        "catalyst": "Climbed after its board of directors formally approved the spin-off of its Axiom unit."
+      },
+      {
+        "ticker": "LUV",
+        "company": "Southwest Airlines Co.",
+        "sector": "Industrials / Airlines",
+        "price": "$43.74",
+        "change": "+$2.80",
+        "pct": "+6.84%",
+        "catalyst": "Advanced sharply alongside domestic carrier peers on lower crude oil prices and easing Middle East geopolitical tensions."
+      },
+      {
+        "ticker": "TER",
+        "company": "Teradyne, Inc.",
+        "sector": "Technology / Chip Test Equipment",
+        "price": "$225.77",
+        "change": "+$14.34",
+        "pct": "+6.78%",
+        "catalyst": "Rebounded strongly with broader semiconductor equipment names following Thursday's sector-wide selloff."
+      },
+      {
+        "ticker": "DAL",
+        "company": "Delta Air Lines, Inc.",
+        "sector": "Industrials / Airlines",
+        "price": "$85.58",
+        "change": "+$5.42",
+        "pct": "+6.76%",
+        "catalyst": "Surged on heavy volume as WTI crude slipped below $78 per barrel, boosting airline profitability outlooks."
+      },
+      {
+        "ticker": "MU",
+        "company": "Micron Technology, Inc.",
+        "sector": "Technology / Memory Semiconductors",
+        "price": "$756.75",
+        "change": "+$46.99",
+        "pct": "+6.62%",
+        "catalyst": "Rallied ahead of next week's quarterly earnings report after announcing shipments of automotive-grade LPDDR6 memory."
+      },
+      {
+        "ticker": "META",
+        "company": "Meta Platforms, Inc.",
+        "sector": "Communication Services / Interactive Media",
+        "price": "$687.34",
+        "change": "+$37.99",
+        "pct": "+5.85%",
+        "catalyst": "Paced mega-cap tech gainers as institutional buyers stepped back into large-cap AI platforms."
+      },
+      {
+        "ticker": "MPWR",
+        "company": "Monolithic Power Systems, Inc.",
+        "sector": "Technology / Power Semiconductors",
+        "price": "$1,360.00",
+        "change": "+$74.68",
+        "pct": "+5.81%",
+        "catalyst": "Climbed in tandem with analog and AI power-management chip peers during Friday's semiconductor recovery."
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "RH",
+        "company": "RH",
+        "sector": "Consumer Discretionary / Home Furnishings",
+        "price": "$64.46",
+        "change": "-$18.83",
+        "pct": "-22.61%",
+        "catalyst": "Tumbled after swinging to a quarterly loss and cutting full-year guidance due to higher mortgage rates slowing luxury housing demand."
+      },
+      {
+        "ticker": "GME",
+        "company": "GameStop Corp.",
+        "sector": "Consumer Discretionary / Specialty Retail",
+        "price": "$20.80",
+        "change": "-$4.43",
+        "pct": "-17.56%",
+        "catalyst": "Plunged after filing a prospectus to sell up to 600 million new shares—more than doubling its share count—to fund corporate initiatives including its eBay bid."
+      },
+      {
+        "ticker": "DELL",
+        "company": "Dell Technologies Inc.",
+        "sector": "Technology / AI Servers & Hardware",
+        "price": "$299.80",
+        "change": "-$30.01",
+        "pct": "-9.10%",
+        "catalyst": "Paced S&P 500 decliners on supply-chain shift reports and heavy exposure to Nscale's paused West Virginia AI data center project."
+      },
+      {
+        "ticker": "PFG",
+        "company": "Principal Financial Group, Inc.",
+        "sector": "Financials / Asset Management",
+        "price": "$90.27",
+        "change": "-$7.85",
+        "pct": "-8.00%",
+        "catalyst": "Extended losses following a cyber incident that locked retirement savers out of accounts and triggered investor investigation notices."
+      },
+      {
+        "ticker": "CF",
+        "company": "CF Industries Holdings, Inc.",
+        "sector": "Basic Materials / Agricultural Chemicals",
+        "price": "$108.25",
+        "change": "-$8.90",
+        "pct": "-7.60%",
+        "catalyst": "Dropped sharply alongside energy-linked commodity producers as global crude and feedstock prices slumped."
+      },
+      {
+        "ticker": "CRWV",
+        "company": "CoreWeave, Inc.",
+        "sector": "Technology / Neocloud AI Infra",
+        "price": "$40.75",
+        "change": "-$3.18",
+        "pct": "-7.24%",
+        "catalyst": "Declined as expectations for additional 2027 Fed rate hikes and Nscale's construction halt pressured debt-financed neocloud operators."
+      },
+      {
+        "ticker": "APA",
+        "company": "APA Corporation",
+        "sector": "Energy / Oil & Gas E&P",
+        "price": "$40.56",
+        "change": "-$3.02",
+        "pct": "-6.93%",
+        "catalyst": "Sold off heavily as WTI and Brent crude futures plunged roughly 6% to four-month lows."
+      },
+      {
+        "ticker": "HAL",
+        "company": "Halliburton Company",
+        "sector": "Energy / Oilfield Services",
+        "price": "$28.20",
+        "change": "-$2.03",
+        "pct": "-6.73%",
+        "catalyst": "Retreated alongside oilfield service peers amid weaker global crude demand signals and Middle East de-escalation hopes."
+      },
+      {
+        "ticker": "HBAN",
+        "company": "Huntington Bancshares Inc.",
+        "sector": "Financials / Regional Banking",
+        "price": "$12.64",
+        "change": "-$0.90",
+        "pct": "-6.65%",
+        "catalyst": "Fell toward its 52-week low after a hacking group claimed a data breach at the regional lender."
+      },
+      {
+        "ticker": "CVX",
+        "company": "Chevron Corporation",
+        "sector": "Energy / Integrated Oil & Gas",
+        "price": "$198.47",
+        "change": "-$11.62",
+        "pct": "-5.53%",
+        "catalyst": "Paced Dow Jones decliners as collapsing crude oil prices weighed on integrated energy majors."
+      }
+    ],
+    "catalysts": [
+      "AI Infrastructure Bifurcation (Chipmakers vs. Neoclouds): Semiconductor leaders staged a strong recovery led by Broadcom (AVGO, +8.72%), Micron (MU, +6.62%), and Nvidia (NVDA, +1.56% to $127.53 after hitting a 52-week intraday low of $123.88 following CEO Jensen Huang's closed-door House Intelligence Committee testimony). However, investors drew a sharp line between profitable chip suppliers and debt-reliant AI data center builders, dumping CoreWeave (CRWV, -7.24%) and server supplier Dell (DELL, -9.10%) after Nvidia-backed Nscale paused construction on its West Virginia Monarch Compute Campus due to financing delays. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026), (https://www.nasdaq.com/articles/stock-market-today-dec-11-broadcom-jumps-nearly-9-nasdaq-bounces-dow-slips), (https://rockandturner.substack.com/p/fri-dec-11-2026-the-market-today), (https://www.investing.com/equities/coreweave-historical-data).",
+      "Oil Plunge Sparked by Middle East Political Shifts: Brent crude sank 6.00% to $84.77 per barrel and WTI dropped 5.75% to $77.20 per barrel—their lowest settlements since August—after the U.S. House of Representatives passed a resolution (213–208) to curb unauthorized U.S. military involvement in the Iran war alongside the ouster of Israeli Prime Minister Benjamin Netanyahu. The sharp drop in energy costs triggered an immediate sector rotation, propelling airlines (UAL, LUV, DAL) up 6%–11% while pressuring integrated oil and exploration stocks (CVX, APA, HAL). (https://www.nationthailand.com/news/world/40074539), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899), (https://rockandturner.substack.com/p/fri-dec-11-2026-the-market-today)."
+    ]
+  },
+  {
     "timestamp": "2026-12-10T20:00:00+00:00",
     "header": "Thursday, December 10, 2026's Report",
     "headline": "U.S. equities suffered a broad, steep selloff on Thursday as renewed AI data center financing concerns collided with persistent inflation data and hawkish Federal Reserve rate projections, sending the Dow tumbling nearly 1,587 points. The benchmark 10-year U.S. Treasury yield settled near 4.92% after paring an early CPI-driven spike toward 4.99%, while Brent crude oil futures rose 0.52% to settle at $90.18 per barrel. Market sentiment deteriorated across all 11 S&P 500 sectors after November annual CPI came in at 3.7%—reinforcing expectations for additional rate hikes in 2027—and Nvidia-backed Nscale paused construction on a major West Virginia AI data center campus due to financing hurdles. (https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12102026-12363209), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-investors-digest-fed-hawkish-outlook-cpi-costco), (https://www.latimes.com/business/story/2026-12-10/s-p-500-sinks-2-9-dow-drops-1-500-in-wipeout-on-wall-street-as-inflation-stays-high), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/).",
