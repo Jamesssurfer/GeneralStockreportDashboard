@@ -3066,7 +3066,9 @@
         "Run a specialized scan on energy and defense equities breaking out on Strait of Hormuz risk premiums?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-13T20:00:00+00:00",
       "header": "Friday, November 13, 2026's Report",
@@ -3283,9 +3285,7 @@
         "Run a specialized scan tracking energy and defense equities breaking out on renewed Strait of Hormuz risk premiums?",
         "Adjust the active $7.00 programmatic filter parameters before Monday's session open?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-12T20:00:00+00:00",
       "header": "Thursday, November 12, 2026's Report",
@@ -12496,7 +12496,9 @@
         "Vera Bradley's Strong Earnings Overperformance: Providing a strong corporate beacon against a negative tape, Vera Bradley ($VRA) surged more than 34.5% after unveiling solid fiscal execution metrics that defied the broader consumer pullback trend. Upgraded retail line designs and optimized administrative parameters drew immediate attention from value desks.",
         "The Federal Reserve 5% Yield Conundrum: On the macroeconomic layer, the formal start of the Federal Open Market Committee's two-day policy session sparked intense institutional positioning. With the 10-year Treasury yield closing at a multi-year milestone near 5% and tracking Brent crude’s continuous supply climb past $108, major credit desks noted that the Fed is facing immense layout pressure to maintain an active interest rate tightening path."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-14T20:00:00+00:00",
       "header": "Monday, September 14, 2026's Report",
@@ -12710,9 +12712,7 @@
         "The AI Safety Coordinated Shockwaves: The entire technology layer faced profound disruption after CEOs from Anthropic and OpenAI issued highly coordinated statements warning that the extreme pace of AI hardware scaling must be slowed down immediately to navigate advanced software safety vectors [Dow, S&P 500, Nasdaq futures fall as Anthropic's AI warning ...]. The unprecedented corporate warning instantly prompted OpenAI to officially delay its highly anticipated initial public offering until 2027 [Dow, S&P 500, Nasdaq futures fall as Anthropic's AI warning ...], causing Wall Street portfolios to aggressively scale back near-term semiconductor demand models [Stock Market News, Sept. 14, 2026: 10-Year Treasury Yield ...].",
         "The Saudi Pipeline Drone Strike: Energy infrastructure metrics fractured globally on Monday following highly targeted drone strikes that damaged Saudi Arabia's critical East-West Pipeline pumping stations [Stocks slide to begin week as 10-year yield briefly touches 5%, oil rises: Live updates]. The kingdom immediately closed the major transit route—which serves as the primary corridor bypassing the volatile Strait of Hormuz—sending International Brent crude contracts surging near $110 a barrel before settling up 1% at $105.68 [Stock Market News, Sept. 14, 2026: 10-Year Treasury Yield ..., Stocks slide to begin week as 10-year yield briefly touches 5%, oil rises: Live updates]."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-11T20:00:00+00:00",
       "header": "Friday, September 11, 2026's Report",
