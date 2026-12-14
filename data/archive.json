@@ -1,6 +1,201 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-07T20:00:00+00:00",
+      "header": "Monday, December 7, 2026's Report",
+      "headline": "U.S. equities closed sharply lower on Monday as a steep selloff in mega-cap technology and AI infrastructure stocks dragged all three major indexes to their lowest levels since November 25. The benchmark 10-year U.S. Treasury yield dipped 1.8 basis points to settle at 5.003% ahead of Wednesday's FOMC rate decision, while Brent crude oil futures dropped 1.90% to settle at $89.89 per barrel. Market sentiment was weighed down by Tesla's terminated merger discussions with SpaceX, Nvidia's delayed quarterly SEC filing, and a nearly 95% market-implied probability of a 25-basis-point Federal Reserve rate hike. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://ceoeconomy.com/article/markets-wrap-2026-12-07), (https://www.investing.com/analysis/golds-relief-rally-masks-the-fragility-of-its-longerterm-outlook-200693152).",
+      "market_direction": "UP",
+      "indexes": [],
+      "gainers": [
+        {
+          "ticker": "AGXI",
+          "company": "Ace Green Holdings, Inc.",
+          "sector": "Industrials / Battery Recycling",
+          "price": "$130.00",
+          "change": "+$108.80",
+          "pct": "+513.21%",
+          "catalyst": "Experienced extreme post-SPAC volatility and short-squeeze momentum following its recent Nasdaq listing."
+        },
+        {
+          "ticker": "JLHL",
+          "company": "Julong Holding Limited",
+          "sector": "Industrials / Engineering Services",
+          "price": "$9.42",
+          "change": "+$5.19",
+          "pct": "+122.85%",
+          "catalyst": "Surged on heavy speculative volume exceeding 25 times its 90-day average."
+        },
+        {
+          "ticker": "FVN",
+          "company": "Future Vision II Acquisition Corp.",
+          "sector": "Financials / SPAC",
+          "price": "$23.70",
+          "change": "+$6.41",
+          "pct": "+37.10%",
+          "catalyst": "Rallied sharply during regular trading hours amid heightened speculative SPAC inflows."
+        },
+        {
+          "ticker": "MOD",
+          "company": "Modexus Solutions, Inc.",
+          "sector": "Industrials / Data Center Cooling",
+          "price": "$189.06",
+          "change": "+$46.47",
+          "pct": "+32.59%",
+          "catalyst": "Jumped after reports surfaced that Samsung Electronics was nearing a $15 billion acquisition of the company."
+        },
+        {
+          "ticker": "VEEA",
+          "company": "Veea Inc.",
+          "sector": "Technology / Edge Computing",
+          "price": "$7.19",
+          "change": "+$1.58",
+          "pct": "+28.16%",
+          "catalyst": "Climbed after signing a $1.08 billion share-exchange agreement to acquire NovaGen Longevity."
+        },
+        {
+          "ticker": "COIN",
+          "company": "Coinbase Global, Inc.",
+          "sector": "Financials / Crypto Exchange",
+          "price": "$98.27",
+          "change": "+$6.95",
+          "pct": "+7.61%",
+          "catalyst": "Rebounded strongly as Bitcoin stabilized near $48,000 following a steep weekend selloff."
+        },
+        {
+          "ticker": "CHTR",
+          "company": "Charter Communications, Inc.",
+          "sector": "Communication Services / Telecom",
+          "price": "$158.62",
+          "change": "+$8.33",
+          "pct": "+5.54%",
+          "catalyst": "Led defensive rotation into communication services as investors rotated out of high-multiple semiconductor names."
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin Corporation",
+          "sector": "Technology / AdTech Software",
+          "price": "$408.20",
+          "change": "+$20.69",
+          "pct": "+5.34%",
+          "catalyst": "Advanced ahead of its scheduled presentation at the Nasdaq 55th Investor Conference."
+        },
+        {
+          "ticker": "DXCM",
+          "company": "DexCom, Inc.",
+          "sector": "Healthcare / Medical Devices",
+          "price": "$76.13",
+          "change": "+$3.61",
+          "pct": "+4.98%",
+          "catalyst": "Benefited from defensive healthcare inflows amid broad equity market risk-off positioning."
+        },
+        {
+          "ticker": "META",
+          "company": "Meta Platforms, Inc.",
+          "sector": "Communication Services / Interactive Media",
+          "price": "$650.60",
+          "change": "+$24.90",
+          "pct": "+3.98%",
+          "catalyst": "Gained after launching its personal AI agent \"Muse\" across the European Union alongside a reiterated Morgan Stanley Overweight rating."
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "AGXI",
+          "company": "Ace Green Holdings, Inc.",
+          "sector": "Industrials / Battery Recycling",
+          "price": "$130.00",
+          "change": "+$108.80",
+          "pct": "+513.21%",
+          "catalyst": "Experienced extreme post-SPAC volatility and short-squeeze momentum following its recent Nasdaq listing."
+        },
+        {
+          "ticker": "JLHL",
+          "company": "Julong Holding Limited",
+          "sector": "Industrials / Engineering Services",
+          "price": "$9.42",
+          "change": "+$5.19",
+          "pct": "+122.85%",
+          "catalyst": "Surged on heavy speculative volume exceeding 25 times its 90-day average."
+        },
+        {
+          "ticker": "FVN",
+          "company": "Future Vision II Acquisition Corp.",
+          "sector": "Financials / SPAC",
+          "price": "$23.70",
+          "change": "+$6.41",
+          "pct": "+37.10%",
+          "catalyst": "Rallied sharply during regular trading hours amid heightened speculative SPAC inflows."
+        },
+        {
+          "ticker": "MOD",
+          "company": "Modexus Solutions, Inc.",
+          "sector": "Industrials / Data Center Cooling",
+          "price": "$189.06",
+          "change": "+$46.47",
+          "pct": "+32.59%",
+          "catalyst": "Jumped after reports surfaced that Samsung Electronics was nearing a $15 billion acquisition of the company."
+        },
+        {
+          "ticker": "VEEA",
+          "company": "Veea Inc.",
+          "sector": "Technology / Edge Computing",
+          "price": "$7.19",
+          "change": "+$1.58",
+          "pct": "+28.16%",
+          "catalyst": "Climbed after signing a $1.08 billion share-exchange agreement to acquire NovaGen Longevity."
+        },
+        {
+          "ticker": "COIN",
+          "company": "Coinbase Global, Inc.",
+          "sector": "Financials / Crypto Exchange",
+          "price": "$98.27",
+          "change": "+$6.95",
+          "pct": "+7.61%",
+          "catalyst": "Rebounded strongly as Bitcoin stabilized near $48,000 following a steep weekend selloff."
+        },
+        {
+          "ticker": "CHTR",
+          "company": "Charter Communications, Inc.",
+          "sector": "Communication Services / Telecom",
+          "price": "$158.62",
+          "change": "+$8.33",
+          "pct": "+5.54%",
+          "catalyst": "Led defensive rotation into communication services as investors rotated out of high-multiple semiconductor names."
+        },
+        {
+          "ticker": "APP",
+          "company": "AppLovin Corporation",
+          "sector": "Technology / AdTech Software",
+          "price": "$408.20",
+          "change": "+$20.69",
+          "pct": "+5.34%",
+          "catalyst": "Advanced ahead of its scheduled presentation at the Nasdaq 55th Investor Conference."
+        },
+        {
+          "ticker": "DXCM",
+          "company": "DexCom, Inc.",
+          "sector": "Healthcare / Medical Devices",
+          "price": "$76.13",
+          "change": "+$3.61",
+          "pct": "+4.98%",
+          "catalyst": "Benefited from defensive healthcare inflows amid broad equity market risk-off positioning."
+        },
+        {
+          "ticker": "META",
+          "company": "Meta Platforms, Inc.",
+          "sector": "Communication Services / Interactive Media",
+          "price": "$650.60",
+          "change": "+$24.90",
+          "pct": "+3.98%",
+          "catalyst": "Gained after launching its personal AI agent \"Muse\" across the European Union alongside a reiterated Morgan Stanley Overweight rating."
+        }
+      ],
+      "catalysts": [
+        "AI Infrastructure & Mega-Cap Tech Unwind: Nvidia (NVDA, -5.72% to $130.87) weighed heavily on major indexes after disclosing material weaknesses in internal financial reporting controls alongside a delayed Form 10-Q filing. Sentiment across AI infrastructure cooled further after Bloomberg Intelligence lowered its 2027–2030 neocloud capital expenditure forecast, pressuring data center power and storage plays like Vertiv (VRT), Bloom Energy (BE), and CoreWeave (CRWV). (https://www.moomoo.com/community/feed/options-scan-nvidia-leads-with-6-million-contracts-meta-volume-117749446606854), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.chartmill.com/news/VRT/Chartmill-59590-SP-500-Top-Movers-Gainers-and-Losers-for-Dec-7-2026), (https://finance.yahoo.com/markets/stocks/articles/nvidia-tesla-drag-nasdaq-down-211036172.html), (https://www.tradingkey.com/markets/stocks).",
+        "Tesla–SpaceX Merger Collapse & Fed Rate Hike Positioning: Tesla (TSLA) suffered its steepest single-day drop in months after officially calling off merger talks with SpaceX over deal terms. Meanwhile, equity and bond markets positioned defensively ahead of the December 9 FOMC decision, with Fed funds futures pricing in a ~95% probability of a 25-basis-point rate hike. (https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://www.facebook.com/schwabnetwork/posts/december-7-2026-tsla-and-spcx-officially-terminated-merger-discussions-after-the/1775206754606679/)."
+      ]
+    },
+    {
       "timestamp": "2026-12-04T20:00:00+00:00",
       "header": "Friday, December 4, 2026's Report",
       "headline": "A steep sell-off across semiconductors and artificial intelligence infrastructure leaders drags the NASDAQ Composite down 2.37% and snaps the S&P 500's hold above recent support, following reports of a delayed NVIDIA 10-Q filing, OpenAI revenue shortfalls, and an unexpected November payrolls contraction. Fixed-income desks recorded a steady safe-haven bid after November Nonfarm Payrolls showed U.S. employers shed 6,000 jobs (versus expectations for +86,000), pulling the benchmark 10-year U.S. Treasury yield down 7 basis points to settle near 5.02%. Concurrently, global energy benchmarks retreated as rising U.S. crude inventories and 2027 oversupply concerns outweighed Persian Gulf maritime threats, dragging front-month international Brent crude futures down 1.41% to settle at $91.63 a barrel (with the spot contract at $91.44). (https://tradingeconomics.com/commodity/brent-crude-oil), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12042026-12337012), (https://www.theglobeandmail.com/investing/markets/stocks/AVGO/pressreleases/9148780/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/).",
@@ -861,7 +1056,9 @@
         "Run a specialized scan on semiconductor and software stocks breaking out to multi-month highs early in December?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-30T20:00:00+00:00",
       "header": "Monday, November 30, 2026's Report",
@@ -1078,9 +1275,7 @@
         "Run a specialized scan on retail and e-commerce leaders holding above key breakout levels entering December?",
         "Adjust the active $7.00 programmatic filter parameters ahead of today's session close?"
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-27T20:00:00+00:00",
       "header": "Friday, November 27, 2026's Report",
@@ -12288,7 +12483,9 @@
         "The Unanimous 25bps Rate Lift-Off: The defining market catalyst centered entirely on the Federal Reserve's formal policy change. In a significant shift from previous split sessions, the FOMC voted 12–0 for the rate hike, demonstrating a highly unified front. Fed Chair Kevin Warsh explicitly noted that while domestic spending has been resilient, the persistence of sticky inflation demands a proactive approach rather than a single adjustment.",
         "The Crude Oil Reversal: Energy matrices experienced a notable technical turn as Brent crude futures fell 2.7% to settle near $105.83 a barrel. The commodity pullback effectively broke a multi-session winning streak, driven by algorithmic asset rebalancing as funds anticipated that higher global interest rates will slow overall industrial consumption loops."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-15T20:00:00+00:00",
       "header": "Tuesday, September 15, 2026's Report",
@@ -12496,9 +12693,7 @@
         "Vera Bradley's Strong Earnings Overperformance: Providing a strong corporate beacon against a negative tape, Vera Bradley ($VRA) surged more than 34.5% after unveiling solid fiscal execution metrics that defied the broader consumer pullback trend. Upgraded retail line designs and optimized administrative parameters drew immediate attention from value desks.",
         "The Federal Reserve 5% Yield Conundrum: On the macroeconomic layer, the formal start of the Federal Open Market Committee's two-day policy session sparked intense institutional positioning. With the 10-year Treasury yield closing at a multi-year milestone near 5% and tracking Brent crude’s continuous supply climb past $108, major credit desks noted that the Fed is facing immense layout pressure to maintain an active interest rate tightening path."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-14T20:00:00+00:00",
       "header": "Monday, September 14, 2026's Report",
