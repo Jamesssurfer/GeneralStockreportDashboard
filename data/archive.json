@@ -1,6 +1,201 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-09T20:00:00+00:00",
+      "header": "Wednesday, December 9, 2026's Report",
+      "headline": "U.S. equities finished a volatile, rollercoaster session virtually unchanged on Wednesday as late-day rebounds in semiconductors and digital-asset stocks offset a post-FOMC selloff triggered by hawkish 2027 interest rate projections. The benchmark 10-year U.S. Treasury yield fell 9 basis points to settle at 4.92% after Fed Chair Kevin Warsh noted tightening financial conditions and U.S. dollar strength, while Brent crude oil futures dropped 1.16% to settle at $89.70 per barrel following a bearish U.S. crude inventory build. Market direction was dominated by the Federal Reserve's unanimous 25-basis-point rate hike to a 4.00%–4.25% range and updated dot-plot projections signaling at least two additional rate increases in 2027. (https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html), (https://ycharts.com/indicators/10_year_treasury_rate), (https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-a-rollercoaster-ride-following-the-fed-s-decision-wall-street-back-to-square-one-09-12-2026), (https://uk.finance.yahoo.com/news/stocks-diverge-dollar-edges-fed-113057418.html).",
+      "market_direction": "DOWN",
+      "indexes": [],
+      "gainers": [
+        {
+          "ticker": "XHG",
+          "company": "XChange TEC.INC",
+          "sector": "Financials / Insurance & Tech",
+          "price": "$7.83",
+          "change": "+$4.62",
+          "pct": "+144.00%",
+          "catalyst": "Surged after announcing a proposed $30 million strategic investment to launch a new longevity technology platform."
+        },
+        {
+          "ticker": "MBX",
+          "company": "MBX Biosciences, Inc.",
+          "sector": "Healthcare / Biotechnology",
+          "price": "$78.15",
+          "change": "+$29.16",
+          "pct": "+59.52%",
+          "catalyst": "Rallied sharply on heavy institutional volume following clinical development momentum in endocrine therapeutics."
+        },
+        {
+          "ticker": "AVAV",
+          "company": "AeroVironment, Inc.",
+          "sector": "Industrials / Defense Drones",
+          "price": "$138.80",
+          "change": "+$34.16",
+          "pct": "+32.65%",
+          "catalyst": "Jumped after reporting strong quarterly defense backlog growth and heightened unmanned systems demand."
+        },
+        {
+          "ticker": "CHWY",
+          "company": "Chewy, Inc.",
+          "sector": "Consumer Discretionary / E-Commerce",
+          "price": "$25.75",
+          "change": "+$5.18",
+          "pct": "+25.18%",
+          "catalyst": "Climbed following quarterly earnings and active customer growth that beat Wall Street consensus forecasts."
+        },
+        {
+          "ticker": "MOD",
+          "company": "Modexus Solutions, Inc.",
+          "sector": "Industrials / Data Center Cooling",
+          "price": "$251.00",
+          "change": "+$46.43",
+          "pct": "+22.70%",
+          "catalyst": "Soared after entering a definitive agreement to be acquired by Samsung Electronics for $267.35 per share in cash ($14.5 billion equity value)."
+        },
+        {
+          "ticker": "MU",
+          "company": "Micron Technology, Inc.",
+          "sector": "Technology / Memory Semiconductors",
+          "price": "$739.08",
+          "change": "+$73.93",
+          "pct": "+11.11%",
+          "catalyst": "Paced S&P 500 tech gainers as its two-year CHIPS Act share buyback restriction expired, unlocking a $35.16 billion repurchase authorization."
+        },
+        {
+          "ticker": "MSTR",
+          "company": "Strategy Inc.",
+          "sector": "Technology / Bitcoin Treasury",
+          "price": "$142.80",
+          "change": "+$11.79",
+          "pct": "+9.00%",
+          "catalyst": "Rebounded sharply as Bitcoin reclaimed $50,000 after a Google research report eased quantum-computing encryption fears."
+        },
+        {
+          "ticker": "SNPS",
+          "company": "Synopsys, Inc.",
+          "sector": "Technology / EDA Software",
+          "price": "$456.47",
+          "change": "+$36.66",
+          "pct": "+8.73%",
+          "catalyst": "Advanced after posting fourth-quarter and full-year fiscal 2026 financial results that topped revenue and earnings estimates."
+        },
+        {
+          "ticker": "NU",
+          "company": "Nu Holdings Ltd.",
+          "sector": "Financials / Digital Banking",
+          "price": "$12.95",
+          "change": "+$0.94",
+          "pct": "+7.79%",
+          "catalyst": "Climbed after its board authorized a new share repurchase program of up to $2.0 billion."
+        },
+        {
+          "ticker": "COIN",
+          "company": "Coinbase Global, Inc.",
+          "sector": "Financials / Crypto Exchange",
+          "price": "$105.92",
+          "change": "+$7.25",
+          "pct": "+7.35%",
+          "catalyst": "Rallied alongside digital-asset peers as Bitcoin climbed 6.5% back above the $50,000 threshold."
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "AGXI",
+          "company": "Ace Green Holdings, Inc.",
+          "sector": "Industrials / Battery Recycling",
+          "price": "$32.48",
+          "change": "-$42.52",
+          "pct": "-56.70%",
+          "catalyst": "Plunged following a morning Nasdaq volatility trading pause as extreme post-SPAC float swings continued to unwind."
+        },
+        {
+          "ticker": "MAMA",
+          "company": "Mama's Creations, Inc.",
+          "sector": "Consumer Staples / Packaged Foods",
+          "price": "$8.58",
+          "change": "-$3.30",
+          "pct": "-27.78%",
+          "catalyst": "Gapped down sharply at the open and sold off on heavy volume following quarterly financial results."
+        },
+        {
+          "ticker": "JILL",
+          "company": "J.Jill, Inc.",
+          "sector": "Consumer Discretionary / Apparel Retail",
+          "price": "$13.35",
+          "change": "-$4.64",
+          "pct": "-25.82%",
+          "catalyst": "Tumbled after reporting third-quarter fiscal 2026 results and issuing cautious holiday consumer demand commentary."
+        },
+        {
+          "ticker": "PLAB",
+          "company": "Photronics, Inc.",
+          "sector": "Technology / Semiconductor Photomasks",
+          "price": "$19.26",
+          "change": "-$6.04",
+          "pct": "-23.87%",
+          "catalyst": "Retreated sharply after delivering softer-than-expected quarterly guidance amid uneven legacy node demand."
+        },
+        {
+          "ticker": "CHRN",
+          "company": "Chronoscale Holdings Corp.",
+          "sector": "Technology / Cloud Infrastructure",
+          "price": "$9.00",
+          "change": "-$2.25",
+          "pct": "-20.00%",
+          "catalyst": "Declined on elevated institutional selling without an accompanying company press release."
+        },
+        {
+          "ticker": "OKTA",
+          "company": "Okta, Inc.",
+          "sector": "Technology / Identity Cybersecurity",
+          "price": "$208.56",
+          "change": "-$14.91",
+          "pct": "-6.67%",
+          "catalyst": "Paced S&P 500 decliners as investors rotated out of cybersecurity software back into semiconductor hardware."
+        },
+        {
+          "ticker": "ADBE",
+          "company": "Adobe Inc.",
+          "sector": "Technology / Application Software",
+          "price": "$208.10",
+          "change": "-$12.48",
+          "pct": "-5.66%",
+          "catalyst": "Dropped ahead of its post-market quarterly earnings release amid heightened scrutiny over enterprise AI monetization."
+        },
+        {
+          "ticker": "NTRS",
+          "company": "Northern Trust Corporation",
+          "sector": "Financials / Asset Management",
+          "price": "$159.92",
+          "change": "-$9.35",
+          "pct": "-5.52%",
+          "catalyst": "Sold off alongside regional and custody banks after the Fed's dot plot signaled tighter-for-longer monetary policy through 2027."
+        },
+        {
+          "ticker": "LUV",
+          "company": "Southwest Airlines Co.",
+          "sector": "Industrials / Airlines",
+          "price": "$41.85",
+          "change": "-$2.26",
+          "pct": "-5.12%",
+          "catalyst": "Declined on broader consumer discretionary and travel sector weakness following hawkish Fed rate projections."
+        },
+        {
+          "ticker": "CRWD",
+          "company": "CrowdStrike Holdings, Inc.",
+          "sector": "Technology / Cybersecurity",
+          "price": "$246.37",
+          "change": "-$10.86",
+          "pct": "-4.22%",
+          "catalyst": "Pulled back in tandem with cybersecurity peers after gapping lower at the opening bell."
+        }
+      ],
+      "catalysts": [
+        "FOMC Rate Hike & Hawkish 2027 Dot Plot: The Federal Reserve voted unanimously (12–0) to raise the federal funds target range by 25 basis points to 4.00%–4.25%—its second hike of 2026—while projecting at least two additional quarter-point increases in 2027. Although major indexes initially plunged more than 1% on the dot-plot release, equities recovered into the close after Chair Kevin Warsh acknowledged that tightening financial conditions and a 5% appreciation in the U.S. dollar since September are already helping restrain inflation. (https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-a-rollercoaster-ride-following-the-fed-s-decision-wall-street-back-to-square-one-09-12-2026), (https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html).",
+        "Semiconductor & Crypto Rebound vs. Software Rotation: Chipmakers staged a sharp late-session reversal, led by Micron (MU, +11.11%) on its $35.16 billion CHIPS Act buyback unlock, AMD (AMD, +4%+), and Nvidia (NVDA, +2%), which snapped a five-session losing streak ahead of its quarterly SEC filing. Simultaneously, digital-asset equities surged after Google researchers published findings downplaying near-term quantum-computing threats to Bitcoin encryption, while Tuesday's winning enterprise software and cybersecurity cohort (OKTA, ADBE, MSFT, CRWD) faced heavy profit-taking. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855), (https://www.chartmill.com/news/TDG/Chartmill-59702-SP-500-Top-Movers-Synopsys-and-Micron-Lead-Dec-9-Gains-Okta-and-Adobe-Fall), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://www.chartmill.com/news/WDAY/Chartmill-59695-SP-500-Downside-Gap-Stocks-in-Dec-9-Session), (https://www.nasdaq.com/articles/stock-market-today-dec-9-micron-jumps-chips-act-buyback-restriction-expires), (https://finance.yahoo.com/markets/stocks/articles/attention-micron-stock-fans-mark-165739050.html)."
+      ]
+    },
+    {
       "timestamp": "2026-12-08T20:00:00+00:00",
       "header": "Tuesday, December 8, 2026's Report",
       "headline": "U.S. equities rebounded on Tuesday as a surge in cybersecurity, enterprise software, and cable telecommunications stocks lifted all three major indexes, snapping a three-session losing streak for the Dow ahead of Wednesday's FOMC decision. The benchmark 10-year U.S. Treasury yield edged up to settle at 5.026% as the Federal Reserve kicked off its two-day policy meeting. Meanwhile, Brent crude oil futures gained 0.96% to settle at $90.75 per barrel after Treasury Secretary Scott Bessent stated that U.S. naval operations will soon halt Iranian oil exports. (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026), (https://x.com/marketsday/status/2130472313447686372), (https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913), (https://www.stl.news/stock-market-today-update-december-8-2026-530-pm-et/).",
@@ -817,7 +1012,9 @@
         "Enterprise Cloud Data Software Extends Post-Earnings Rally: Software applications remained the standout market leader as Snowflake ($SNOW +9.73%) surged on accelerating AI data cloud consumption, lifting peers MongoDB ($MDB +2.97%) and Datadog ($DDOG +2.03%) while Salesforce ($CRM +3.49%) extended its multi-session breakout.",
         "Semiconductors & Fixed-Income Desks Pause Ahead of November Jobs Report: With the 10-year Treasury yield holding steady near 4.90% after inline weekly jobless claims, institutional desks trimmed extended positions across CoreWeave ($CRWV -3.38%), AMD ($AMD -2.31%), and NVIDIA ($NVDA -1.75%) while adding light volatility protection ($VIXY +3.27%) ahead of Friday morning's November nonfarm payrolls release."
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-02T20:00:00+00:00",
       "header": "Wednesday, December 2, 2026's Report",
@@ -1034,9 +1231,7 @@
         "Run a specialized scan on enterprise software and cybersecurity stocks breaking out to multi-month highs?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-01T20:00:00+00:00",
       "header": "Tuesday, December 1, 2026's Report",
@@ -3239,7 +3434,9 @@
         "Run a specialized scan on retail and consumer discretionary stocks breaking out on Walmart and Home Depot's strong Q3 momentum?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-16T20:00:00+00:00",
       "header": "Monday, November 16, 2026's Report",
@@ -3456,9 +3653,7 @@
         "Run a specialized scan on energy and defense equities breaking out on Strait of Hormuz risk premiums?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-13T20:00:00+00:00",
       "header": "Friday, November 13, 2026's Report",
@@ -12250,7 +12445,9 @@
         "The Netflix Engagement Downgrade: A powerful consumer discretionary catalyst centered on Netflix ($NFLX), which suffered heavy liquidations after Wells Fargo analysts published a scathing research document [Markets News, Sep. 18, 2026: Dow, S&P 500 End Lower for ...]. The bank noted an 8% drop in subscriber viewership time per day alongside a lack of major original \"watercooler\" television hits, warning that extensive capital spend on expanding alternative gaming lines could threaten core entertainment profit margins [Markets News, Sep. 18, 2026: Dow, S&P 500 End Lower for ...].",
         "Xenon's Clinical Trial Setback: In the healthcare landscape, Xenon Pharmaceuticals ($XENE) wiped out its entire annual equity gain in a single session [Markets News, Sep. 18, 2026: Dow, S&P 500 End Lower for ...]. The massive 30% drop was triggered by corporate filings revealing a temporary enrollment freeze for new patients in both major depressive disorder and bipolar depression trials following severe, adverse neuropsychiatric complications [Markets News, Sep. 18, 2026: Dow, S&P 500 End Lower for ...]."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-17T20:00:00+00:00",
       "header": "Thursday, September 17, 2026's Report",
@@ -12464,9 +12661,7 @@
         "The Macro Growth Rotation Pivot: The defining market catalyst centered entirely on institutional sector rotation. After parsing Fed Chair Kevin Warsh's economic cushion commentary alongside stable retail and initial jobless claims datasets, Wall Street desks determined that corporate earnings remain resilient enough to weather the 25bps hike. This triggered a powerful wave of algorithmic cash moving out of commodity/defensive shields and straight into oversold technology arrays.",
         "The Continued Crude Softening: Energy matrices experienced continuous profit paring as Brent crude futures fell another 2.1% to settle near $103.60 a barrel. The continuous correction from multi-month highs effectively mitigated immediate market fears of an unanchored global consumer energy squeeze, providing major breathing room for high-multiple retail growth companies."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-16T20:00:00+00:00",
       "header": "Wednesday, September 16, 2026's Report",
