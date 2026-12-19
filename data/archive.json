@@ -3173,7 +3173,9 @@
         "Run a specialized scan tracking semiconductor and enterprise software breakouts holding above key moving averages into week-end?",
         "Adjust the active $7.00 programmatic filter parameters ahead of Monday's session open?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -3390,9 +3392,7 @@
         "Compile a watch-matrix mapping upcoming retail and enterprise software earnings scheduled for next week ahead of the Thanksgiving holiday?",
         "Adjust the active $7.00 programmatic filter parameters before Friday's session close?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-18T20:00:00+00:00",
       "header": "Wednesday, November 18, 2026's Report",
