@@ -2956,7 +2956,9 @@
         "Run a specialized scan on retail and consumer staples breakouts leading into Black Friday?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-20T20:00:00+00:00",
       "header": "Friday, November 20, 2026's Report",
@@ -3173,9 +3175,7 @@
         "Run a specialized scan tracking semiconductor and enterprise software breakouts holding above key moving averages into week-end?",
         "Adjust the active $7.00 programmatic filter parameters ahead of Monday's session open?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -12407,7 +12407,9 @@
         "The Meta Muse-Shopify Integration: A premier fundamental catalyst completely reshaped the application software matrix after Meta Platforms ($META) formally deployed a direct checkout integration linking its high-performing autonomous AI agent, Muse, with Shopify Inc. ($SHOP). The seamless e-commerce pipeline allows consumers to transact natively inside chat frames, driving an immediate 7.7% institutional breakout in Shopify equity.",
         "The S&P Financials Yield Squeeze: On the macro layer, the S&P 500 Financial Index fell 2.0% in a synchronized drop. Fixed-income desks highlighted that a rapidly flattening U.S. Treasury curve—with the 10-year yield settling near 4.98%—is severely squeezing short-term net interest margins for regional and diversified banking institutions, prompting a tactical cash rotation out of financials into secular tech chip providers."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-21T20:00:00+00:00",
       "header": "Monday, September 21, 2026's Report",
@@ -12621,9 +12623,7 @@
         "The Bessent Trade and AI Optimism: A monumental catalyst hit global equity structures following comments from Treasury Secretary Scott Bessent confirming highly productive trade and computational policy alignment loops between Washington and Beijing [Nasdaq notches record-high close, AI optimism reignites and ...]. The clarity sparked an immediate surge in international tech confidence, driving the global MSCI All Country World Index up for its fourth consecutive session [Stocks Extend Rally on AI Boost, Oil Edges Up: Markets Wrap].",
         "The Paramount Skydance Lawsuit Settlement: In corporate media channels, a massive block of legal uncertainty was removed after 12 state attorneys general formally settled their antitrust litigation against the Paramount Skydance merger [Markets News, Sept. 21, 2026: Nasdaq Closes at Record as ...]. The agreement unblocked the landmark $81 billion transaction structure, directly igniting an 11% explosive breakout in industry peer Warner Bros. Discovery ($WBD) [Markets News, Sept. 21, 2026: Nasdaq Closes at Record as ...]."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-18T20:00:00+00:00",
       "header": "Friday, September 18, 2026's Report",
