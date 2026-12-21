@@ -1,6 +1,201 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-14T20:00:00+00:00",
+      "header": "Monday, December 14, 2026's Report",
+      "headline": "U.S. equities reversed early morning gains to close sharply lower on Monday, pushing the S&P 500 back below 7,000 as renewed AI semiconductor selling and a record 11-day losing streak in bank stocks weighed on sentiment. The benchmark 10-year U.S. Treasury yield dipped 4 basis points to settle at 4.86% ahead of Tuesday's November Producer Price Index (PPI) report, while Brent crude oil futures settled flat at $84.78 per barrel (+$0.01 / +0.01%) near four-month lows. Markets faded an initial tech-led bounce as investors remained cautious ahead of Oracle's post-close earnings, Anthropic's Tuesday IPO lock-up expiration, and fresh bipartisan Senate calls to halt Nvidia export licenses.",
+      "market_direction": "UP",
+      "indexes": [],
+      "gainers": [
+        {
+          "ticker": "RPGL",
+          "company": "Republic Power Group Ltd.",
+          "sector": "Technology / Enterprise Software",
+          "price": "$37.77",
+          "change": "+$16.96",
+          "pct": "+81.50%",
+          "catalyst": "Surged on heavy speculative momentum, extending a sharp one-month rebound in low-float small-cap tech."
+        },
+        {
+          "ticker": "DDOG",
+          "company": "Datadog, Inc.",
+          "sector": "Technology / Cloud Monitoring",
+          "price": "$177.21",
+          "change": "+$11.86",
+          "pct": "+7.17%",
+          "catalyst": "Paced S&P 500 gainers as institutional buyers rotated into select high-growth cloud software names ahead of Oracle's earnings."
+        },
+        {
+          "ticker": "INCY",
+          "company": "Incyte Corporation",
+          "sector": "Healthcare / Biotechnology",
+          "price": "$124.26",
+          "change": "+$7.68",
+          "pct": "+6.59%",
+          "catalyst": "Climbed after releasing positive clinical data showing sustained molecular activity for INCA033989 in first-line myelofibrosis."
+        },
+        {
+          "ticker": "CEG",
+          "company": "Constellation Energy Corp.",
+          "sector": "Utilities / Independent Power",
+          "price": "$239.41",
+          "change": "+$13.49",
+          "pct": "+5.97%",
+          "catalyst": "Rallied as investors sought defensive shelter in power utilities, which led all S&P 500 sectors on Monday."
+        },
+        {
+          "ticker": "PFG",
+          "company": "Principal Financial Group",
+          "sector": "Financials / Asset Management",
+          "price": "$94.95",
+          "change": "+$5.31",
+          "pct": "+5.92%",
+          "catalyst": "Rebounded sharply from last week's cyber-outage selloff despite ongoing shareholder investigation notices."
+        },
+        {
+          "ticker": "PCG",
+          "company": "PG&E Corporation",
+          "sector": "Utilities / Regulated Electric",
+          "price": "$14.38",
+          "change": "+$0.79",
+          "pct": "+5.78%",
+          "catalyst": "Advanced alongside defensive electric utility peers as 10-year Treasury yields eased down to 4.86%."
+        },
+        {
+          "ticker": "WDC",
+          "company": "Western Digital Corporation",
+          "sector": "Technology / Data Storage",
+          "price": "$321.10",
+          "change": "+$17.20",
+          "pct": "+5.66%",
+          "catalyst": "Outperformed broader semiconductor peers alongside Seagate ahead of Micron's Thursday quarterly earnings release."
+        },
+        {
+          "ticker": "TSLA",
+          "company": "Tesla, Inc.",
+          "sector": "Consumer Discretionary / EV & AI",
+          "price": "$366.60",
+          "change": "+$17.42",
+          "pct": "+4.99%",
+          "catalyst": "Climbed on reports of expanded Full Self-Driving software capabilities and rollout progress in China."
+        },
+        {
+          "ticker": "NRG",
+          "company": "NRG Energy, Inc.",
+          "sector": "Utilities / Independent Power",
+          "price": "$101.57",
+          "change": "+$4.80",
+          "pct": "+4.96%",
+          "catalyst": "Gained in tandem with merchant power and utility stocks amid Monday's defensive sector rotation."
+        },
+        {
+          "ticker": "EIX",
+          "company": "Edison International",
+          "sector": "Utilities / Regulated Electric",
+          "price": "$81.42",
+          "change": "+$3.13",
+          "pct": "+4.00%",
+          "catalyst": "Rounded out utility sector strength as rate-sensitive yield plays benefited from lower long-end Treasury yields."
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "BMY",
+          "company": "Bristol-Myers Squibb Co.",
+          "sector": "Healthcare / Pharmaceuticals",
+          "price": "$53.87",
+          "change": "-$6.03",
+          "pct": "-10.07%",
+          "catalyst": "Tumbled after its Phase 3 stroke-prevention drug trial missed primary endpoints."
+        },
+        {
+          "ticker": "MLKN",
+          "company": "MillerKnoll, Inc.",
+          "sector": "Industrials / Commercial Furniture",
+          "price": "$18.85",
+          "change": "-$2.00",
+          "pct": "-9.60%",
+          "catalyst": "Slid alongside office and residential furnishings peers amid elevated borrowing rates near 7.23%."
+        },
+        {
+          "ticker": "RH",
+          "company": "RH",
+          "sector": "Consumer Discretionary / Home Furnishings",
+          "price": "$58.87",
+          "change": "-$5.60",
+          "pct": "-8.68%",
+          "catalyst": "Hit a nine-year low after multiple Wall Street analyst downgrades followed last week's guidance cut."
+        },
+        {
+          "ticker": "TTWO",
+          "company": "Take-Two Interactive Software",
+          "sector": "Communication Services / Video Games",
+          "price": "$215.42",
+          "change": "-$16.54",
+          "pct": "-7.13%",
+          "catalyst": "Dropped following reports of potential delays to the Grand Theft Auto VI multiplayer launch."
+        },
+        {
+          "ticker": "CMG",
+          "company": "Chipotle Mexican Grill, Inc.",
+          "sector": "Consumer Discretionary / Restaurants",
+          "price": "$37.40",
+          "change": "-$2.61",
+          "pct": "-6.52%",
+          "catalyst": "Sold off heavily amid broader consumer discretionary pullback and restaurant traffic concerns."
+        },
+        {
+          "ticker": "BA",
+          "company": "The Boeing Company",
+          "sector": "Industrials / Aerospace & Defense",
+          "price": "$151.17",
+          "change": "-$8.70",
+          "pct": "-5.44%",
+          "catalyst": "Fell after a 777X engine seal fix failed testing and reports of fresh workforce reductions surfaced."
+        },
+        {
+          "ticker": "DAL",
+          "company": "Delta Air Lines, Inc.",
+          "sector": "Industrials / Airlines",
+          "price": "$82.13",
+          "change": "-$3.45",
+          "pct": "-4.03%",
+          "catalyst": "Pulled back on profit-taking following Friday's oil-driven rally across commercial carriers."
+        },
+        {
+          "ticker": "EXPE",
+          "company": "Expedia Group, Inc.",
+          "sector": "Consumer Discretionary / Online Travel",
+          "price": "$246.02",
+          "change": "-$10.14",
+          "pct": "-3.96%",
+          "catalyst": "Declined alongside travel and leisure peers amid broader consumer spending caution."
+        },
+        {
+          "ticker": "NFLX",
+          "company": "Netflix, Inc.",
+          "sector": "Communication Services / Streaming",
+          "price": "$59.45",
+          "change": "-$2.44",
+          "pct": "-3.94%",
+          "catalyst": "Retreated in tandem with mega-cap communication services and digital media stocks."
+        },
+        {
+          "ticker": "GILD",
+          "company": "Gilead Sciences, Inc.",
+          "sector": "Healthcare / Biotechnology",
+          "price": "$159.83",
+          "change": "-$6.40",
+          "pct": "-3.85%",
+          "catalyst": "Slipped alongside large-cap biopharma names as Bristol-Myers Squibb's clinical miss weighed on sector sentiment."
+        }
+      ],
+      "catalysts": [
+        "AI Hardware Pressure vs. Oracle's Post-Bell Surge: Chipmakers fell 3.1% as a group, led lower by Nvidia (NVDA, -3.1%) amid bipartisan Senate demands to revoke its Asian export licenses and scrutiny surrounding CEO Jensen Huang. After the closing bell, however, Oracle (ORCL) jumped ~3% in extended trading after posting 38% revenue growth and a 146% surge in cloud infrastructure sales, while Anthropic (ANT, +1.3%) edged higher ahead of Tuesday's 303-million-share post-IPO lock-up expiration.",
+        "Historic Bank Stock Slump & Hawkish Rate Backdrop: Financial stocks dragged down the Dow as major bank ETFs logged an 11th straight daily decline—the longest losing streak since at least 2006—pushing the KBW Bank Index deeper into bear-market territory. Investors rotated into defensive utilities (CEG, PCG, NRG, EIX) and Treasuries (10-year yield down to 4.86%) ahead of Tuesday's November PPI wholesale inflation report and Thursday's Senate testimony by Commerce Secretary Howard Lutnick."
+      ]
+    },
+    {
       "timestamp": "2026-12-11T20:00:00+00:00",
       "header": "Friday, December 11, 2026's Report",
       "headline": "U.S. equities finished mixed on Friday as a sharp rebound in semiconductors and airline stocks lifted the S&P 500 and NASDAQ Composite, while sliding oil prices dragged energy stocks and pushed the Dow Jones Industrial Average lower to cap a losing week across all three major benchmarks. The benchmark 10-year U.S. Treasury yield slipped to settle near 4.90% as falling energy prices eased near-term inflation fears, while Brent crude oil futures tumbled 6.00% to settle at $84.77 per barrel—their lowest close since August—following a U.S. House vote to curb unauthorized U.S. military involvement in Iran and a leadership change in Israel. Despite Friday's tech bounce, all three indexes notched weekly declines exceeding 2.5% after Thursday's AI data center financing rout and the Federal Reserve's hawkish 2027 rate outlook. (https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899), (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.nasdaq.com/articles/stock-market-today-dec-11-broadcom-jumps-nearly-9-nasdaq-bounces-dow-slips), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026), (https://www.nationthailand.com/news/world/40074539).",
@@ -779,7 +974,9 @@
         "Software & Cybersecurity Divergence vs. AI Hardware: Investors rotated aggressively out of AI semiconductor hardware—where Nvidia (NVDA, -0.8% ahead of its Wednesday Form 10-Q filing deadline) and AMD (AMD, -2.27%) remained under regulatory and governance scrutiny—and into enterprise software and cybersecurity. The First Trust NASDAQ Cybersecurity ETF (CIBR) surged 4.6% as Microsoft President Brad Smith urged Congress to pass bipartisan AI safety legislation in early 2027 and Anthropic updated usage rules blocking cryptographic exploits. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026), (https://realmoney.thestreet.com/market-commentary/software-and-cyber-stocks-lead-a-narrow-advance-ahead-of-the-fomc), (https://www.google.com/intl/en_us/googlefinance/disclaimer).",
         "FOMC Policy Meeting & Geopolitical Supply Risks: The Federal Reserve began its final two-day policy meeting of 2026, with fed funds futures pricing in a ~95% probability of a 25-basis-point rate hike to a 4.00%–4.25% target range on Wednesday under Chair Kevin Warsh. Meanwhile, energy prices firmed as U.S. Treasury officials signaled tighter enforcement against Iranian crude shipments, keeping inflation expectations elevated ahead of Thursday's November CPI release. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12082026-12353945), (https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913), (https://ca.finance.yahoo.com/news/asian-stocks-advance-nvidia-other-072334310.html), (https://www.barrons.com/articles/stocks-today-fed-rate-decision-review-preview-5e2d0f22)."
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-07T20:00:00+00:00",
       "header": "Monday, December 7, 2026's Report",
@@ -974,9 +1171,7 @@
         "AI Infrastructure & Mega-Cap Tech Unwind: Nvidia (NVDA, -5.72% to $130.87) weighed heavily on major indexes after disclosing material weaknesses in internal financial reporting controls alongside a delayed Form 10-Q filing. Sentiment across AI infrastructure cooled further after Bloomberg Intelligence lowered its 2027–2030 neocloud capital expenditure forecast, pressuring data center power and storage plays like Vertiv (VRT), Bloom Energy (BE), and CoreWeave (CRWV). (https://www.moomoo.com/community/feed/options-scan-nvidia-leads-with-6-million-contracts-meta-volume-117749446606854), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.chartmill.com/news/VRT/Chartmill-59590-SP-500-Top-Movers-Gainers-and-Losers-for-Dec-7-2026), (https://finance.yahoo.com/markets/stocks/articles/nvidia-tesla-drag-nasdaq-down-211036172.html), (https://www.tradingkey.com/markets/stocks).",
         "Tesla–SpaceX Merger Collapse & Fed Rate Hike Positioning: Tesla (TSLA) suffered its steepest single-day drop in months after officially calling off merger talks with SpaceX over deal terms. Meanwhile, equity and bond markets positioned defensively ahead of the December 9 FOMC decision, with Fed funds futures pricing in a ~95% probability of a 25-basis-point rate hike. (https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026), (https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html), (https://www.facebook.com/schwabnetwork/posts/december-7-2026-tsla-and-spcx-officially-terminated-merger-discussions-after-the/1775206754606679/)."
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-04T20:00:00+00:00",
       "header": "Friday, December 4, 2026's Report",
@@ -12193,7 +12388,9 @@
         "Cintas' Blockbuster Corporate Demand: A monumental earnings catalyst hit industrial metrics after Cintas Corporation ($CTAS) reported stellar fiscal Q1 deliverables [Cintas Corporation reports fiscal Q1 results]. Operating margins expanded sharply on the back of rising corporate facilities volume and optimized service-route deployment, prompting management to decisively raise its full-year revenue guidance tape [Cintas Corporation reports fiscal Q1 results].",
         "The Soft 20-Year Treasury Bond Auction: On the macro layer, fixed-income markets added pressure to equity structures following a soft execution on the U.S. Treasury's $24 billion 20-year bond sale. The auction produced a high yield of 5.01%, tailing the pre-sale baseline by over two basis points. The weak demand metrics from foreign institutional buyers immediately pushed the 10-year Treasury yield back toward 4.995%, sparking programmatic tech hardware paring."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-22T20:00:00+00:00",
       "header": "Tuesday, September 22, 2026's Report",
@@ -12407,9 +12604,7 @@
         "The Meta Muse-Shopify Integration: A premier fundamental catalyst completely reshaped the application software matrix after Meta Platforms ($META) formally deployed a direct checkout integration linking its high-performing autonomous AI agent, Muse, with Shopify Inc. ($SHOP). The seamless e-commerce pipeline allows consumers to transact natively inside chat frames, driving an immediate 7.7% institutional breakout in Shopify equity.",
         "The S&P Financials Yield Squeeze: On the macro layer, the S&P 500 Financial Index fell 2.0% in a synchronized drop. Fixed-income desks highlighted that a rapidly flattening U.S. Treasury curve—with the 10-year yield settling near 4.98%—is severely squeezing short-term net interest margins for regional and diversified banking institutions, prompting a tactical cash rotation out of financials into secular tech chip providers."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-21T20:00:00+00:00",
       "header": "Monday, September 21, 2026's Report",
