@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-21T20:00:00+00:00",
+    "header": "Monday, December 21, 2026's Report",
+    "headline": "U.S. equities advanced for a fourth consecutive session on Monday to kick off the holiday-shortened week, lifted by mega-cap communication services and nuclear-power partnerships even as semiconductor equipment makers and newly added Nasdaq-100 constituent Anthropic retreated. The benchmark 10-year U.S. Treasury yield climbed 4 basis points to settle at 5.02% as traders priced in an 85% probability of a January Federal Reserve rate hike, while February Brent crude oil futures rose $0.59 (+0.66%) to settle at $90.61 per barrel following weekend tanker attacks off Iraq and Oman. Broad market breadth remained constructive—with 10 of the 11 S&P 500 sectors finishing higher—extending the S&P 500's strongest four-day percentage gain since April 2025. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue), (https://www.nationthailand.com/business/trading-investment/40074902), (https://ceoeconomy.com/article/nyse-market-close-2026-12-21), (https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/), (https://kalshi.com/markets/kxbrentthreshold/brent-daily-thresholds/kxbrentthreshold-21dec26).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "Jaguar Health, Inc.",
+        "company": "Healthcare / Pharmaceuticals",
+        "sector": "$7.28",
+        "price": "+$1.92",
+        "change": "+35.82%",
+        "pct": "Surged after closing a private placement priced at a 42% premium to market ahead of its planned 2027 NDA filing.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Cars.com Inc.",
+        "company": "Communication Services / Auto Marketplace",
+        "sector": "$16.97",
+        "price": "+$4.14",
+        "change": "+32.27%",
+        "pct": "Jumped after Capital One Financial agreed to acquire the company in an all-cash $993 million ($17.00/share) tender offer.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "AST SpaceMobile, Inc.",
+        "company": "Technology / Satellite Telecom",
+        "sector": "$32.83",
+        "price": "+$4.71",
+        "change": "+16.75%",
+        "pct": "Rallied on more than triple its average volume after being selected as the first strategic satellite partner for an AT&T, T-Mobile, and Verizon joint venture.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "X-Energy, Inc.",
+        "company": "Industrials / Small Modular Nuclear",
+        "sector": "$10.39",
+        "price": "+$0.88",
+        "change": "+9.25%",
+        "pct": "Climbed after partnering with Amazon and Vistra to develop a 1-gigawatt advanced nuclear project at Pennsylvania's Beaver Valley plant.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "CoStar Group, Inc.",
+        "company": "Real Estate / Commercial Data",
+        "sector": "$32.60",
+        "price": "+$2.13",
+        "change": "+7.01%",
+        "pct": "Paced S&P 500 gainers following positive 2027 U.S. multifamily sector recovery research commentary.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "General Motors Company",
+        "company": "Consumer Discretionary / Automobiles",
+        "sector": "$90.75",
+        "price": "+$5.65",
+        "change": "+6.64%",
+        "pct": "Advanced sharply alongside traditional U.S. automakers as investors rotated into value-oriented industrial cyclicals.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Vistra Corp.",
+        "company": "Utilities / Independent Power",
+        "sector": "$148.89",
+        "price": "+$9.02",
+        "change": "+6.45%",
+        "pct": "Surged after signing an agreement with Amazon and X-Energy to evaluate adding 12 small modular reactors at its Beaver Valley nuclear site.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Fox Corporation",
+        "company": "Communication Services / Broadcasting",
+        "sector": "$71.93",
+        "price": "+$3.50",
+        "change": "+5.12%",
+        "pct": "Climbed alongside media peers ahead of its newly scheduled May 2027 investor event.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Reddit, Inc.",
+        "company": "Communication Services / Social Media",
+        "sector": "$113.10",
+        "price": "+$5.26",
+        "change": "+4.88%",
+        "pct": "Rallied in tandem with digital advertising and communication services leaders.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Ford Motor Company",
+        "company": "Consumer Discretionary / Automobiles",
+        "sector": "$12.43",
+        "price": "+$0.57",
+        "change": "+4.76%",
+        "pct": "Gained in sympathy with General Motors amid broad strength across Detroit automakers.",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "Viking Therapeutics, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$28.03",
+        "price": "-$10.75",
+        "change": "-27.72%",
+        "pct": "Plunged after rumored suitor AbbVie struck a $2.2 billion licensing deal with Raynovent for competing obesity treatments.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Hasbro, Inc.",
+        "company": "Consumer Discretionary / Toys & Games",
+        "sector": "$104.44",
+        "price": "-$7.93",
+        "change": "-7.06%",
+        "pct": "Paced S&P 500 decliners on elevated late-December profit-taking across consumer discretionary stocks.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "KLA Corporation",
+        "company": "Technology / Semiconductor Equipment",
+        "sector": "$144.82",
+        "price": "-$8.00",
+        "change": "-5.24%",
+        "pct": "Tumbled alongside chip-equipment peers following reports of fresh U.S. legislation restricting allied equipment exports to China.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Applied Materials, Inc.",
+        "company": "Technology / Semiconductor Equipment",
+        "sector": "$311.75",
+        "price": "-$16.51",
+        "change": "-5.03%",
+        "pct": "Slid on renewed Washington export-control headwinds targeting advanced chipmaking tools.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "IREN Limited",
+        "company": "Technology / AI Data Centers & Crypto",
+        "sector": "$13.49",
+        "price": "-$0.69",
+        "change": "-4.86%",
+        "pct": "Retreated alongside crypto-mining and neocloud data center operators during Monday's session.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Lam Research Corporation",
+        "company": "Technology / Semiconductor Equipment",
+        "sector": "$187.92",
+        "price": "-$9.26",
+        "change": "-4.70%",
+        "pct": "Dropped in tandem with KLA and Applied Materials over proposed restrictions on semiconductor equipment shipments to China.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Anthropic, PBC",
+        "company": "Technology / Artificial Intelligence",
+        "sector": "$148.50",
+        "price": "-$6.57",
+        "change": "-4.24%",
+        "pct": "Slipped below a $2 trillion valuation on its first trading day in the Nasdaq-100 following Friday's 13% index-inclusion surge.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Charter Communications, Inc.",
+        "company": "Communication Services / Cable & Telecom",
+        "sector": "$176.17",
+        "price": "-$7.74",
+        "change": "-4.21%",
+        "pct": "Pulled back after AT&T, T-Mobile, and Verizon unveiled a direct-to-device satellite partnership with AST SpaceMobile.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "The Clorox Company",
+        "company": "Consumer Staples / Household Products",
+        "sector": "$104.68",
+        "price": "-$4.49",
+        "change": "-4.12%",
+        "pct": "Declined as consumer staples finished as the sole losing S&P 500 sector (-0.9%) amid risk-on rotation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Target Corporation",
+        "company": "Consumer Staples / General Merchandise",
+        "sector": "$160.06",
+        "price": "-$6.77",
+        "change": "-4.06%",
+        "pct": "Slipped alongside big-box retail peers as defensive consumer names lagged cyclicals and mega-cap tech.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "Anthropic's Nasdaq-100 Debut & Mega-Cap Tech Rotation: Anthropic (ANT, -4.24% to $148.50) surrendered part of Friday's 13% index-inclusion rally on its first official session as a Nasdaq-100 constituent, even after unveiling new Claude Opus 5.6 and Sonnet 5.6 models. Conversely, legacy mega-cap tech lifted the broader market, led by Alphabet (GOOGL, +2.72% to $290.16) on continued enthusiasm for its Gemini Helium AI model, alongside Broadcom (AVGO, +2.24%), Amazon (AMZN, +1.98%), Apple (AAPL, +1.11%), and Microsoft (MSFT, +1%+), while wafer-fab equipment makers (KLAC, AMAT, LRCX) slid on renewed China export-control legislation. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026), (https://www.nasdaq.com/articles/stock-market-midday-dec-21-markets-edge-higher-googles-gemini-helium-lifts-alphabet), (https://ceoeconomy.com/article/nyse-market-close-2026-12-21), (https://stocktwits.com/news-articles/markets/equity/ant-stock-extends-slide-after-nasdaq-100-inclusion-anthropic-ai-agents-did-200-x-more-work-in-october-than-march-says-beth-kindig/cNdhc5VRaEx).",
+      "Nuclear AI Power Deals & Rising Treasury Yields: Vistra (VST, +6.45%) and X-Energy (XE, +9.25%) surged after partnering with Amazon to evaluate adding 12 small modular reactors (1 gigawatt) at Pennsylvania's Beaver Valley nuclear plant to power expanding AI data center demand. Meanwhile, renewed Middle East tanker attacks pushed Brent crude back above $90 per barrel ($90.61) and lifted the 10-year Treasury yield to 5.02% ahead of Wednesday's Personal Consumption Expenditures (PCE) inflation report. (https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026), (https://www.nationthailand.com/business/trading-investment/40074902), (https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/).",
+      "Set up an automated task to deliver Tuesday, December 22, 2026's Daily Market Ledger Report right after the U.S. market closes (around 5:00 PM EST / 6:00 AM SGT Wednesday).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, AVGO, CRWV) to every report.",
+      "Include SGT timestamps alongside EST in the report header and log?"
+    ]
+  },
+  {
     "timestamp": "2026-12-18T20:00:00+00:00",
     "header": "Friday, December 18, 2026's Report",
     "headline": "U.S. equities rallied for a third straight session on Friday, propelling the S&P 500 back above 7,300 and lifting the NASDAQ Composite out of correction territory as triple-witching derivatives expirations amplified broad gains across AI software, cybersecurity, and cruise operators. The benchmark 10-year U.S. Treasury yield edged down 1 basis point to settle at 4.98% following hawkish rate remarks from New York Fed President John Williams, while Brent crude oil futures settled lower at $88.23 per barrel (-1.59%) after two sessions of sharp Middle East tension gains. Sentiment was buoyed by easing consumer inflation expectations, Anthropic's surge past a $2 trillion market valuation ahead of Monday's Nasdaq-100 inclusion, and positive momentum from U.S.–China trade discussions.",
