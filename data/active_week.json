@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-22T20:00:00+00:00",
+    "header": "Tuesday, December 22, 2026's Report",
+    "headline": "U.S. equities slipped on Tuesday to snap a four-day winning streak as a steep selloff in semiconductor and AI infrastructure stocks—triggered by congressional passage of tighter chip-export curbs and an S&P credit downgrade for Nvidia—weighed on the NASDAQ Composite and S&P 500 despite broad gains across nine of 11 sectors. The benchmark 10-year U.S. Treasury yield held steady at 5.02% ahead of Wednesday's Personal Consumption Expenditures (PCE) inflation release, while Brent crude oil futures climbed 0.92% to settle at $91.44 per barrel amid ongoing Middle East shipping tensions. Underlying market breadth remained constructive, with more than 300 S&P 500 constituents advancing, even as sharp declines in mega-cap chipmakers and Anthropic pulled the tech-heavy benchmarks lower. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026), (https://ceoeconomy.com/article/markets-wrap-2026-12-22), (https://www.canadianminingreport.com/blog/overnight-markets-december-22-2026-gold-slides-near-3-600-as-us-10-year-yield-retakes-5-percent-copper-holds-above-12-000-and-oil-steadies-near-91).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "SIFCO Industries, Inc.",
+        "company": "Industrials / Aerospace Forgings",
+        "sector": "$31.89",
+        "price": "+$10.22",
+        "change": "+47.20%",
+        "pct": "Surged on heavy regular-session volume following recent defense and aerospace component demand momentum.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "DEFSEC Technologies Inc.",
+        "company": "Industrials / Aerospace & Defense",
+        "sector": "$8.73",
+        "price": "+$2.57",
+        "change": "+41.80%",
+        "pct": "Rallied sharply during regular trading hours alongside defense technology peers.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "2X Zcsh ETF",
+        "company": "Financials / Leveraged Crypto ETF",
+        "sector": "$19.29",
+        "price": "+$5.15",
+        "change": "+36.40%",
+        "pct": "Jumped as privacy-focused digital assets rebounded sharply during Tuesday's session.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Tradr 2X Short Axti Daily ETF",
+        "company": "Financials / Inverse Leveraged ETF",
+        "sector": "$27.03",
+        "price": "+$6.25",
+        "change": "+30.10%",
+        "pct": "Climbed as compound semiconductor substrate supplier AXT Inc. sold off heavily.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "American Ocean Minerals Corp.",
+        "company": "Basic Materials / Deep-Sea Minerals",
+        "sector": "$8.80",
+        "price": "+$2.01",
+        "change": "+29.60%",
+        "pct": "Advanced on heightened investor interest in domestic critical mineral supply chains.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "MP Materials Corp.",
+        "company": "Basic Materials / Rare Earths",
+        "sector": "$40.01",
+        "price": "+$4.90",
+        "change": "+13.96%",
+        "pct": "Surged as investors positioned for tighter Pentagon restrictions on Chinese-sourced magnets.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Expand Energy Corporation",
+        "company": "Energy / Natural Gas E&P",
+        "sector": "$85.53",
+        "price": "+$3.70",
+        "change": "+4.52%",
+        "pct": "Paced S&P 500 gainers as rising crude oil and natural gas prices lifted energy producers.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "EQT Corporation",
+        "company": "Energy / Natural Gas E&P",
+        "sector": "$48.37",
+        "price": "+$2.02",
+        "change": "+4.35%",
+        "pct": "Climbed in tandem with natural gas exploration peers amid broader energy sector outperformance.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Gilead Sciences, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$161.53",
+        "price": "+$5.87",
+        "change": "+3.77%",
+        "pct": "Rallied after receiving FDA approval for Zenddmya (anito-cel), a single-infusion CAR T-cell therapy for multiple myeloma.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "GoDaddy Inc.",
+        "company": "Technology / Web Infrastructure",
+        "sector": "$104.93",
+        "price": "+$3.66",
+        "change": "+3.61%",
+        "pct": "Bucked the broader tech downturn as defensive software and web services attracted rotational inflows.",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "Legend Biotech Corporation",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$16.85",
+        "price": "-$2.68",
+        "change": "-13.70%",
+        "pct": "Tumbled after the FDA approved Gilead Sciences' rival multiple myeloma CAR T-cell therapy Zenddmya.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Coherent Corp.",
+        "company": "Technology / Optical Networking",
+        "sector": "$246.25",
+        "price": "-$38.29",
+        "change": "-13.46%",
+        "pct": "Paced S&P 500 decliners as optical transceiver and Nvidia-linked AI hardware suppliers sold off sharply.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Cadence Design Systems, Inc.",
+        "company": "Technology / EDA Software",
+        "sector": "$280.90",
+        "price": "-$41.51",
+        "change": "-12.87%",
+        "pct": "Plunged alongside chip-design software peers after Congress passed tighter export controls targeting Chinese chip development.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "MaxLinear, Inc.",
+        "company": "Technology / Semiconductors",
+        "sector": "$47.29",
+        "price": "-$5.55",
+        "change": "-10.50%",
+        "pct": "Dropped sharply in sympathy with broader analog, optical, and data center connectivity chipmakers.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Synopsys, Inc.",
+        "company": "Technology / EDA Software",
+        "sector": "$425.46",
+        "price": "-$47.12",
+        "change": "-9.97%",
+        "pct": "Sold off heavily in tandem with Cadence Design Systems on heightened U.S. export licensing restrictions.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Lumentum Holdings Inc.",
+        "company": "Technology / Optical Networking",
+        "sector": "$623.52",
+        "price": "-$65.26",
+        "change": "-9.47%",
+        "pct": "Retreated sharply alongside optical component peers and merger partner Marvell Technology.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Marvell Technology, Inc.",
+        "company": "Technology / Semiconductors",
+        "sector": "$158.82",
+        "price": "-$16.08",
+        "change": "-9.19%",
+        "pct": "Slid nearly 9% as custom AI silicon suppliers bore the brunt of new congressional export restrictions.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Monolithic Power Systems, Inc.",
+        "company": "Technology / Power Semiconductors",
+        "sector": "$1,410.88",
+        "price": "-$121.68",
+        "change": "-7.94%",
+        "pct": "Declined sharply as AI server power-management chipmakers pulled back from recent gains.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Teradyne, Inc.",
+        "company": "Technology / Chip Test Equipment",
+        "sector": "$224.18",
+        "price": "-$20.13",
+        "change": "-8.24%",
+        "pct": "Gapped down at the open and fell alongside semiconductor capital equipment suppliers.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Anthropic, PBC",
+        "company": "Technology / Artificial Intelligence",
+        "sector": "$138.10",
+        "price": "-$10.40",
+        "change": "-7.00%",
+        "pct": "Extended its post-Nasdaq-100 inclusion pullback for a second straight day amid broader AI valuation scrutiny.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "Export Controls Modernization Act & Nvidia Downgrade Spark Chip Rout: The iShares Semiconductor ETF (SOXX) tumbled nearly 5% after the U.S. House unanimously passed the Export Controls Modernization Act late Monday (following weekend Senate passage), sending legislation to President Trump that bars advanced AI chip exports to China and tightens licensing for lower-tier hardware. Nvidia (NVDA, -4.60% to $134.93) added to sector pressure after S&P Global Ratings downgraded its credit rating one notch to AA-, citing disclosed internal control weaknesses and ongoing investigations, dragging down peers including AMD (AMD, -5.80% to $475.64), Sandisk (SNDK, -6.00% to $86.34), and CoreWeave (CRWV, -5%). (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887), (https://www.chartmill.com/news/SNDK/Chartmill-60144-Most-Active-SP-500-Stocks-on-December-22-2026).",
+      "Weak Consumer Confidence Contrasts With Broad Sector Rotation: The Conference Board's December Consumer Confidence Index dropped 10.2 points to 92.2—well below the 101.7 consensus—as recent equity volatility and 7% mortgage rate forecasts weighed on household sentiment. Despite the downbeat macro reading and tech selloff, nine of 11 S&P 500 sectors finished higher—led by energy (EXE, EQT, OXY) and healthcare (GILD, HCA)—ahead of Wednesday morning's Personal Consumption Expenditures (PCE) inflation report. (https://www.barrons.com/livecoverage/stock-market-news-today-122226), (https://www.chartmill.com/news/SKYD/Chartmill-60146-SP-500-Top-Movers-for-the-Session-Energy-and-Healthcare-Gainers-Lead-as-Semiconductor-and-Optical-Stocks-Slide), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887).",
+      "Set up an automated task to deliver Wednesday, December 23, 2026's Daily Market Ledger Report right after the U.S. market closes (covering today's PCE inflation report).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, AVGO, CRWV) to every report.",
+      "Include SGT timestamps alongside EST in the report header and log?"
+    ]
+  },
+  {
     "timestamp": "2026-12-21T20:00:00+00:00",
     "header": "Monday, December 21, 2026's Report",
     "headline": "U.S. equities advanced for a fourth consecutive session on Monday to kick off the holiday-shortened week, lifted by mega-cap communication services and nuclear-power partnerships even as semiconductor equipment makers and newly added Nasdaq-100 constituent Anthropic retreated. The benchmark 10-year U.S. Treasury yield climbed 4 basis points to settle at 5.02% as traders priced in an 85% probability of a January Federal Reserve rate hike, while February Brent crude oil futures rose $0.59 (+0.66%) to settle at $90.61 per barrel following weekend tanker attacks off Iraq and Oman. Broad market breadth remained constructive—with 10 of the 11 S&P 500 sectors finishing higher—extending the S&P 500's strongest four-day percentage gain since April 2025. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-21-2026), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue), (https://www.nationthailand.com/business/trading-investment/40074902), (https://ceoeconomy.com/article/nyse-market-close-2026-12-21), (https://globaloilshock.com/en/news/brent-90-61-close-tanker-hit-off-oman-21-december-2026/), (https://kalshi.com/markets/kxbrentthreshold/brent-daily-thresholds/kxbrentthreshold-21dec26).",
