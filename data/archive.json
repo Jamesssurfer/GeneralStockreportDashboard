@@ -1,6 +1,201 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-16T20:00:00+00:00",
+      "header": "Wednesday, December 16, 2026's Report",
+      "headline": "U.S. equities staged a strong tech-led rebound on Wednesday as surging semiconductor, memory, and AI infrastructure stocks lifted the NASDAQ Composite back into positive territory for 2026 and snapped a five-session losing streak for the Dow. The benchmark 10-year U.S. Treasury yield climbed 5 basis points to settle at 4.90% following hawkish inflation remarks from Fed Governor Michelle Bowman, while Brent crude oil futures rose 0.95% to settle at $83.96 per barrel. Market sentiment turned sharply higher across AI hardware and data center plays after reports indicated President Donald Trump told Chinese President Xi Jinping the U.S. is willing to expand chip exports to China, alongside Apple's $8.5 billion domestic memory supply deal with Micron.",
+      "market_direction": "UP",
+      "indexes": [],
+      "gainers": [
+        {
+          "ticker": "ALKS",
+          "company": "Alkermes plc",
+          "sector": "Healthcare / Biotechnology",
+          "price": "$67.92",
+          "change": "+$14.53",
+          "pct": "+27.21%",
+          "catalyst": "Hit a 52-week high after its experimental sleep drug alixorexton met primary and secondary endpoints in a Phase 2 hypersomnia trial."
+        },
+        {
+          "ticker": "XENE",
+          "company": "Xenon Pharmaceuticals Inc.",
+          "sector": "Healthcare / Biotechnology",
+          "price": "$52.16",
+          "change": "+$9.82",
+          "pct": "+23.21%",
+          "catalyst": "Surged after azetukalner met its Phase 3 primary endpoint in major depressive disorder."
+        },
+        {
+          "ticker": "JBL",
+          "company": "Jabil Inc.",
+          "sector": "Technology / AI Electronics Mfg.",
+          "price": "$287.42",
+          "change": "+$49.86",
+          "pct": "+20.99%",
+          "catalyst": "Paced S&P 500 gainers after reporting 51% Q1 revenue growth and raising its FY27 AI revenue forecast to $27.6 billion."
+        },
+        {
+          "ticker": "WOR",
+          "company": "Worthington Enterprises, Inc.",
+          "sector": "Industrials / Building & Consumer",
+          "price": "$63.68",
+          "change": "+$9.46",
+          "pct": "+17.45%",
+          "catalyst": "Rallied after reporting fiscal Q2 net sales of $381.1 million, easily beating Wall Street's $356 million consensus."
+        },
+        {
+          "ticker": "CRWV",
+          "company": "CoreWeave, Inc.",
+          "sector": "Technology / Neocloud AI Infra",
+          "price": "$47.16",
+          "change": "+$5.92",
+          "pct": "+14.35%",
+          "catalyst": "Led NASDAQ-100 advancers on short-covering and improved AI data center financing sentiment following its $4.3 billion loan facility."
+        },
+        {
+          "ticker": "SNDK",
+          "company": "Sandisk Corporation",
+          "sector": "Technology / NAND Flash Memory",
+          "price": "$92.26",
+          "change": "+$10.01",
+          "pct": "+12.17%",
+          "catalyst": "Climbed sharply alongside memory peers after Apple's $8.5 billion domestic supply commitment underscored tight industry capacity."
+        },
+        {
+          "ticker": "STX",
+          "company": "Seagate Technology Holdings",
+          "sector": "Technology / Data Storage",
+          "price": "$568.89",
+          "change": "+$58.20",
+          "pct": "+11.40%",
+          "catalyst": "Advanced in tandem with enterprise data storage rivals amid renewed AI infrastructure demand."
+        },
+        {
+          "ticker": "WDC",
+          "company": "Western Digital Corporation",
+          "sector": "Technology / Data Storage",
+          "price": "$346.95",
+          "change": "+$33.79",
+          "pct": "+10.79%",
+          "catalyst": "Rallied strongly alongside storage and memory peers ahead of Micron's Thursday quarterly earnings release."
+        },
+        {
+          "ticker": "AMD",
+          "company": "Advanced Micro Devices, Inc.",
+          "sector": "Technology / Semiconductors",
+          "price": "$456.46",
+          "change": "+$40.67",
+          "pct": "+9.78%",
+          "catalyst": "Soared on reports that U.S.-China trade talks could open the door to expanded semiconductor exports to China."
+        },
+        {
+          "ticker": "MU",
+          "company": "Micron Technology, Inc.",
+          "sector": "Technology / Memory Semiconductors",
+          "price": "$804.52",
+          "change": "+$61.26",
+          "pct": "+8.24%",
+          "catalyst": "Jumped after signing an $8.5 billion agreement to supply specialized Virginia-made memory chips for Apple's in-house modems."
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "AGXI",
+          "company": "Ace Green Holdings, Inc.",
+          "sector": "Industrials / Battery Recycling",
+          "price": "$8.95",
+          "change": "-$3.19",
+          "pct": "-26.30%",
+          "catalyst": "Extended its steep post-SPAC unwind on heavy speculative selling pressure."
+        },
+        {
+          "ticker": "BYND",
+          "company": "Beyond Meat, Inc.",
+          "sector": "Consumer Staples / Plant-Based Food",
+          "price": "$8.31",
+          "change": "-$2.38",
+          "pct": "-22.30%",
+          "catalyst": "Plunged on elevated volume during regular trading hours amid ongoing consumer staples weakness."
+        },
+        {
+          "ticker": "AG",
+          "company": "First Majestic Silver Corp.",
+          "sector": "Basic Materials / Precious Metals",
+          "price": "$10.15",
+          "change": "-$1.62",
+          "pct": "-13.77%",
+          "catalyst": "Tumbled alongside precious metals miners as gold futures fell 1.67% to $3,673.50 per ounce."
+        },
+        {
+          "ticker": "PRAX",
+          "company": "Praxis Precision Medicines, Inc.",
+          "sector": "Healthcare / Biotechnology",
+          "price": "$337.52",
+          "change": "-$51.13",
+          "pct": "-13.15%",
+          "catalyst": "Dropped after the FDA issued a Complete Response Letter rejecting its epilepsy drug relutrigine over trial design concerns."
+        },
+        {
+          "ticker": "AXSM",
+          "company": "Axsome Therapeutics, Inc.",
+          "sector": "Healthcare / Biotechnology",
+          "price": "$143.13",
+          "change": "-$7.20",
+          "pct": "-4.79%",
+          "catalyst": "Retreated in sympathy with CNS biotech peers following Praxis Precision's regulatory setback."
+        },
+        {
+          "ticker": "RKLB",
+          "company": "Rocket Lab Corporation",
+          "sector": "Industrials / Aerospace & Defense",
+          "price": "$52.64",
+          "change": "-$4.38",
+          "pct": "-7.68%",
+          "catalyst": "Pulled back sharply on profit-taking across high-beta space and defense names."
+        },
+        {
+          "ticker": "HEI",
+          "company": "HEICO Corporation",
+          "sector": "Industrials / Aerospace Parts",
+          "price": "$278.40",
+          "change": "-$16.85",
+          "pct": "-5.71%",
+          "catalyst": "Slid after reporting fiscal Q4 Flight Support Group net sales of $952.8 million, missing the $963.1 million consensus."
+        },
+        {
+          "ticker": "MSTR",
+          "company": "Strategy Inc.",
+          "sector": "Technology / Bitcoin Treasury",
+          "price": "$53.73",
+          "change": "-$3.03",
+          "pct": "-5.34%",
+          "catalyst": "Declined for a third straight session as Bitcoin slid toward $44,100—a one-week low."
+        },
+        {
+          "ticker": "COIN",
+          "company": "Coinbase Global, Inc.",
+          "sector": "Financials / Crypto Exchange",
+          "price": "$86.58",
+          "change": "-$3.72",
+          "pct": "-4.12%",
+          "catalyst": "Paced S&P 500 decliners alongside digital-asset peers as December crypto losses deepened."
+        },
+        {
+          "ticker": "CRM",
+          "company": "Salesforce, Inc.",
+          "sector": "Technology / Enterprise Software",
+          "price": "$228.45",
+          "change": "-$7.48",
+          "pct": "-3.17%",
+          "catalyst": "Led Dow Jones decliners as investors rotated out of application software back into AI chipmakers."
+        }
+      ],
+      "catalysts": [
+        "U.S.–China Chip Hopes & Apple–Micron Deal Spark Semiconductor Surge: The iShares Semiconductor ETF (SOXX) jumped nearly 7% after Chinese state media reported President Donald Trump told President Xi Jinping in Florida that the U.S. is willing to expand chip exports to China. Momentum accelerated after Apple announced an $8.5 billion deal to purchase Virginia-made memory chips from Micron (MU, +8.24%), lifting storage peers (SNDK, STX, WDC) and helping Nvidia (NVDA, +3.40%) rebound from Tuesday's 2026 closing low. (https://www.investopedia.com/stock-market-today-dow-jones-today-s-and-p-500-nasdaq-12162026-12383696), (https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026), (https://247wallst.com/investing/2026/12/16/sandisk-surges-12-alongside-microns-rally-on-an-8-5-billion-apple-memory-deal-even-as-the-stock-sits-17-below-where-it-was-a-month-ago/).",
+        "Hawkish Fed Commentary & Soft Cyclical Data Temper Dow Gains: Federal Reserve Governor Michelle Bowman—the final scheduled Fed speaker of 2026—warned that inflation risks remain tilted to the upside, pushing 10-year Treasury yields up to 4.90% and lifting fed funds futures pricing to 51 basis points of additional tightening by Q1 2027. Meanwhile, flat November retail sales, an unexpected 0.2% drop in manufacturing production, and a 15-year low in homebuilder sentiment kept cyclical stocks and enterprise software (CRM, ADSK, INTU) under pressure. (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stock-market-selloff-chip-stocks), (https://www.nasdaq.com/articles/stock-market-today-dec-16-stocks-rebound-chipmakers-rally-us-china-trade-hopes), (https://ceoeconomy.com/article/markets-wrap-2026-12-16), (https://www.nasdaq.com/articles/stocks-supported-sentiment-ai-trade-improves)."
+      ]
+    },
+    {
       "timestamp": "2026-12-15T20:00:00+00:00",
       "header": "Tuesday, December 15, 2026's Report",
       "headline": "U.S. equities suffered a broad afternoon reversal on Tuesday, wiping out 2026 year-to-date gains for both the Dow Jones Industrial Average and the NASDAQ Composite as sticky core wholesale inflation and fresh Nvidia China export restrictions outweighed a post-earnings surge in Oracle. The benchmark 10-year U.S. Treasury yield dipped 1 basis point to settle at 4.85% as the two-year/10-year yield curve neared inversion, while Brent crude oil futures fell 1.90% to settle at $83.17 per barrel—a four-month low—amid global demand concerns. Although markets opened higher on Oracle's blowout cloud results, broad selling across all 11 S&P 500 sectors and every Dow component dragged indexes down into the close after November core PPI rose 0.4% month-over-month (4.9% year-over-year).",
@@ -782,7 +977,9 @@
         "AI Data Center Financing Jitters vs. Broadcom's Blowout: AI infrastructure stocks tumbled after Nvidia-backed neocloud Nscale paused construction on a major West Virginia data center project for Anthropic due to funding delays, dragging down equipment and neocloud peers including Caterpillar (CAT, -8.02%), Vertiv (VRT, -8.05%), CoreWeave (CRWV, -6%), and Nebius (NBIS, -10.01%). Broadcom (AVGO, +1.99%) stood out as a rare bright spot after posting 245% year-over-year AI chip revenue growth and raising its fiscal 2027 AI revenue target to $125 billion. (https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-10-230238630.html), (https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html), (https://www.barrons.com/articles/stock-movers-61955ff2).",
         "In-Line November CPI Reinforces Hawkish Fed Rate Path: November headline CPI dipped 0.1% month-over-month while holding at 3.7% year-over-year (and core CPI at 2.9% YoY), matching consensus estimates. Coming just one day after the Federal Reserve hiked rates by 25 basis points and projected two more increases in 2027, traders concluded inflation remains too sticky above the Fed's 2% target to prevent further tightening in January. (https://tradingeconomics.com/united-states/government-bond-yield), (https://www.nasdaq.com/articles/stock-market-midday-dec-10-markets-slide-inflation-data-and-caterpillar-falls-6), (https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality)."
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-09T20:00:00+00:00",
       "header": "Wednesday, December 9, 2026's Report",
@@ -977,9 +1174,7 @@
         "FOMC Rate Hike & Hawkish 2027 Dot Plot: The Federal Reserve voted unanimously (12–0) to raise the federal funds target range by 25 basis points to 4.00%–4.25%—its second hike of 2026—while projecting at least two additional quarter-point increases in 2027. Although major indexes initially plunged more than 1% on the dot-plot release, equities recovered into the close after Chair Kevin Warsh acknowledged that tightening financial conditions and a 5% appreciation in the U.S. dollar since September are already helping restrain inflation. (https://www.xtb.com/int/market-analysis/news-and-research/daily-summary-a-rollercoaster-ride-following-the-fed-s-decision-wall-street-back-to-square-one-09-12-2026), (https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html).",
         "Semiconductor & Crypto Rebound vs. Software Rotation: Chipmakers staged a sharp late-session reversal, led by Micron (MU, +11.11%) on its $35.16 billion CHIPS Act buyback unlock, AMD (AMD, +4%+), and Nvidia (NVDA, +2%), which snapped a five-session losing streak ahead of its quarterly SEC filing. Simultaneously, digital-asset equities surged after Google researchers published findings downplaying near-term quantum-computing threats to Bitcoin encryption, while Tuesday's winning enterprise software and cybersecurity cohort (OKTA, ADBE, MSFT, CRWD) faced heavy profit-taking. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855), (https://www.chartmill.com/news/TDG/Chartmill-59702-SP-500-Top-Movers-Synopsys-and-Micron-Lead-Dec-9-Gains-Okta-and-Adobe-Fall), (https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html), (https://www.chartmill.com/news/WDAY/Chartmill-59695-SP-500-Downside-Gap-Stocks-in-Dec-9-Session), (https://www.nasdaq.com/articles/stock-market-today-dec-9-micron-jumps-chips-act-buyback-restriction-expires), (https://finance.yahoo.com/markets/stocks/articles/attention-micron-stock-fans-mark-165739050.html)."
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-08T20:00:00+00:00",
       "header": "Tuesday, December 8, 2026's Report",
@@ -3132,7 +3327,9 @@
         "Run a specialized scan tracking retail and software stocks breaking out to 52-week highs ahead of Black Friday?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-23T20:00:00+00:00",
       "header": "Monday, November 23, 2026's Report",
@@ -3349,9 +3546,7 @@
         "Run a specialized scan on retail and consumer staples breakouts leading into Black Friday?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-20T20:00:00+00:00",
       "header": "Friday, November 20, 2026's Report",
@@ -12158,7 +12353,9 @@
         "The Costco Post-Earnings Surge: The dominant corporate catalyst driving consumer indices centered on Costco Wholesale Corp. ($COST), which rocketed over 4.4% during active trading. Wall Street analysts aggressively raised equity price targets following last night's stellar fiscal Q4 earnings beat, noting that the warehouse giant's robust membership conversion patterns are proving completely impervious to near-term macroeconomic shifts.",
         "The Soft 0.1% Core PCE Print: On the macroeconomic layer, the macro tape turned decisively risk-on following the cooling Commerce Department PCE report. Fixed-income desks highlighted that the steady deceleration in core consumption price metrics effectively reduces the near-term necessity for any subsequent emergency rate hikes by the Federal Reserve, stabilizing the 10-year Treasury yield below 4.88% and unblocking high-volume equity accumulation."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-24T20:00:00+00:00",
       "header": "Thursday, September 24, 2026's Report",
@@ -12372,9 +12569,7 @@
         "Costco’s Post-Market Earnings Victory: In a massive corporate milestone right after the closing bell, Costco Wholesale Corp. ($COST) officially delivered stellar fiscal fourth-quarter earnings metrics. The wholesale retail giant generated total revenue of $79.80 billion, soundly beating consensus Wall Street marks, backed by an impressive 6.4% leap in global comparable-store sales. Furthermore, Costco's net income expanded to $2.41 billion, completely erasing luxury spending slowdown worries and reinforcing powerful post-market institutional bids.",
         "The Jobless Claims Rate Reliever: On the macroeconomic layer, the macro tape turned decisively positive following the 221,000 weekly jobless claims print. Fixed-income managers noted that this soft, incremental expansion in labor slack significantly lowers the near-term risk of structural wage inflation, effectively stabilizing the 10-year Treasury yield at 4.92% and giving software equities a clean runaway window."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-23T20:00:00+00:00",
       "header": "Wednesday, September 23, 2026's Report",
