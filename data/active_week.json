@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-23T20:00:00+00:00",
+    "header": "Wednesday, December 23, 2026's Report",
+    "headline": "U.S. equities rebounded on Wednesday in the final full session before Christmas, pushing the Dow Jones Industrial Average back above 50,000 as a six-month U.S.–China trade truce extension and easing crude oil prices outweighed warmer-than-expected November PCE inflation data. The benchmark 10-year U.S. Treasury yield held steady at 5.02% as core PCE climbed to a three-year high of 3.4% year-over-year, while Brent crude oil futures tumbled 3.46% to settle at $90.65 per barrel after President Donald Trump downplayed immediate U.S. strikes against Iran. All 11 S&P 500 sectors finished in positive territory as buyers stepped back into AI semiconductors, Anthropic, rare-earth miners, and commercial airlines. (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927), (https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran), (https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-213131036.html), (https://www.nasdaq.com/articles/stock-market-today-dec-23-dow-tops-50000-nasdaq-surges-falling-oil-prices-fuel-holiday), (https://www.nationthailand.com/news/world/40075000), (https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/), (https://www.moomoo.com/etfs/USGG-US?chain_id=Name1K9-3FXPhg.1lim3o0&global_content=%7B%22promote_id%22%3A%2213764%22%2C%22sub_promote_id%22%3A%2280%22%2C%22f%22%3A%22www.moomoo.com%2Fmy%2Fhans%2Flearn%2Fdetail-what-is-technical-analysis-of-stock-market-116853-230994085%22%7D), (https://www.chartmill.com/news/FMC/Chartmill-60148-chip-stocks-sink-china-export-bill-nvidia-downgrade), (https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-23-12-2026), (https://x.com/jaymesrosenthal/status/2135878602638123247).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "Leverage Shares 2X Long USAR Daily ETF",
+        "company": "Financials / Leveraged Metals ETF",
+        "sector": "$11.65",
+        "price": "+$2.72",
+        "change": "+30.46%",
+        "pct": "Surged as rare-earth miners rallied ahead of an upcoming Pentagon ban on Chinese-sourced magnets.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Tradr 2X Long USAR Daily ETF",
+        "company": "Financials / Leveraged Metals ETF",
+        "sector": "$15.65",
+        "price": "+$3.63",
+        "change": "+30.22%",
+        "pct": "Climbed sharply alongside USA Rare Earth (USAR, +4.30%) and MP Materials on heavy critical-mineral volume.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Intercont (Cayman) Limited",
+        "company": "Industrials / Marine Shipping",
+        "sector": "$8.85",
+        "price": "+$1.72",
+        "change": "+24.12%",
+        "pct": "Rallied on elevated regular-session volume amid thin-float momentum across marine shipping names.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Anthropic, PBC",
+        "company": "Technology / Artificial Intelligence",
+        "sector": "$152.91",
+        "price": "+$15.03",
+        "change": "+10.90%",
+        "pct": "Rebounded strongly on 138.2 million shares to snap a two-day post-Nasdaq-100 inclusion pullback.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Super Micro Computer, Inc.",
+        "company": "Technology / AI Servers",
+        "sector": "$27.18",
+        "price": "+$1.41",
+        "change": "+5.47%",
+        "pct": "Paced S&P 500 gainers as AI server and data center hardware stocks recovered from Tuesday's selloff.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Coherent Corp.",
+        "company": "Technology / Optical Networking",
+        "sector": "$261.73",
+        "price": "+$13.10",
+        "change": "+5.27%",
+        "pct": "Rebounded sharply from Tuesday's 13% drop as President Trump pushed back against strict chip export bans.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Bloom Energy Corporation",
+        "company": "Industrials / Fuel Cells & Power",
+        "sector": "$215.06",
+        "price": "+$10.37",
+        "change": "+5.07%",
+        "pct": "Climbed alongside AI data center power infrastructure peers during Wednesday's broad tech recovery.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Nvidia Corporation",
+        "company": "Technology / AI Semiconductors",
+        "sector": "$140.81",
+        "price": "+$5.88",
+        "change": "+4.36%",
+        "pct": "Led S&P 500 trading volume (196M shares) after Trump warned the House China chip bill could spark a trade war.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Lululemon Athletica Inc.",
+        "company": "Consumer Discretionary / Apparel",
+        "sector": "$95.48",
+        "price": "+$3.77",
+        "change": "+4.11%",
+        "pct": "Advanced on holiday consumer discretionary rotation after hitting multi-year lows late last week.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Southwest Airlines Co.",
+        "company": "Industrials / Airlines",
+        "sector": "$43.01",
+        "price": "+$1.56",
+        "change": "+3.76%",
+        "pct": "Led commercial airline gainers as WTI and Brent crude futures tumbled more than 3%.",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "eBay Inc.",
+        "company": "Consumer Discretionary / E-Commerce",
+        "sector": "$98.30",
+        "price": "-$2.83",
+        "change": "-2.80%",
+        "pct": "Paced S&P 500 decliners after Erste Group downgraded the stock from Buy to Hold on slower Q4 revenue growth expectations.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "The Trade Desk, Inc.",
+        "company": "Communication Services / AdTech",
+        "sector": "$15.02",
+        "price": "-$0.41",
+        "change": "-2.66%",
+        "pct": "Slipped alongside digital advertising and internet software peers during Wednesday's sector rotation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Expedia Group, Inc.",
+        "company": "Consumer Discretionary / Online Travel",
+        "sector": "$233.08",
+        "price": "-$6.09",
+        "change": "-2.55%",
+        "pct": "Retreated in tandem with online travel peers even as lower fuel prices lifted commercial airlines.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "CoStar Group, Inc.",
+        "company": "Real Estate / Commercial Data",
+        "sector": "$31.36",
+        "price": "-$0.79",
+        "change": "-2.46%",
+        "pct": "Pulled back on profit-taking following Monday's 7% rally as 10-year Treasury yields held above 5%.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Rocket Companies, Inc.",
+        "company": "Financials / Mortgage Origination",
+        "sector": "$15.36",
+        "price": "-$0.32",
+        "change": "-2.04%",
+        "pct": "Declined as sticky core PCE inflation kept 10-year yields at 5.02% and reinforced January Fed rate-hike odds.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "GoDaddy Inc.",
+        "company": "Technology / Web Infrastructure",
+        "sector": "$102.85",
+        "price": "-$2.08",
+        "change": "-2.01%",
+        "pct": "Gave back part of Tuesday's defensive gains as investors rotated back into AI semiconductor hardware.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Autodesk, Inc.",
+        "company": "Technology / Design Software",
+        "sector": "$215.80",
+        "price": "-$4.32",
+        "change": "-1.96%",
+        "pct": "Edged lower alongside enterprise application software peers during Wednesday's hardware-led rebound.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Axon Enterprise, Inc.",
+        "company": "Industrials / Defense & Public Safety",
+        "sector": "$423.93",
+        "price": "-$8.06",
+        "change": "-1.87%",
+        "pct": "Slipped on light pre-holiday volume without a company-specific catalyst.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Skydance Corporation",
+        "company": "Communication Services / Media",
+        "sector": "$8.48",
+        "price": "-$0.16",
+        "change": "-1.85%",
+        "pct": "Traded lower alongside select media peers despite broader market strength.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Workday, Inc.",
+        "company": "Technology / Enterprise Software",
+        "sector": "$162.77",
+        "price": "-$2.53",
+        "change": "-1.53%",
+        "pct": "Pulled back modestly as institutional flows favored chipmakers and AI infrastructure over enterprise SaaS.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "U.S.–China Trade Truce Extension & Trump Chip-Bill Pushback Lift Tech: Washington and Beijing agreed to extend their bilateral trade truce by six months through July 10, 2027, while President Donald Trump pushed back against the congressional Export Controls Modernization Act—warning it could spark a trade war. The remarks triggered an immediate rebound across beaten-down AI hardware and frontier labs, led by Anthropic (ANT, +10.90% to $152.91), Super Micro Computer (SMCI, +5.47%), Coherent (COHR, +5.27%), and Nvidia (NVDA, +4.36% to $140.81). (https://sg.finance.yahoo.com/quote/NVDA/history/), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927), (https://www.chartmill.com/news/FMC/Chartmill-60148-chip-stocks-sink-china-export-bill-nvidia-downgrade), (https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-23-12-2026), (https://x.com/jaymesrosenthal/status/2135878602638123247).",
+      "Warm November PCE Inflation & Oil Plunge Shape Holiday Positioning: November headline PCE rose 0.1% month-over-month and 3.8% year-over-year (above the 3.7% consensus), while core PCE climbed 0.2% MoM to 3.4% YoY—a three-year high—keeping 10-year Treasury yields anchored at 5.02% and reinforcing market expectations for a January Fed rate hike. However, Brent crude's 3.46% drop to $90.65 per barrel—sparked by President Trump stating the U.S. has no immediate plans to strike Iran alongside a surprise 828,000-barrel U.S. crude inventory build—eased stagflation concerns and lifted airlines (LUV, AAL, DAL). (https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran), (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927), (https://www.nasdaq.com/articles/stock-market-today-dec-23-dow-tops-50000-nasdaq-surges-falling-oil-prices-fuel-holiday), (https://www.nationthailand.com/news/world/40075000), (https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-23-12-2026), (https://www.thetrading.tools/stock-map), (https://x.com/jaymesrosenthal/status/2135878602638123247).",
+      "Set up an automated task to deliver Thursday, December 24, 2026's shortened Christmas Eve Daily Market Ledger Report right after the 1:00 PM EST early close (2:00 AM SGT Friday).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, AVGO, CRWV) to every report.",
+      "Include SGT timestamps alongside EST in the report header and log? (https://www.investors.com/news/stock-market-holidays-christmas-2026-new-years-2027-trading-hours/), (https://x.com/jaymesrosenthal/status/2135878602638123247)."
+    ]
+  },
+  {
     "timestamp": "2026-12-22T20:00:00+00:00",
     "header": "Tuesday, December 22, 2026's Report",
     "headline": "U.S. equities slipped on Tuesday to snap a four-day winning streak as a steep selloff in semiconductor and AI infrastructure stocks—triggered by congressional passage of tighter chip-export curbs and an S&P credit downgrade for Nvidia—weighed on the NASDAQ Composite and S&P 500 despite broad gains across nine of 11 sectors. The benchmark 10-year U.S. Treasury yield held steady at 5.02% ahead of Wednesday's Personal Consumption Expenditures (PCE) inflation release, while Brent crude oil futures climbed 0.92% to settle at $91.44 per barrel amid ongoing Middle East shipping tensions. Underlying market breadth remained constructive, with more than 300 S&P 500 constituents advancing, even as sharp declines in mega-cap chipmakers and Anthropic pulled the tech-heavy benchmarks lower. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026), (https://ceoeconomy.com/article/markets-wrap-2026-12-22), (https://www.canadianminingreport.com/blog/overnight-markets-december-22-2026-gold-slides-near-3-600-as-us-10-year-yield-retakes-5-percent-copper-holds-above-12-000-and-oil-steadies-near-91).",
