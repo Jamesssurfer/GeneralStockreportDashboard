@@ -1,6 +1,201 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-18T20:00:00+00:00",
+      "header": "Friday, December 18, 2026's Report",
+      "headline": "U.S. equities rallied for a third straight session on Friday, propelling the S&P 500 back above 7,300 and lifting the NASDAQ Composite out of correction territory as triple-witching derivatives expirations amplified broad gains across AI software, cybersecurity, and cruise operators. The benchmark 10-year U.S. Treasury yield edged down 1 basis point to settle at 4.98% following hawkish rate remarks from New York Fed President John Williams, while Brent crude oil futures settled lower at $88.23 per barrel (-1.59%) after two sessions of sharp Middle East tension gains. Sentiment was buoyed by easing consumer inflation expectations, Anthropic's surge past a $2 trillion market valuation ahead of Monday's Nasdaq-100 inclusion, and positive momentum from U.S.–China trade discussions.",
+      "market_direction": "UP",
+      "indexes": [],
+      "gainers": [
+        {
+          "ticker": "Lis Technologies Inc.",
+          "company": "Industrials / Laser Enrichment",
+          "sector": "$13.98",
+          "price": "+$4.95",
+          "change": "+54.80%",
+          "pct": "Surged on heavy speculative volume during Friday's regular trading session.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Gesher Acquisition Corp. II",
+          "company": "Financials / SPAC",
+          "sector": "$15.00",
+          "price": "+$4.33",
+          "change": "+40.58%",
+          "pct": "Rallied sharply during regular hours on heightened SPAC trading volume ahead of year-end.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Anthropic, PBC",
+          "company": "Technology / Artificial Intelligence",
+          "sector": "$155.07",
+          "price": "+$17.57",
+          "change": "+12.78%",
+          "pct": "Hit a record high and crossed a $2 trillion valuation ahead of Monday's Nasdaq-100 index inclusion.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "AppLovin Corporation",
+          "company": "Technology / AdTech Software",
+          "sector": "$468.90",
+          "price": "+$38.72",
+          "change": "+9.00%",
+          "pct": "Paced S&P 500 gainers as institutional buyers rotated into high-margin AI advertising software.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "BlackBerry Limited",
+          "company": "Technology / Automotive & Security",
+          "sector": "$12.72",
+          "price": "+$1.01",
+          "change": "+8.63%",
+          "pct": "Climbed after reporting record QNX automotive software sales and receiving an Amerx price target hike to $16.50.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "CoreWeave, Inc.",
+          "company": "Technology / Neocloud AI Infra",
+          "sector": "$50.92",
+          "price": "+$3.76",
+          "change": "+7.97%",
+          "pct": "Extended its weekly recovery on improved AI cloud financing sentiment and short-covering.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Carnival Corporation",
+          "company": "Consumer Discretionary / Cruises",
+          "sector": "$31.46",
+          "price": "+$2.12",
+          "change": "+7.24%",
+          "pct": "Jumped on heavy volume after delivering stronger-than-expected quarterly earnings and booking demand.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Norwegian Cruise Line Holdings",
+          "company": "Consumer Discretionary / Cruises",
+          "sector": "$28.14",
+          "price": "+$1.83",
+          "change": "+6.96%",
+          "pct": "Surged in sympathy with Carnival's upbeat quarterly report and strong 2027 cruise booking commentary.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Royal Caribbean Cruises Ltd.",
+          "company": "Consumer Discretionary / Cruises",
+          "sector": "$328.18",
+          "price": "+$21.10",
+          "change": "+6.87%",
+          "pct": "Advanced alongside cruise industry peers as consumer travel demand remained resilient.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "CrowdStrike Holdings, Inc.",
+          "company": "Technology / Cybersecurity",
+          "sector": "$256.28",
+          "price": "+$15.19",
+          "change": "+6.30%",
+          "pct": "Led large-cap cybersecurity higher alongside Fortinet and Palo Alto Networks amid rising enterprise AI security demand.",
+          "catalyst": ""
+        }
+      ],
+      "losers": [
+        {
+          "ticker": "Sandisk Corporation",
+          "company": "Technology / NAND Flash Memory",
+          "sector": "$89.72",
+          "price": "-$6.83",
+          "change": "-7.07%",
+          "pct": "Tumbled after Micron warned of downward pressure on NAND memory demand due to export licensing and consumer weakness.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Micron Technology, Inc.",
+          "company": "Technology / Memory Semiconductors",
+          "sector": "$806.37",
+          "price": "-$53.44",
+          "change": "-6.22%",
+          "pct": "Fell despite beating quarterly estimates after issuing cautious near-term revenue guidance and flagging NAND headwinds.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Arcus Biosciences, Inc.",
+          "company": "Healthcare / Biotechnology",
+          "sector": "$14.12",
+          "price": "-$0.94",
+          "change": "-6.23%",
+          "pct": "Declined sharply during regular trading hours amid selective profit-taking across clinical-stage biotech names.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Xenon Pharmaceuticals Inc.",
+          "company": "Healthcare / Biotechnology",
+          "sector": "$49.85",
+          "price": "-$3.23",
+          "change": "-6.09%",
+          "pct": "Pulled back on profit-taking following Wednesday's Phase 3 clinical trial rally.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "NIKE, Inc.",
+          "company": "Consumer Discretionary / Apparel",
+          "sector": "$32.27",
+          "price": "-$1.73",
+          "change": "-5.10%",
+          "pct": "Slid to its lowest level since 2013 after reporting an 11% drop in fiscal Q2 revenue and persistent weakness in China.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Western Digital Corporation",
+          "company": "Technology / Data Storage",
+          "sector": "$361.88",
+          "price": "-$18.15",
+          "change": "-4.78%",
+          "pct": "Dropped in sympathy with Micron and Sandisk as storage hardware makers digested softer NAND demand commentary.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Twilio Inc.",
+          "company": "Technology / Cloud Communications",
+          "sector": "$170.28",
+          "price": "-$6.89",
+          "change": "-3.89%",
+          "pct": "Retreated on profit-taking following strong gains earlier in the week across enterprise cloud software.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Seagate Technology Holdings",
+          "company": "Technology / Data Storage",
+          "sector": "$606.85",
+          "price": "-$23.93",
+          "change": "-3.79%",
+          "pct": "Slipped alongside storage peers as memory and drive stocks cooled from Thursday's rally.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Insulet Corporation",
+          "company": "Healthcare / Medical Devices",
+          "sector": "$138.56",
+          "price": "-$4.70",
+          "change": "-3.28%",
+          "pct": "Declined amid broader medical device rotation during Friday's triple-witching session.",
+          "catalyst": ""
+        },
+        {
+          "ticker": "Lennar Corporation",
+          "company": "Consumer Discretionary / Homebuilding",
+          "sector": "$64.16",
+          "price": "-$1.93",
+          "change": "-2.92%",
+          "pct": "Extended Thursday's post-earnings slide as 10-year Treasury yields remained elevated near 4.98%.",
+          "catalyst": ""
+        }
+      ],
+      "catalysts": [
+        "Triple-Witching & Anthropic's $2 Trillion Milestone Fuel Three-Day Surge: Simultaneous expirations of stock options, index options, and futures amplified upward momentum on Friday, sealing the S&P 500 (+3.3% weekly) and NASDAQ's (+5.5% weekly) strongest three-day advance since April 2025. Anthropic (ANT, +12.78% to $155.07) led mega-cap tech headlines by crossing a $2.07 trillion valuation on record post-IPO volume ahead of its official addition to the Nasdaq-100 before Monday's open, while cybersecurity leaders (CRWD, FTNT, PANW, CSCO) jumped 4.6%–6.3%. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12182026-12392245), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026), (https://x.com/marketsday/status/2134126425636806813), (https://www.wptf.com/2026/12/18/20112/), (https://www.chartmill.com/news/PODD/Chartmill-60043-SP-500-Top-Movers-in-Todays-US-Session-Gainers-and-Losers).",
+        "Memory Chip Divergence vs. Consumer Earnings Split: Despite beating quarterly profit and revenue estimates, Micron (MU, -6.22%) weighed on memory and storage peers (SNDK, WDC, STX) after flagging slower NAND demand tied to export licensing and data center financing, though Nvidia (NVDA, +1.26%–2.5%) and Broadcom (AVGO, +0.51%) finished in positive territory. In consumer discretionary, Carnival (CCL, +7.24%) sparked a sector-wide cruise rally (NCLH, RCL) on upbeat bookings, contrasting sharply with Nike (NKE, -5.10% to -6.65%), which sank to a 13-year low after reporting an 11% fiscal Q2 revenue decline. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026), (https://www.chartmill.com/news/PODD/Chartmill-60043-SP-500-Top-Movers-in-Todays-US-Session-Gainers-and-Losers), (https://www.nasdaq.com/articles/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14), (https://www.wptf.com/2026/12/18/20112/), (https://www.chartmill.com/news/TSLA/Chartmill-60041-Most-Active-SP-500-Stocks-on-December-18-Semiconductor-and-Consumer-Names-Lead-Trading)."
+      ]
+    },
+    {
       "timestamp": "2026-12-17T20:00:00+00:00",
       "header": "Thursday, December 17, 2026's Report",
       "headline": "U.S. equities surged for a second consecutive session on Thursday, propelled by a massive rally in semiconductor and AI infrastructure stocks that propelled the Dow Jones Industrial Average up over 1,057 points and pushed all three major indexes back into positive territory for 2026. The benchmark 10-year U.S. Treasury yield climbed to settle at 4.972% as surging risk appetite eased fears of a sharp economic slowdown, while Brent crude oil futures jumped 4.04% to settle at $89.05 per barrel amid renewed shipping attacks near the Strait of Hormuz. Investor optimism accelerated following reports of a potential $17 billion Nvidia chip purchase by Anthropic, Micron's $25 billion U.S. packaging expansion, and Senate testimony from Commerce Secretary Howard Lutnick that yielded no immediate new export crackdowns. (https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-17-2026), (https://www.wsj.com/business/earnings/micron-revenue-growth-soars-buyback-authorization-boosted-by-36-bill-a03d785e), (https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates), (https://tradingeconomics.com/commodity/brent-crude-oil).",
@@ -782,7 +977,9 @@
         "AI Hardware Pressure vs. Oracle's Post-Bell Surge: Chipmakers fell 3.1% as a group, led lower by Nvidia (NVDA, -3.1%) amid bipartisan Senate demands to revoke its Asian export licenses and scrutiny surrounding CEO Jensen Huang. After the closing bell, however, Oracle (ORCL) jumped ~3% in extended trading after posting 38% revenue growth and a 146% surge in cloud infrastructure sales, while Anthropic (ANT, +1.3%) edged higher ahead of Tuesday's 303-million-share post-IPO lock-up expiration.",
         "Historic Bank Stock Slump & Hawkish Rate Backdrop: Financial stocks dragged down the Dow as major bank ETFs logged an 11th straight daily decline—the longest losing streak since at least 2006—pushing the KBW Bank Index deeper into bear-market territory. Investors rotated into defensive utilities (CEG, PCG, NRG, EIX) and Treasuries (10-year yield down to 4.86%) ahead of Tuesday's November PPI wholesale inflation report and Thursday's Senate testimony by Commerce Secretary Howard Lutnick."
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-11T20:00:00+00:00",
       "header": "Friday, December 11, 2026's Report",
@@ -977,9 +1174,7 @@
         "AI Infrastructure Bifurcation (Chipmakers vs. Neoclouds): Semiconductor leaders staged a strong recovery led by Broadcom (AVGO, +8.72%), Micron (MU, +6.62%), and Nvidia (NVDA, +1.56% to $127.53 after hitting a 52-week intraday low of $123.88 following CEO Jensen Huang's closed-door House Intelligence Committee testimony). However, investors drew a sharp line between profitable chip suppliers and debt-reliant AI data center builders, dumping CoreWeave (CRWV, -7.24%) and server supplier Dell (DELL, -9.10%) after Nvidia-backed Nscale paused construction on its West Virginia Monarch Compute Campus due to financing delays. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026), (https://www.nasdaq.com/articles/stock-market-today-dec-11-broadcom-jumps-nearly-9-nasdaq-bounces-dow-slips), (https://rockandturner.substack.com/p/fri-dec-11-2026-the-market-today), (https://www.investing.com/equities/coreweave-historical-data).",
         "Oil Plunge Sparked by Middle East Political Shifts: Brent crude sank 6.00% to $84.77 per barrel and WTI dropped 5.75% to $77.20 per barrel—their lowest settlements since August—after the U.S. House of Representatives passed a resolution (213–208) to curb unauthorized U.S. military involvement in the Iran war alongside the ouster of Israeli Prime Minister Benjamin Netanyahu. The sharp drop in energy costs triggered an immediate sector rotation, propelling airlines (UAL, LUV, DAL) up 6%–11% while pressuring integrated oil and exploration stocks (CVX, APA, HAL). (https://www.nationthailand.com/news/world/40074539), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12112026-12366899), (https://rockandturner.substack.com/p/fri-dec-11-2026-the-market-today)."
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-10T20:00:00+00:00",
       "header": "Thursday, December 10, 2026's Report",
@@ -3091,7 +3286,9 @@
         "Review overnight Asian and European market performance while Wall Street was closed for Thanksgiving?",
         "Adjust the active $7.00 programmatic filter parameters before today's abbreviated session close?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-25T20:00:00+00:00",
       "header": "Wednesday, November 25, 2026's Report",
@@ -3305,9 +3502,7 @@
         "Sticky October Core PCE & FOMC Minutes Lift Yields: Pre-holiday macro data showed October core Personal Consumption Expenditures (PCE) inflation rising slightly above consensus forecasts, while FOMC minutes underscored policymakers' reluctance to rush additional rate cuts amid resilient consumer spending. The releases pushed the 10-year Treasury yield up to 4.95% and prompted light profit-taking across rate-sensitive semiconductors ($AMD -2.34%, $NVDA -1.55%).",
         "Enterprise PC Hardware Weakness Contrasts With Industrial & Software Beats: Corporate earnings produced sharp sector divergence heading into Thanksgiving. Dell Technologies ($DELL -8.99%) and HP Inc. ($HPQ -7.45%) tumbled on sluggish commercial PC refresh cycles, whereas Deere & Company ($DE +5.77%) and Autodesk ($ADSK +4.26%) rallied strongly on upbeat margin and subscription guidance."
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-24T20:00:00+00:00",
       "header": "Tuesday, November 24, 2026's Report",
