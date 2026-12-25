@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-24T20:00:00+00:00",
+    "header": "Thursday, December 24, 2026's Report",
+    "headline": "U.S. equities advanced in a shortened Christmas Eve session on Thursday to kick off the seasonal Santa Claus rally window, lifting all three major indexes for the week as the U.S.–China trade truce extension buoyed broad sentiment despite chip stocks paring gains. The benchmark 10-year U.S. Treasury yield edged up 1 basis point to settle at 5.03%, while Brent crude oil futures settled lower at $88.11 per barrel (-2.80%) amid holiday-thinned trading volume and rising U.S. crude inventories. All 11 S&P 500 sectors closed in positive territory—led by real estate, communication services, and financials—even after President Donald Trump indicated he intends to sign the congressional Export Controls Modernization Act. (https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/), (https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends), (https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "XPLR Infrastructure, LP",
+        "company": "Utilities / Renewable Infrastructure",
+        "sector": "$10.89",
+        "price": "+$5.33",
+        "change": "+95.86%",
+        "pct": "Soared after affiliates of an Ares Infrastructure Equity fund agreed to acquire the partnership for $11.00 per unit in cash.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Resources Connection, Inc.",
+        "company": "Industrials / Consulting Services",
+        "sector": "$7.36",
+        "price": "+$2.18",
+        "change": "+42.08%",
+        "pct": "Jumped on heavy volume following the announcement of a $74 million strategic asset sale.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Generac Holdings Inc.",
+        "company": "Industrials / Power Generation",
+        "sector": "$239.55",
+        "price": "+$14.43",
+        "change": "+6.41%",
+        "pct": "Paced S&P 500 gainers after Piper Sandler noted a proposed Department of Energy rule eases a key regulatory overhang.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Tapestry, Inc.",
+        "company": "Consumer Discretionary / Luxury Apparel",
+        "sector": "$129.87",
+        "price": "+$7.11",
+        "change": "+5.79%",
+        "pct": "Climbed strongly during the shortened session on holiday retail momentum across accessible luxury brands.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Las Vegas Sands Corp.",
+        "company": "Consumer Discretionary / Resorts & Gaming",
+        "sector": "$36.61",
+        "price": "+$1.40",
+        "change": "+3.98%",
+        "pct": "Advanced alongside hospitality and gaming peers as U.S.–China trade truce optimism lifted Macao sentiment.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Axon Enterprise, Inc.",
+        "company": "Industrials / Defense & Public Safety",
+        "sector": "$440.53",
+        "price": "+$16.60",
+        "change": "+3.92%",
+        "pct": "Rebounded sharply on light pre-holiday trading volume following Wednesday's modest pullback.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "MP Materials Corp.",
+        "company": "Basic Materials / Rare Earths",
+        "sector": "$41.56",
+        "price": "+$1.48",
+        "change": "+3.69%",
+        "pct": "Extended weekly gains alongside domestic rare-earth peers as U.S.–China export controls remained in focus.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Coinbase Global, Inc.",
+        "company": "Financials / Crypto Exchange",
+        "sector": "$101.72",
+        "price": "+$3.49",
+        "change": "+3.55%",
+        "pct": "Rallied as Bitcoin climbed toward $50,000 amid broader risk-on positioning.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Skydance Corporation",
+        "company": "Communication Services / Media",
+        "sector": "$8.77",
+        "price": "+$0.29",
+        "change": "+3.42%",
+        "pct": "Rebounded from Wednesday's dip to lead communication services gainers ahead of the Christmas holiday.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Anthropic, PBC",
+        "company": "Technology / Artificial Intelligence",
+        "sector": "$157.08",
+        "price": "+$4.17",
+        "change": "+2.73%",
+        "pct": "Closed at an all-time record high as shares fully recovered from early-week Nasdaq-100 inclusion volatility.",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "WhiteFiber, Inc.",
+        "company": "Technology / AI Data Centers",
+        "sector": "$14.22",
+        "price": "-$1.80",
+        "change": "-11.23%",
+        "pct": "Plunged after issuing a quarterly revenue warning and filing a $500 million mixed-securities shelf registration.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Goosehead Insurance, Inc.",
+        "company": "Financials / Insurance Agency",
+        "sector": "$68.40",
+        "price": "-$4.83",
+        "change": "-6.59%",
+        "pct": "Tumbled after disclosing accounting errors, issuing financial restatements, and citing material internal control weaknesses.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Teradyne, Inc.",
+        "company": "Technology / Chip Test Equipment",
+        "sector": "$220.35",
+        "price": "-$6.04",
+        "change": "-2.67%",
+        "pct": "Paced S&P 500 decliners as chip-equipment stocks gave back morning gains on export-bill signing news.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Ciena Corporation",
+        "company": "Technology / Optical Networking",
+        "sector": "$267.35",
+        "price": "-$7.02",
+        "change": "-2.56%",
+        "pct": "Retreated after gapping lower at the open alongside optical and networking hardware peers.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Marvell Technology, Inc.",
+        "company": "Technology / Semiconductors",
+        "sector": "$160.61",
+        "price": "-$3.97",
+        "change": "-2.41%",
+        "pct": "Slipped as custom AI chipmakers pulled back following Trump's remarks that he will sign the China chip export bill.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Bloom Energy Corporation",
+        "company": "Industrials / Fuel Cells & Power",
+        "sector": "$212.42",
+        "price": "-$5.09",
+        "change": "-2.34%",
+        "pct": "Pulled back on light pre-holiday profit-taking following Wednesday's 5% data-center power rally.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Intel Corporation",
+        "company": "Technology / Semiconductors",
+        "sector": "$57.07",
+        "price": "-$0.93",
+        "change": "-1.60%",
+        "pct": "Declined after gapping lower at the open amid ongoing semiconductor sector rotation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Moderna, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$248.51",
+        "price": "-$3.61",
+        "change": "-1.43%",
+        "pct": "Slipped modestly on light holiday volume after gapping down at the opening bell.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Micron Technology, Inc.",
+        "company": "Technology / Memory Semiconductors",
+        "sector": "$760.19",
+        "price": "-$10.88",
+        "change": "-1.41%",
+        "pct": "Cooled during the shortened session as memory chipmakers consolidated recent gains.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Lumentum Holdings Inc.",
+        "company": "Technology / Optical Networking",
+        "sector": "$638.46",
+        "price": "-$5.54",
+        "change": "-0.86%",
+        "pct": "Edged lower alongside optical transceiver peers in muted pre-Christmas trading.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "Santa Claus Rally Kickoff & Record Close for Anthropic: Trading in a shortened 1:00 PM EST session with volume roughly 40% below the 30-day average, all three major indexes secured back-to-back weekly gains—the S&P 500 rose 1.8%, the Dow added 1.8%, and the NASDAQ climbed 1.2%—marking the official start of the seasonal Santa Claus rally window (Dec. 24 through Jan. 5). Anthropic (ANT, +2.73% to $157.08) hit a fresh all-time closing high, while mega-cap peers Alphabet, Apple, Meta, and Microsoft also advanced. (https://finance.yahoo.com/economy/policy/articles/weekly-bond-spread-sticky-inflation-002228363.html), (https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally), (https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends).",
+      "Trump Signals Support for Chip-Export Bill Amid Trade Truce: Although Wednesday's six-month U.S.–China trade truce extension buoyed broader equities, semiconductor hardware pared intraday gains after President Donald Trump told NBC News he intends to sign the congressional Export Controls Modernization Act rather than veto it. While Nvidia (NVDA, +0.72% to $141.83) held onto modest gains, chip-equipment and custom silicon names (TER, MRVL, INTC, MU) finished lower ahead of Friday's Christmas Day market closure. (https://www.chartmill.com/news/HOOD/Chartmill-60218-Most-Active-SP-500-Stocks-on-December-24), (https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html), (https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends), (https://www.chartmill.com/news/SKYD/Chartmill-60220-SP-500-Top-Gainers-and-Losers-in-Todays-US-Session).",
+      "Set up an automated task to deliver Monday, December 28, 2026's Daily Market Ledger Report right after the U.S. market reopens and closes next week (5:00 PM EST / 6:00 AM SGT Tuesday).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, AVGO, CRWV) to every report.",
+      "Include SGT timestamps alongside EST in the report header and log?"
+    ]
+  },
+  {
     "timestamp": "2026-12-23T20:00:00+00:00",
     "header": "Wednesday, December 23, 2026's Report",
     "headline": "U.S. equities rebounded on Wednesday in the final full session before Christmas, pushing the Dow Jones Industrial Average back above 50,000 as a six-month U.S.–China trade truce extension and easing crude oil prices outweighed warmer-than-expected November PCE inflation data. The benchmark 10-year U.S. Treasury yield held steady at 5.02% as core PCE climbed to a three-year high of 3.4% year-over-year, while Brent crude oil futures tumbled 3.46% to settle at $90.65 per barrel after President Donald Trump downplayed immediate U.S. strikes against Iran. All 11 S&P 500 sectors finished in positive territory as buyers stepped back into AI semiconductors, Anthropic, rare-earth miners, and commercial airlines. (https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927), (https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran), (https://sg.finance.yahoo.com/news/major-us-stock-indexes-fared-213131036.html), (https://www.nasdaq.com/articles/stock-market-today-dec-23-dow-tops-50000-nasdaq-surges-falling-oil-prices-fuel-holiday), (https://www.nationthailand.com/news/world/40075000), (https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/), (https://www.moomoo.com/etfs/USGG-US?chain_id=Name1K9-3FXPhg.1lim3o0&global_content=%7B%22promote_id%22%3A%2213764%22%2C%22sub_promote_id%22%3A%2280%22%2C%22f%22%3A%22www.moomoo.com%2Fmy%2Fhans%2Flearn%2Fdetail-what-is-technical-analysis-of-stock-market-116853-230994085%22%7D), (https://www.chartmill.com/news/FMC/Chartmill-60148-chip-stocks-sink-china-export-bill-nvidia-downgrade), (https://aktiencheck.de/en/artikel/sp-500-analyse-des-tages-23-12-2026), (https://x.com/jaymesrosenthal/status/2135878602638123247).",
