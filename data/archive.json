@@ -3250,7 +3250,9 @@
         "Run a specialized scan on retail and e-commerce leaders approaching 52-week highs heading into December?",
         "Adjust the active $7.00 programmatic filter parameters before Monday's session open?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -3286,9 +3288,7 @@
         "Review overnight Asian and European market performance while Wall Street was closed for Thanksgiving?",
         "Adjust the active $7.00 programmatic filter parameters before today's abbreviated session close?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-25T20:00:00+00:00",
       "header": "Wednesday, November 25, 2026's Report",
