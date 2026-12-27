@@ -3033,7 +3033,9 @@
         "Run a specialized scan on retail and e-commerce leaders holding above key breakout levels entering December?",
         "Adjust the active $7.00 programmatic filter parameters ahead of today's session close?"
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-27T20:00:00+00:00",
       "header": "Friday, November 27, 2026's Report",
@@ -3250,9 +3252,7 @@
         "Run a specialized scan on retail and e-commerce leaders approaching 52-week highs heading into December?",
         "Adjust the active $7.00 programmatic filter parameters before Monday's session open?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -12315,7 +12315,9 @@
         "The FHFA Mortgage Credit Scoring Shockwave: The premier fundamental catalyst completely disrupted application software matrices after the head of the Federal Housing Finance Agency (FHFA) confirmed that the agency is formally opening up the mortgage underwriting process to a direct credit scoring competitor. The regulatory adjustment shatters Fair Isaac’s ($FICO) decades-long structural monopoly over the mortgage scoring landscape, prompting a brutal 27% collapse in FICO equity.",
         "Oracle’s Fusion Claw Agentic Deployment: Conversely, enterprise cloud and AI infrastructure leader Oracle ($ORCL) successfully countered tech headwinds. The platform clawed back notable multi-day losses by printing 3.9% green on heavy 44.7 million block volume following its official public rollout of Fusion Claw, a specialized agentic AI product framework designed to autonomously manage large-scale corporate data workflows."
       ]
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-28T20:00:00+00:00",
       "header": "Monday, September 28, 2026's Report",
@@ -12529,9 +12531,7 @@
         "NVIDIA’s Historic Buyback Expansion: Providing a strong corporate beacon against a down tape, NVIDIA ($NVDA) pop-searched 1.7% after officially authorizing a massive $150 billion increase to its active share repurchasing pipeline [Stocks fall as higher oil prices, Treasury yields weigh | Reuters, Stock market news for Sept. 28, 2026 - CNBC]. The mammoth capital deployment structure brings NVIDIA's total buyback program scope up to an absolute landmark of $235 billion [Stock market news for Sept. 28, 2026 - CNBC], demonstrating extraordinary free cash flow execution power even as sector peers retreat under global rate pressures [Stock market news for Sept. 28, 2026 - CNBC].",
         "Oppenheimer's AI Software Winners Review: In the software enterprise domain, Oppenheimer analysts published a highly scrutinized research paper defining clear parameters for long-term AI execution loops [Markets News, Sept. 28, 2026: Nasdaq, AI Stocks Fall to Start ...]. The firm pinpointed Microsoft ($MSFT), ServiceNow ($NOW), and Braze ($BRZE) as elite \"systems of record\" uniquely suited to convert customer data usage directly into recurring software margin outperformance [Markets News, Sept. 28, 2026: Nasdaq, AI Stocks Fall to Start ...]."
       ]
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-25T20:00:00+00:00",
       "header": "Friday, September 25, 2026's Report",
