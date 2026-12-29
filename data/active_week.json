@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-28T20:00:00+00:00",
+    "header": "Monday, December 28, 2026's Report",
+    "headline": "U.S. equities closed modestly lower on Monday to open the final trading week of 2026, paring steep morning losses as afternoon rebounds in semiconductor equipment makers and discount retailers cushioned early geopolitical pressure from U.S. airstrikes on Cuba. The benchmark 10-year U.S. Treasury yield held steady near 5.03% ahead of Wednesday's FOMC meeting minutes, while Brent crude oil futures fell 0.72% to settle at $90.15 per barrel. Markets initially dropped after President Donald Trump ordered strikes against Cuban drone and missile facilities in Havana and announced he would allow the Export Controls Modernization Act to become law without his signature, though buyers stepped back into chipmakers and defensive consumer stocks by the close. (https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html), (https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672), (https://virginiabusiness.com/nasdaq-sp-500-end-lower-as-cuba-attack-dampens-risk-appetite/), (https://www.usnews.com/news/us/articles/2026-12-28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down), (https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data), (https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "Republic Power Group Ltd.",
+        "company": "Technology / Enterprise Software",
+        "sector": "$29.20",
+        "price": "+$6.49",
+        "change": "+28.58%",
+        "pct": "Surged on heavy speculative momentum, rebounding sharply from Thursday's post-holiday pullback.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Leverage Shares 2X Long USAR ETF",
+        "company": "Financials / Leveraged Metals ETF",
+        "sector": "$13.30",
+        "price": "+$2.74",
+        "change": "+25.95%",
+        "pct": "Jumped as rare-earth miners rallied on fears of Chinese retaliatory export curbs.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Fold Holdings, Inc.",
+        "company": "Financials / Digital Asset Services",
+        "sector": "$12.29",
+        "price": "+$2.49",
+        "change": "+25.41%",
+        "pct": "Climbed sharply during regular trading hours on elevated retail and institutional volume.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Tradr 2X Long USAR Daily ETF",
+        "company": "Financials / Leveraged Metals ETF",
+        "sector": "$17.28",
+        "price": "+$3.12",
+        "change": "+22.03%",
+        "pct": "Advanced in tandem with USA Rare Earth (USAR, +13.1%) and Critical Metals (CRML, +19.4%).",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Dollar Tree, Inc.",
+        "company": "Consumer Staples / Discount Retail",
+        "sector": "$153.64",
+        "price": "+$6.33",
+        "change": "+4.30%",
+        "pct": "Paced S&P 500 gainers as investors rotated into defensive value retailers during morning volatility.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "ASML Holding N.V.",
+        "company": "Technology / Semiconductor Equipment",
+        "sector": "$1,402.11",
+        "price": "+$57.57",
+        "change": "+4.28%",
+        "pct": "Reversed early losses to lead chip-equipment gainers as traders digested U.S. export-bill details.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Lam Research Corporation",
+        "company": "Technology / Semiconductor Equipment",
+        "sector": "$185.89",
+        "price": "+$6.84",
+        "change": "+3.82%",
+        "pct": "Rebounded strongly alongside ASML and KLA Corp. after early export-control selling subsided.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Dollar General Corporation",
+        "company": "Consumer Staples / Discount Retail",
+        "sector": "$144.52",
+        "price": "+$5.01",
+        "change": "+3.59%",
+        "pct": "Climbed in sympathy with Dollar Tree amid broad defensive consumer staples strength.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Teradyne, Inc.",
+        "company": "Technology / Chip Test Equipment",
+        "sector": "$228.06",
+        "price": "+$7.71",
+        "change": "+3.50%",
+        "pct": "Recovered Friday's losses as semiconductor testing and wafer-fab equipment names turned positive.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "The Hershey Company",
+        "company": "Consumer Staples / Packaged Foods",
+        "sector": "$180.14",
+        "price": "+$5.40",
+        "change": "+3.09%",
+        "pct": "Advanced alongside defensive packaged food and retail names during Monday's early risk-off rotation.",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "3X Natural Gas ETF",
+        "company": "Financials / Leveraged Commodity ETF",
+        "sector": "$30.58",
+        "price": "-$16.11",
+        "change": "-34.50%",
+        "pct": "Plunged as U.S. natural gas futures tumbled amid milder late-December weather forecasts.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Defiance Daily Target 2X Long MRNA ETF",
+        "company": "Financials / Leveraged Biotech ETF",
+        "sector": "$153.44",
+        "price": "-$31.20",
+        "change": "-16.90%",
+        "pct": "Dropped sharply in tandem with Moderna's post-rally valuation pullback.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "SMX (Security Matters) plc",
+        "company": "Technology / Supply Chain Tech",
+        "sector": "$7.61",
+        "price": "-$1.51",
+        "change": "-16.60%",
+        "pct": "Sold off heavily on elevated speculative volume during regular trading hours.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Maase Inc.",
+        "company": "Financials / Financial Services",
+        "sector": "$20.29",
+        "price": "-$4.01",
+        "change": "-16.50%",
+        "pct": "Declined sharply in thin late-year trading without an accompanying company press release.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Moderna, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$234.82",
+        "price": "-$16.04",
+        "change": "-6.39%",
+        "pct": "Paced S&P 500 decliners on year-end profit-taking and valuation concerns after surging nearly 700% in 2026.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Expand Energy Corporation",
+        "company": "Energy / Natural Gas E&P",
+        "sector": "$82.38",
+        "price": "-$3.76",
+        "change": "-4.36%",
+        "pct": "Tumbled alongside natural gas exploration peers (EQT, -3.63%) as natural gas prices dropped.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Rocket Lab Corporation",
+        "company": "Industrials / Aerospace & Defense",
+        "sector": "$54.21",
+        "price": "-$2.23",
+        "change": "-3.95%",
+        "pct": "Pulled back on profit-taking across high-beta space and launch providers.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Coinbase Global, Inc.",
+        "company": "Financials / Crypto Exchange",
+        "sector": "$98.12",
+        "price": "-$3.60",
+        "change": "-3.54%",
+        "pct": "Fell as Bitcoin slipped below $49,000 and the company disclosed a minor Christmas Day corporate cash theft.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Super Micro Computer, Inc.",
+        "company": "Technology / AI Servers",
+        "sector": "$26.75",
+        "price": "-$0.93",
+        "change": "-3.36%",
+        "pct": "Dropped on dilution fears after filing to boost authorized shares by 75% to 1.75 billion ahead of a Feb. 4 vote.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Dell Technologies Inc.",
+        "company": "Technology / AI Servers & Hardware",
+        "sector": "$357.39",
+        "price": "-$12.31",
+        "change": "-3.33%",
+        "pct": "Slid alongside AI server peers after Singapore filed criminal charges against Megaspeed in an Nvidia chip-smuggling probe.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "U.S. Strikes on Cuba & Chip-Export Bill Reversal Spark Intraday Whiplash: Early morning sentiment soured after President Donald Trump announced U.S. military airstrikes against drone and missile facilities in Havana—prompting the FAA to restrict Cuban airspace and weighing on Caribbean cruise operators (NCLH, -3.12%; RCL, -2.30%; CCL, -1.9%) and airlines (AAL, -0.6%; DAL, -0.8%). Simultaneously, Trump stated he will not sign the Export Controls Modernization Act—calling it \"bad and dangerous\" to U.S.–China relations—while allowing it to become law without his signature. While Nvidia (NVDA, +0.01% to $141.85) recovered early losses to finish flat and equipment makers (ASML, LRCX, TER) rallied, rare-earth miners (CRML, USAR, MP) surged on fears of Chinese retaliatory mineral curbs. (https://www.chartmill.com/news/LRCX/Chartmill-60304-SP-500-Top-Movers-Todays-Session-Gainers-and-Losers), (https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026), (https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html), (https://virginiabusiness.com/nasdaq-sp-500-end-lower-as-cuba-attack-dampens-risk-appetite/), (https://www.usnews.com/news/us/articles/2026-12-28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down), (https://www.investing.com/news/stock-market-news/why-is-moderna-stock-sliding-today-93CH-5104748), (https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher).",
+      "AI Server & Software Scrutiny vs. Defensive Retail Rotation: AI hardware server makers (SMCI, -3.36%; DELL, -3.33%) and enterprise software (ORCL, -1.94% on a Financial Times report that OpenAI missed Q4 revenue targets) lagged after Singaporean authorities filed criminal charges against Megaspeed over alleged Nvidia chip smuggling. Meanwhile, Anthropic (ANT, -1.84% to $154.16) pulled back modestly from Thursday's record high, and digital-asset stocks (COIN, MSTR, HOOD) retreated alongside Bitcoin, prompting institutional flows into defensive discount retailers (DLTR, DG, TGT) ahead of Wednesday's December FOMC minutes. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026), (https://www.chartmill.com/news/LRCX/Chartmill-60304-SP-500-Top-Movers-Todays-Session-Gainers-and-Losers), (https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672), (https://virginiabusiness.com/nasdaq-sp-500-end-lower-as-cuba-attack-dampens-risk-appetite/), (https://www.chartmill.com/news/RCL/Chartmill-60297-SP-500-Gap-Down-Movers-in-Todays-Session-MRNA-NCLH-COIN-Lead-Declines), (https://www.investing.com/news/stock-market-news/why-is-moderna-stock-sliding-today-93CH-5104748), (https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher).",
+      "Set up an automated task to deliver Tuesday, December 29, 2026's Daily Market Ledger Report right after the U.S. market closes (Wednesday, December 30 at 5:00 AM SGT).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, AVGO, SMCI) to every report.",
+      "Include SGT timestamps alongside EST in the report header and log?"
+    ]
+  },
+  {
     "timestamp": "2026-12-24T20:00:00+00:00",
     "header": "Thursday, December 24, 2026's Report",
     "headline": "U.S. equities advanced in a shortened Christmas Eve session on Thursday to kick off the seasonal Santa Claus rally window, lifting all three major indexes for the week as the U.S.–China trade truce extension buoyed broad sentiment despite chip stocks paring gains. The benchmark 10-year U.S. Treasury yield edged up 1 basis point to settle at 5.03%, while Brent crude oil futures settled lower at $88.11 per barrel (-2.80%) amid holiday-thinned trading volume and rising U.S. crude inventories. All 11 S&P 500 sectors closed in positive territory—led by real estate, communication services, and financials—even after President Donald Trump indicated he intends to sign the congressional Export Controls Modernization Act. (https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html), (https://tradingeconomics.com/commodity/brent-crude-oil), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally), (https://sg.finance.yahoo.com/quote/BZ%3DF/history/), (https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends), (https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/).",
