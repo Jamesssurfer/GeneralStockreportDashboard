@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-29T20:00:00+00:00",
+    "header": "Tuesday, December 29, 2026's Report",
+    "headline": "U.S. equities logged back-to-back losses on Tuesday in thin year-end trading as climbing long-dated Treasury yields and fresh semiconductor and AI security headwinds weighed on mega-cap technology, even as energy refiners, cybersecurity software, and quantum computing stocks rallied. The benchmark 10-year U.S. Treasury yield rose for a ninth consecutive session—its longest streak since 2017—to settle at 5.06% after a tepid $44 billion seven-year note auction, while Brent crude oil futures slipped 0.86% to settle at $89.37 per barrel. Semiconductor hardware dragged the NASDAQ Composite down 0.61% ahead of Friday's implementation of new U.S. export curbs on advanced chips to China and growing memory competition from China's CXMT, while Google's disclosure of a Christmas code theft from two Gemini AI models sparked a broad rotation into cybersecurity names. (https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html), (https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html), (https://www.heygotrade.com/en/news/why-is-the-stock-market-down-chip-stocks-treasury-yields/), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026), (https://tradingeconomics.com/united-states/government-bond-yield?ei=kkqhvnwhfcpkppumgba&sa=u&usg=afqjcngokmtugojcdlec7t4z1zw1qmq5vq), (https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market), (https://www.barchart.com/story/news/9467256/stocks-fall-as-chipmakers-slide-and-bond-yields-climb), (https://pro.thestreet.com/stock-market-today/2026-12-29).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "Arqit Quantum Inc.",
+        "company": "Technology / Quantum Encryption",
+        "sector": "$20.95",
+        "price": "+$2.78",
+        "change": "+15.30%",
+        "pct": "Surged alongside quantum computing peers following IonQ's upcoming S&P MidCap 400 inclusion.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "IonQ, Inc.",
+        "company": "Technology / Quantum Computing",
+        "sector": "$32.06",
+        "price": "+$2.48",
+        "change": "+8.38%",
+        "pct": "Rallied on heavy volume after S&P Dow Jones Indices announced it will join the S&P MidCap 400 on Jan. 4, 2027.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Moderna, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$249.85",
+        "price": "+$15.03",
+        "change": "+6.40%",
+        "pct": "Paced S&P 500 gainers after a Federal Circuit Court ruled it is not liable for $1.3 billion in COVID-19 vaccine patent claims.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Rigetti Computing, Inc.",
+        "company": "Technology / Quantum Computing",
+        "sector": "$12.88",
+        "price": "+$0.75",
+        "change": "+6.18%",
+        "pct": "Climbed in sympathy with IonQ as quantum computing names rebounded from Monday's pullback.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "USA Rare Earth, Inc.",
+        "company": "Basic Materials / Rare Earths",
+        "sector": "$7.35",
+        "price": "+$0.35",
+        "change": "+5.00%",
+        "pct": "Extended gains for a second straight day on fears China could restrict rare-earth exports in retaliation for U.S. chip curbs.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Okta, Inc.",
+        "company": "Technology / Identity Cybersecurity",
+        "sector": "$241.44",
+        "price": "+$10.44",
+        "change": "+4.53%",
+        "pct": "Led S&P 500 software gainers as Google's Gemini AI code-theft disclosure fueled demand for identity security.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Akamai Technologies, Inc.",
+        "company": "Technology / Cloud & Cybersecurity",
+        "sector": "$121.22",
+        "price": "+$3.93",
+        "change": "+3.35%",
+        "pct": "Advanced alongside cloud security and edge infrastructure peers amid heightened AI cyber-defense focus.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Phillips 66",
+        "company": "Energy / Oil & Gas Refining",
+        "sector": "$261.73",
+        "price": "+$7.77",
+        "change": "+3.06%",
+        "pct": "Led energy sector outperformance as refining margins held firm despite a modest dip in benchmark crude.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Valero Energy Corporation",
+        "company": "Energy / Oil & Gas Refining",
+        "sector": "$376.75",
+        "price": "+$10.69",
+        "change": "+2.92%",
+        "pct": "Climbed in tandem with Phillips 66 and Marathon Petroleum (MPC, +2.84%) as energy finished as the top S&P 500 sector.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Fortinet, Inc.",
+        "company": "Technology / Cybersecurity",
+        "sector": "$207.40",
+        "price": "+$4.61",
+        "change": "+2.27%",
+        "pct": "Hit a record close alongside Cisco (+2.1%) and Palo Alto Networks (+1.5%) on accelerating enterprise AI security spending.",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "Astera Labs, Inc.",
+        "company": "Technology / AI Connectivity Chips",
+        "sector": "$142.30",
+        "price": "-$7.96",
+        "change": "-5.30%",
+        "pct": "Sold off sharply alongside AI data center interconnect and semiconductor peers ahead of Friday's U.S. export-curb implementation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Micron Technology, Inc.",
+        "company": "Technology / Memory Semiconductors",
+        "sector": "$712.35",
+        "price": "-$33.88",
+        "change": "-4.54%",
+        "pct": "Paced S&P 500 decliners on rising DRAM competition from China's CXMT and a TrendForce forecast projecting Q1 NAND price drops.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Reddit, Inc.",
+        "company": "Communication Services / Social Media",
+        "sector": "$107.22",
+        "price": "-$4.86",
+        "change": "-4.34%",
+        "pct": "Retreated sharply on year-end profit-taking across high-beta communication services and consumer internet stocks.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Arm Holdings plc",
+        "company": "Technology / Semiconductor IP",
+        "sector": "$161.45",
+        "price": "-$6.73",
+        "change": "-4.00%",
+        "pct": "Tumbled in tandem with semiconductor peers as the iShares Semiconductor ETF (SOXX) fell nearly 2%.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Teradyne, Inc.",
+        "company": "Technology / Chip Test Equipment",
+        "sector": "$219.84",
+        "price": "-$8.22",
+        "change": "-3.60%",
+        "pct": "Gave back Monday's gains alongside Lam Research (-2.5%) as chip-equipment stocks faced export-restriction pressure.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Uber Technologies, Inc.",
+        "company": "Technology / Mobility & Delivery",
+        "sector": "$58.98",
+        "price": "-$1.88",
+        "change": "-3.09%",
+        "pct": "Declined on elevated volume amid broader consumer mobility and travel sector softness.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Norwegian Cruise Line Holdings",
+        "company": "Consumer Discretionary / Cruises",
+        "sector": "$17.36",
+        "price": "-$0.54",
+        "change": "-3.02%",
+        "pct": "Extended Monday's losses alongside airlines (AAL, -0.7%; DAL, -0.5%) following U.S. airstrikes on Cuba and flight cancellations.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Insulet Corporation",
+        "company": "Healthcare / Medical Devices",
+        "sector": "$139.57",
+        "price": "-$4.29",
+        "change": "-2.98%",
+        "pct": "Slipped alongside medical technology names during Tuesday's defensive rotation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Roivant Sciences Ltd.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$42.56",
+        "price": "-$1.29",
+        "change": "-2.94%",
+        "pct": "Pulled back on year-end profit-taking after nearly doubling over the past 12 months.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Anthropic, PBC",
+        "company": "Technology / Artificial Intelligence",
+        "sector": "$150.31",
+        "price": "-$3.85",
+        "change": "-2.50%",
+        "pct": "Declined after pulling a fraud-prevention test from its Claude app following user data-privacy concerns.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "Semiconductor & Big-Tech Pullback Sparks Cybersecurity Rotation: Twenty-nine of the 30 Philadelphia Semiconductor Index (SOX) components finished in the red—led by Micron (MU, -4.54%), Arm (ARM, -4.00%), Teradyne (TER, -3.60%), and Nvidia (NVDA, -1.23% to $140.11)—as investors weighed Friday's implementation of the Export Controls Modernization Act alongside TrendForce's warning of softer Q1 NAND pricing and Chinese DRAM competition. Meanwhile, Alphabet (GOOGL, -1.59% to $285.55) led Dow decliners after disclosing that an attacker stole code from two Gemini AI models over Christmas, driving immediate institutional inflows into cybersecurity leaders Okta (OKTA, +4.53%), Akamai (AKAM, +3.35%), Fortinet (FTNT, +2.27%), and Palo Alto Networks (PANW, +1.5%). (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12292026-12426897), (https://www.chartmill.com/news/ROIV/Chartmill-60340-SP-500-Top-Movers-Todays-US-Session-Gainers-and-Losers), (https://www.heygotrade.com/en/news/why-is-the-stock-market-down-chip-stocks-treasury-yields/), (https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market), (https://pro.thestreet.com/market-commentary/stocks-slip-again-as-more-death-crosses-arrive).",
+      "Nine-Day Treasury Yield Streak & Quantum Index Inclusion: The 10-year U.S. Treasury yield climbed for a ninth consecutive session to 5.06% (touching an intraday high of 5.10%) after a $44 billion seven-year note auction drew its weakest bid-to-cover ratio (2.30x) since December 2021, keeping fed funds futures priced at an 82% probability of a January rate hike ahead of Wednesday's December FOMC minutes. Against that cautious backdrop, quantum computing stocks surged—led by IonQ (IONQ, +8.38%) and Arqit Quantum (ARQQ, +15.30%)—after S&P Dow Jones Indices announced IonQ will join the S&P MidCap 400 effective January 4, 2027. (https://www.heygotrade.com/en/news/why-is-the-stock-market-down-chip-stocks-treasury-yields/), (https://www.barrons.com/livecoverage/stock-market-news-today-122926), (https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market), (https://www.tradingview.com/news/barchart:ac12922a9094b:0-stocks-fall-as-chipmakers-slide-and-bond-yields-climb/), (https://pro.thestreet.com/market-commentary/stocks-slip-again-as-more-death-crosses-arrive).",
+      "Set up an automated task to deliver Wednesday, December 30, 2026's Daily Market Ledger Report right after the U.S. market closes (Thursday, December 31 at 5:00 AM SGT, covering today's December FOMC minutes).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, MU, IONQ) to every report.",
+      "Include SGT timestamps alongside EST in the report header and log?"
+    ]
+  },
+  {
     "timestamp": "2026-12-28T20:00:00+00:00",
     "header": "Monday, December 28, 2026's Report",
     "headline": "U.S. equities closed modestly lower on Monday to open the final trading week of 2026, paring steep morning losses as afternoon rebounds in semiconductor equipment makers and discount retailers cushioned early geopolitical pressure from U.S. airstrikes on Cuba. The benchmark 10-year U.S. Treasury yield held steady near 5.03% ahead of Wednesday's FOMC meeting minutes, while Brent crude oil futures fell 0.72% to settle at $90.15 per barrel. Markets initially dropped after President Donald Trump ordered strikes against Cuban drone and missile facilities in Havana and announced he would allow the Export Controls Modernization Act to become law without his signature, though buyers stepped back into chipmakers and defensive consumer stocks by the close. (https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html), (https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html), (https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-and-nasdaq-poised-for-weaker-start-in-last-trading-week-of-2027), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672), (https://virginiabusiness.com/nasdaq-sp-500-end-lower-as-cuba-attack-dampens-risk-appetite/), (https://www.usnews.com/news/us/articles/2026-12-28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down), (https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data), (https://pro.thestreet.com/market-commentary/stocks-shake-off-most-of-a-cuba-driven-drop-as-semiconductors-reverse-higher).",
