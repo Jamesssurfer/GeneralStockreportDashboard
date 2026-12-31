@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-30T20:00:00+00:00",
+    "header": "Wednesday, December 30, 2026's Report",
+    "headline": "U.S. equities slid for a third consecutive session on Wednesday, wiping out the S&P 500's December gain and pushing the Dow Jones Industrial Average back below 50,000 as hawkish Federal Reserve meeting minutes reinforced expectations for multiple interest rate hikes in 2027. The benchmark 10-year U.S. Treasury yield held elevated near 5.06% following the FOMC minutes' release, while February Brent crude oil futures fell 2.60% to settle at $87.03 per barrel after a nearly 5-million-barrel weekly build in U.S. crude inventories outweighed fresh Houthi attacks on Saudi energy infrastructure. Broad selling across all 11 S&P 500 sectors dragged small-caps and semiconductor hardware lower, though cybersecurity software stocks rallied sharply for a second straight day on heightened AI security concerns. (https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html), (https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation), (https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30), (https://realmoney.thestreet.com/market-commentary/a-broad-selloff-wipes-out-the-sp-500s-december-gain-with-one-day-to-go), (https://pro.thestreet.com/stock-market-today/2026-12-30), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "Julong Holding Ltd.",
+        "company": "Industrials / Intelligent Engineering",
+        "sector": "$20.68",
+        "price": "+$9.88",
+        "change": "+91.48%",
+        "pct": "Surged on heavy speculative volume in thin year-end trading, extending a near-100% monthly advance.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "SMX (Security Matters) plc",
+        "company": "Technology / Supply Chain Tech",
+        "sector": "$10.98",
+        "price": "+$2.71",
+        "change": "+32.83%",
+        "pct": "Rebounded sharply from Monday's selloff following announcements on fabric-level fashion authentication technology.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Okta, Inc.",
+        "company": "Technology / Identity Cybersecurity",
+        "sector": "$254.93",
+        "price": "+$12.43",
+        "change": "+5.12%",
+        "pct": "Paced S&P 500 gainers and hit a 52-week intraday high ($264) as AI code-theft concerns drove identity security inflows.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Abbott Laboratories",
+        "company": "Healthcare / Medical Devices",
+        "sector": "$111.36",
+        "price": "+$4.38",
+        "change": "+4.09%",
+        "pct": "Outperformed as investors sought defensive large-cap healthcare exposure during Wednesday's broad market pullback.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Gen Digital Inc.",
+        "company": "Technology / Consumer Cybersecurity",
+        "sector": "$34.53",
+        "price": "+$1.21",
+        "change": "+3.62%",
+        "pct": "Climbed sharply alongside enterprise and consumer cyber-defense peers amid heightened AI data-security scrutiny.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "CrowdStrike Holdings, Inc.",
+        "company": "Technology / Cybersecurity",
+        "sector": "$272.02",
+        "price": "+$8.89",
+        "change": "+3.38%",
+        "pct": "Advanced for a second consecutive day as the Global X Cybersecurity ETF (BUG) jumped over 4% to a record high.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Datadog, Inc.",
+        "company": "Technology / Cloud Monitoring",
+        "sector": "$201.37",
+        "price": "+$6.33",
+        "change": "+3.25%",
+        "pct": "Rallied in tandem with cloud security and observability leaders bucking the broader tech downturn.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Moderna, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$259.07",
+        "price": "+$8.07",
+        "change": "+3.22%",
+        "pct": "Extended Tuesday's gains following its Federal Circuit appeals victory in COVID-19 vaccine patent litigation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Akamai Technologies, Inc.",
+        "company": "Technology / Cloud & Cybersecurity",
+        "sector": "$125.58",
+        "price": "+$3.58",
+        "change": "+2.94%",
+        "pct": "Built on Tuesday's advance as edge-security and content-delivery networks attracted institutional inflows.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Palo Alto Networks, Inc.",
+        "company": "Technology / Cybersecurity",
+        "sector": "$521.37",
+        "price": "+$13.66",
+        "change": "+2.69%",
+        "pct": "Climbed alongside Fortinet (FTNT, +2.56%) and Southwest Airlines (LUV, +2.64%) to cap cybersecurity sector leadership.",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "Julong Holding Ltd.",
+        "company": "Industrials / Intelligent Engineering",
+        "sector": "$20.68",
+        "price": "+$9.88",
+        "change": "+91.48%",
+        "pct": "Surged on heavy speculative volume in thin year-end trading, extending a near-100% monthly advance.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "SMX (Security Matters) plc",
+        "company": "Technology / Supply Chain Tech",
+        "sector": "$10.98",
+        "price": "+$2.71",
+        "change": "+32.83%",
+        "pct": "Rebounded sharply from Monday's selloff following announcements on fabric-level fashion authentication technology.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Okta, Inc.",
+        "company": "Technology / Identity Cybersecurity",
+        "sector": "$254.93",
+        "price": "+$12.43",
+        "change": "+5.12%",
+        "pct": "Paced S&P 500 gainers and hit a 52-week intraday high ($264) as AI code-theft concerns drove identity security inflows.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Abbott Laboratories",
+        "company": "Healthcare / Medical Devices",
+        "sector": "$111.36",
+        "price": "+$4.38",
+        "change": "+4.09%",
+        "pct": "Outperformed as investors sought defensive large-cap healthcare exposure during Wednesday's broad market pullback.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Gen Digital Inc.",
+        "company": "Technology / Consumer Cybersecurity",
+        "sector": "$34.53",
+        "price": "+$1.21",
+        "change": "+3.62%",
+        "pct": "Climbed sharply alongside enterprise and consumer cyber-defense peers amid heightened AI data-security scrutiny.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "CrowdStrike Holdings, Inc.",
+        "company": "Technology / Cybersecurity",
+        "sector": "$272.02",
+        "price": "+$8.89",
+        "change": "+3.38%",
+        "pct": "Advanced for a second consecutive day as the Global X Cybersecurity ETF (BUG) jumped over 4% to a record high.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Datadog, Inc.",
+        "company": "Technology / Cloud Monitoring",
+        "sector": "$201.37",
+        "price": "+$6.33",
+        "change": "+3.25%",
+        "pct": "Rallied in tandem with cloud security and observability leaders bucking the broader tech downturn.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Moderna, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$259.07",
+        "price": "+$8.07",
+        "change": "+3.22%",
+        "pct": "Extended Tuesday's gains following its Federal Circuit appeals victory in COVID-19 vaccine patent litigation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Akamai Technologies, Inc.",
+        "company": "Technology / Cloud & Cybersecurity",
+        "sector": "$125.58",
+        "price": "+$3.58",
+        "change": "+2.94%",
+        "pct": "Built on Tuesday's advance as edge-security and content-delivery networks attracted institutional inflows.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Palo Alto Networks, Inc.",
+        "company": "Technology / Cybersecurity",
+        "sector": "$521.37",
+        "price": "+$13.66",
+        "change": "+2.69%",
+        "pct": "Climbed alongside Fortinet (FTNT, +2.56%) and Southwest Airlines (LUV, +2.64%) to cap cybersecurity sector leadership.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "Hawkish December FOMC Minutes & Death Cross Sap Santa Claus Rally: Minutes from the Federal Reserve's Dec. 8–9 meeting—where officials unanimously raised rates by 25 bps to 4.00%–4.25%—showed \"almost all\" policymakers see the need for further rate hikes in 2027 because progress toward 2% inflation has stalled (with core PCE at 3.4%), while \"a couple\" of officials noted increases larger than 25 bps could become appropriate if inflation fails to cool. CME interest-rate futures climbed to price in roughly 60% odds of quarter-point hikes in both January and March, compounding technical pressure one day after both the S&P 500 and Dow sealed rare \"death crosses\" (50-day moving averages falling below 200-day averages) and pushing the S&P 500 down 0.2% for December. (https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation), (https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike), (https://pro.thestreet.com/stock-market-today/2026-12-30), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026).",
+      "AI Model-Theft Headlines & Cybersecurity Surge: Cybersecurity stocks dominated S&P 500 gainers—led by Okta (OKTA, +5.12%), Gen Digital (GEN, +3.62%), CrowdStrike (CRWD, +3.38%), Datadog (DDOG, +3.25%), Akamai (AKAM, +2.94%), Palo Alto Networks (PANW, +2.69%), and Fortinet (FTNT, +2.56%)—as investors rotated into AI defense following Tuesday's disclosure of a Gemini AI code theft. Conversely, SpaceX (SPCX, -2.84%) dropped after reports alleged engineers covertly used Anthropic (ANT, flat) models to train Grok, while Nvidia (NVDA, -2.46%), Micron (MU, -2.14%), and Oracle (ORCL, -1.96%) retreated ahead of Thursday's final trading session of 2026. (https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/), (https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html), (https://www.chartmill.com/news/FISV/Chartmill-60377-SP-500-Top-Gainers-and-Losers-in-Todays-US-Session), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026).",
+      "Set up an automated task to deliver Thursday, December 31, 2026's year-end Daily Market Ledger Report right after the U.S. market closes (Friday, January 1 at 5:00 AM SGT).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, SPCX, OKTA) to every report.",
+      "Include SGT timestamps alongside EST in the report header and log?"
+    ]
+  },
+  {
     "timestamp": "2026-12-29T20:00:00+00:00",
     "header": "Tuesday, December 29, 2026's Report",
     "headline": "U.S. equities logged back-to-back losses on Tuesday in thin year-end trading as climbing long-dated Treasury yields and fresh semiconductor and AI security headwinds weighed on mega-cap technology, even as energy refiners, cybersecurity software, and quantum computing stocks rallied. The benchmark 10-year U.S. Treasury yield rose for a ninth consecutive session—its longest streak since 2017—to settle at 5.06% after a tepid $44 billion seven-year note auction, while Brent crude oil futures slipped 0.86% to settle at $89.37 per barrel. Semiconductor hardware dragged the NASDAQ Composite down 0.61% ahead of Friday's implementation of new U.S. export curbs on advanced chips to China and growing memory competition from China's CXMT, while Google's disclosure of a Christmas code theft from two Gemini AI models sparked a broad rotation into cybersecurity names. (https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html), (https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html), (https://www.heygotrade.com/en/news/why-is-the-stock-market-down-chip-stocks-treasury-yields/), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-29-2026), (https://tradingeconomics.com/united-states/government-bond-yield?ei=kkqhvnwhfcpkppumgba&sa=u&usg=afqjcngokmtugojcdlec7t4z1zw1qmq5vq), (https://www.latimes.com/business/story/2026-12-29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market), (https://www.barchart.com/story/news/9467256/stocks-fall-as-chipmakers-slide-and-bond-yields-climb), (https://pro.thestreet.com/stock-market-today/2026-12-29).",
