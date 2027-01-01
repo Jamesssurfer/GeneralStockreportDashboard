@@ -1,5 +1,203 @@
 [
   {
+    "timestamp": "2026-12-31T20:00:00+00:00",
+    "header": "Thursday, December 31, 2026's Report",
+    "headline": "U.S. equities fell for a fourth consecutive session on Thursday to close out the final trading day of 2026, trimming the S&P 500's full-year gain to 6.1%—its weakest annual advance since 2022—as surging crude oil prices, jumping Treasury yields, and fresh U.S. copper tariffs rattled Wall Street. The benchmark 10-year U.S. Treasury yield surged more than 14 basis points to settle at 5.20%—marking its first calendar-year close above 5% since 2001—while Brent crude oil futures jumped nearly 6% to $90.33 per barrel following reports that the White House is weighing fresh military strikes against Iran. Broad year-end selling pressured airlines, cruise operators, and mega-cap technology—including a nearly 6% drop in Anthropic—while domestic copper miners and oil majors rallied. (https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html), (https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html), (https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678), (https://www.nasdaq.com/articles/stock-market-today-dec-31-dow-sp-500-and-nasdaq-tumble-oil-surges-and-copper-tariffs-shake).",
+    "market_direction": "UP",
+    "indexes": [],
+    "gainers": [
+      {
+        "ticker": "Julong Holding Ltd.",
+        "company": "Industrials / Intelligent Engineering",
+        "sector": "$28.16",
+        "price": "+$7.48",
+        "change": "+36.17%",
+        "pct": "Surged on heavy speculative momentum in thin New Year's Eve trading, extending Wednesday's sharp rally.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Gunnison Copper Corp.",
+        "company": "Basic Materials / Copper Mining",
+        "sector": "$7.56",
+        "price": "+$1.72",
+        "change": "+29.50%",
+        "pct": "Rallied sharply after President Trump announced a 15% tariff on refined copper imports effective Jan. 1, 2027.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Hudbay Minerals Inc.",
+        "company": "Basic Materials / Copper & Gold Mining",
+        "sector": "$21.48",
+        "price": "+$2.48",
+        "change": "+13.05%",
+        "pct": "Climbed alongside North American copper producers as Comex copper futures jumped roughly 10% to $6.03/lb.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Freeport-McMoRan Inc.",
+        "company": "Basic Materials / Copper & Gold Mining",
+        "sector": "$56.30",
+        "price": "+$6.27",
+        "change": "+12.53%",
+        "pct": "Paced S&P 500 gainers as the largest U.S. copper producer stood to benefit directly from the 15% refined copper import tariff.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Southern Copper Corporation",
+        "company": "Basic Materials / Copper Mining",
+        "sector": "$145.92",
+        "price": "+$6.32",
+        "change": "+4.53%",
+        "pct": "Advanced strongly in sympathy with Freeport-McMoRan following the White House copper-protection proclamation.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Bunge Global SA",
+        "company": "Consumer Staples / Agricultural Products",
+        "sector": "$91.16",
+        "price": "+$3.28",
+        "change": "+3.73%",
+        "pct": "Outperformed as agricultural commodities and defensive consumer staples attracted year-end rotational inflows.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "C.H. Robinson Worldwide, Inc.",
+        "company": "Industrials / Freight & Logistics",
+        "sector": "$150.23",
+        "price": "+$4.81",
+        "change": "+3.31%",
+        "pct": "Climbed on defensive industrial rotation, bucking sharp fuel-cost losses across commercial airlines.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Strategy Inc.",
+        "company": "Technology / Bitcoin Treasury",
+        "sector": "$63.06",
+        "price": "+$1.65",
+        "change": "+2.69%",
+        "pct": "Led NASDAQ-100 advancers as Bitcoin rebounded from $47,700 toward $49,400 on digital-asset security progress.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "The Trade Desk, Inc.",
+        "company": "Communication Services / AdTech",
+        "sector": "$14.53",
+        "price": "+$0.30",
+        "change": "+2.11%",
+        "pct": "Rebounded modestly in thin holiday trading after hitting multi-year lows earlier in the week.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Albemarle Corporation",
+        "company": "Basic Materials / Lithium & Specialty Chem",
+        "sector": "$81.12",
+        "price": "+$1.56",
+        "change": "+1.96%",
+        "pct": "Gained alongside critical-minerals and basic materials peers, outperforming Chevron (CVX, +1.3%) and ExxonMobil (XOM, +1.2%).",
+        "catalyst": ""
+      }
+    ],
+    "losers": [
+      {
+        "ticker": "Belpointe PREP, LLC",
+        "company": "Real Estate / Opportunity Zone REIT",
+        "sector": "$28.00",
+        "price": "-$4.30",
+        "change": "-13.30%",
+        "pct": "Tumbled on light New Year's Eve volume as surging 10-year Treasury yields weighed on rate-sensitive real estate.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Norwegian Cruise Line Holdings",
+        "company": "Consumer Discretionary / Cruises",
+        "sector": "$16.93",
+        "price": "-$1.05",
+        "change": "-5.82%",
+        "pct": "Paced S&P 500 decliners as a nearly 6% jump in oil prices and Iran strike fears hit travel and leisure stocks.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Anthropic, PBC",
+        "company": "Technology / Artificial Intelligence",
+        "sector": "$141.75",
+        "price": "-$8.56",
+        "change": "-5.70%",
+        "pct": "Led mega-cap tech lower on year-end profit-taking and heightened scrutiny over AI security compromises.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Carnival Corporation",
+        "company": "Consumer Discretionary / Cruises",
+        "sector": "$28.71",
+        "price": "-$1.52",
+        "change": "-5.04%",
+        "pct": "Slid sharply alongside Norwegian Cruise Line and Royal Caribbean (RCL, -3.77%) on rising bunker fuel concerns.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Alexandria Real Estate Equities",
+        "company": "Real Estate / Life Science REIT",
+        "sector": "$37.94",
+        "price": "-$1.96",
+        "change": "-4.91%",
+        "pct": "Dropped as the 10-year Treasury yield jumped 14 bps to 5.20%, pressuring commercial property valuations.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "United Airlines Holdings, Inc.",
+        "company": "Industrials / Airlines",
+        "sector": "$104.66",
+        "price": "-$5.28",
+        "change": "-4.80%",
+        "pct": "Led major network carriers lower after crude oil spiked nearly 6% on reports of potential U.S. strikes on Iran.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Lennox International Inc.",
+        "company": "Industrials / HVAC & Building Products",
+        "sector": "$329.22",
+        "price": "-$14.71",
+        "change": "-4.28%",
+        "pct": "Retreated sharply after gapping down at the open alongside Carrier Global (CARR, -4.00%) on copper input cost fears.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Moderna, Inc.",
+        "company": "Healthcare / Biotechnology",
+        "sector": "$249.63",
+        "price": "-$10.24",
+        "change": "-3.94%",
+        "pct": "Pulled back on final-day profit-taking after surging roughly 742% to finish as 2026's standout biotech winner.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Southwest Airlines Co.",
+        "company": "Industrials / Airlines",
+        "sector": "$42.08",
+        "price": "-$1.69",
+        "change": "-3.85%",
+        "pct": "Dropped in tandem with Delta Air Lines (DAL, -3.64%) and JetBlue (JBLU, -13.13% below $7) on jet-fuel margin pressure.",
+        "catalyst": ""
+      },
+      {
+        "ticker": "Axon Enterprise, Inc.",
+        "company": "Industrials / Defense & Public Safety",
+        "sector": "$417.70",
+        "price": "-$15.37",
+        "change": "-3.55%",
+        "pct": "Slipped on thin New Year's Eve trading volume without a company-specific news catalyst.",
+        "catalyst": ""
+      }
+    ],
+    "catalysts": [
+      "Copper Import Tariffs & Iran Strike Report Shake Final Session: President Donald Trump's late-Wednesday proclamation imposing a 15% tariff on refined copper imports starting January 1, 2027 (rising to 30% in 2028) sent Comex copper futures surging 10% to $6.03 per pound and propelled domestic miners Freeport-McMoRan (FCX, +12.53%), Hudbay Minerals (HBM, +13.05%), and Southern Copper (SCCO, +4.53%), while squeezing copper-reliant homebuilders (LEN, DHI) and HVAC makers (LII, CARR). Simultaneously, a New York Times report that the White House is weighing fresh military strikes against Iran sent Brent crude surging nearly 6% to $90.33 per barrel and pushed the 10-year Treasury yield up 14 bps to 5.20%, hammering airlines (UAL, LUV, DAL) and cruise lines (NCLH, CCL, RCL). (https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html), (https://www.chartmill.com/news/NCLH/Chartmill-60409-SP-500-Losers-on-December-31-Travel-and-Industrial-Stocks-Among-Weakest), (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026), (https://247wallst.com/investing/2026/12/31/wells-fargo-downgraded-freeport-and-its-chairman-filed-to-sell/), (https://www.barrons.com/articles/copper-trump-tariffs-freeport-stock-f4b4cc19), (https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/).",
+      "2026 Full-Year Recap — Energy Dominates as Tech & S&P 500 Post Modest Gains: Thursday's pullback extended the S&P 500's losing streak to four straight months—its longest monthly skid since 2011—and trimmed its full-year 2026 gain to +6.14%, trailing the NASDAQ Composite (+5.38%) and Dow (+3.03%) in Wall Street's slowest annual advance since 2022. Energy led all S&P 500 sectors in 2026 with a ~40% surge—powered by refiners Marathon Petroleum (MPC, +125%), Valero (VLO, +125%), and Phillips 66 (PSX, +100%)—while Nvidia (NVDA, -1.2% Thursday) ended the year down roughly 20% from its peak as the fourth-largest U.S. company. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678), (https://www.marketwatch.com/investing/index/spx), (https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html), (https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html).",
+      "Set up an automated task to deliver Monday, January 4, 2027's opening Daily Market Ledger Report after the U.S. market closes (Tuesday, January 5 at 5:00 AM SGT, covering IonQ's S&P MidCap 400 debut and copper tariff reactions).",
+      "Add a custom watchlist section (e.g., tracking NVDA, ANT, FCX, MU) to every 2027 report.",
+      "Include SGT timestamps alongside EST in the report header and log?"
+    ]
+  },
+  {
     "timestamp": "2026-12-30T20:00:00+00:00",
     "header": "Wednesday, December 30, 2026's Report",
     "headline": "U.S. equities slid for a third consecutive session on Wednesday, wiping out the S&P 500's December gain and pushing the Dow Jones Industrial Average back below 50,000 as hawkish Federal Reserve meeting minutes reinforced expectations for multiple interest rate hikes in 2027. The benchmark 10-year U.S. Treasury yield held elevated near 5.06% following the FOMC minutes' release, while February Brent crude oil futures fell 2.60% to settle at $87.03 per barrel after a nearly 5-million-barrel weekly build in U.S. crude inventories outweighed fresh Houthi attacks on Saudi energy infrastructure. Broad selling across all 11 S&P 500 sectors dragged small-caps and semiconductor hardware lower, though cybersecurity software stocks rallied sharply for a second straight day on heightened AI security concerns. (https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html), (https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation), (https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30), (https://realmoney.thestreet.com/market-commentary/a-broad-selloff-wipes-out-the-sp-500s-december-gain-with-one-day-to-go), (https://pro.thestreet.com/stock-market-today/2026-12-30), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026).",
