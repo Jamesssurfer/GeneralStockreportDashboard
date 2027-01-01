@@ -791,7 +791,9 @@
         "Add a custom watchlist section (e.g., tracking NVDA, ANT, AVGO, CRWV) to every report.",
         "Include SGT timestamps alongside EST in the report header and log?"
       ]
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-18T20:00:00+00:00",
       "header": "Friday, December 18, 2026's Report",
@@ -986,9 +988,7 @@
         "Triple-Witching & Anthropic's $2 Trillion Milestone Fuel Three-Day Surge: Simultaneous expirations of stock options, index options, and futures amplified upward momentum on Friday, sealing the S&P 500 (+3.3% weekly) and NASDAQ's (+5.5% weekly) strongest three-day advance since April 2025. Anthropic (ANT, +12.78% to $155.07) led mega-cap tech headlines by crossing a $2.07 trillion valuation on record post-IPO volume ahead of its official addition to the Nasdaq-100 before Monday's open, while cybersecurity leaders (CRWD, FTNT, PANW, CSCO) jumped 4.6%–6.3%. (https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12182026-12392245), (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026), (https://x.com/marketsday/status/2134126425636806813), (https://www.wptf.com/2026/12/18/20112/), (https://www.chartmill.com/news/PODD/Chartmill-60043-SP-500-Top-Movers-in-Todays-US-Session-Gainers-and-Losers).",
         "Memory Chip Divergence vs. Consumer Earnings Split: Despite beating quarterly profit and revenue estimates, Micron (MU, -6.22%) weighed on memory and storage peers (SNDK, WDC, STX) after flagging slower NAND demand tied to export licensing and data center financing, though Nvidia (NVDA, +1.26%–2.5%) and Broadcom (AVGO, +0.51%) finished in positive territory. In consumer discretionary, Carnival (CCL, +7.24%) sparked a sector-wide cruise rally (NCLH, RCL) on upbeat bookings, contrasting sharply with Nike (NKE, -5.10% to -6.65%), which sank to a 13-year low after reporting an 11% fiscal Q2 revenue decline. (https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026), (https://www.chartmill.com/news/PODD/Chartmill-60043-SP-500-Top-Movers-in-Todays-US-Session-Gainers-and-Losers), (https://www.nasdaq.com/articles/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14), (https://www.wptf.com/2026/12/18/20112/), (https://www.chartmill.com/news/TSLA/Chartmill-60041-Most-Active-SP-500-Stocks-on-December-18-Semiconductor-and-Consumer-Names-Lead-Trading)."
       ]
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-17T20:00:00+00:00",
       "header": "Thursday, December 17, 2026's Report",
@@ -3174,7 +3174,9 @@
         "Enterprise Cloud Data Software Extends Post-Earnings Rally: Software applications remained the standout market leader as Snowflake ($SNOW +9.73%) surged on accelerating AI data cloud consumption, lifting peers MongoDB ($MDB +2.97%) and Datadog ($DDOG +2.03%) while Salesforce ($CRM +3.49%) extended its multi-session breakout.",
         "Semiconductors & Fixed-Income Desks Pause Ahead of November Jobs Report: With the 10-year Treasury yield holding steady near 4.90% after inline weekly jobless claims, institutional desks trimmed extended positions across CoreWeave ($CRWV -3.38%), AMD ($AMD -2.31%), and NVIDIA ($NVDA -1.75%) while adding light volatility protection ($VIXY +3.27%) ahead of Friday morning's November nonfarm payrolls release."
       ]
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-02T20:00:00+00:00",
       "header": "Wednesday, December 2, 2026's Report",
@@ -3391,9 +3393,7 @@
         "Run a specialized scan on enterprise software and cybersecurity stocks breaking out to multi-month highs?",
         "Adjust the active $7.00 programmatic filter parameters before today's session close?"
       ]
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-12-01T20:00:00+00:00",
       "header": "Tuesday, December 1, 2026's Report",
